@@ -75,15 +75,15 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Tuija Siltamäki",
-        "teos": "Killers of the Flower Moon",
-        "paakategoria": "elokuva",
+        "teos": "Killers of the Flower Moon (kirja)",
+        "paakategoria": "kirja",
         "kategoriat": [
           "historiallinen",
           "rikos",
           "draama"
         ],
-        "kuvaus": "Scorsesen ohjaama elokuva, jonka juontaja mainitsi katsoneensa viikon ajan. Perustuu David Grannin samannimiseen kirjaan.",
-        "google_linkki": "https://www.google.com/search?q=Killers+of+the+Flower+Moon+elokuva",
+        "kuvaus": "David Grannin tietokirja osagejen murhista 1920-luvun Oklahomassa, jonka pohjalta Martin Scorsese teki elokuvan. Tuija lukee sitä parhaillaan ja kehuu Grannia uskomattoman hyväksi tietokirjailijaksi.",
+        "google_linkki": "https://www.google.com/search?q=Killers+of+the+Flower+Moon+David+Grann",
         "lisatieto_linkki": "https://www.imdb.com/title/tt5537002/",
         "alkupera": "",
         "lisalinkit": [],
@@ -385,7 +385,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Anna-Sofia Berner",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Moulin Rouge!",
         "paakategoria": "elokuva",
         "kategoriat": [
@@ -393,7 +393,7 @@ window.VALIDATION_DATA = [
           "draama",
           "klassikko"
         ],
-        "kuvaus": "Baz Luhmannin ohjaama eeppinen musikaalielokuva, jota Anna-Sofia Berner suositteli Elvis-dokumentin yhteydessä mainiten sen erinomaiseksi.",
+        "kuvaus": "Baz Luhrmannin ohjaama eeppinen musikaalielokuva. Tuomas nosti sen esiin Sohvin Elvis-dokumenttisuosituksen jatkoksi.",
         "google_linkki": "https://www.google.com/search?q=Moulin+Rouge+2001+Baz+Luhrmann",
         "lisatieto_linkki": "https://www.imdb.com/title/tt0203009/",
         "alkupera": "",
@@ -523,7 +523,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Tuomas Peltomäki",
-        "teos": "Good Bread (artikkeli, The New Yorker)",
+        "teos": "Baking Bread in Lyon (The New Yorker)",
         "paakategoria": "artikkeli",
         "kategoriat": [
           "gastronomia",
@@ -531,7 +531,7 @@ window.VALIDATION_DATA = [
           "reportaasi"
         ],
         "kuvaus": "Bill Bufordin pitkä artikkeli The New Yorkerissa, jossa hän kertoo harjoittelustaan ranskalaisella korttelileipurilla. Yhdistää huumorin ja syvän inhimillisyyden poikkeuksellisella tavalla.",
-        "google_linkki": "https://www.google.com/search?q=Bill+Buford+Good+Bread+New+Yorker",
+        "google_linkki": "https://www.google.com/search?q=Bill+Buford+Baking+Bread+in+Lyon+New+Yorker",
         "lisatieto_linkki": "https://www.newyorker.com/magazine/2020/04/13/baking-bread-in-lyon",
         "alkupera": "",
         "lisalinkit": [],
@@ -767,6 +767,26 @@ window.VALIDATION_DATA = [
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Sky ECC ja Anom – murrettujen viestisovellusten tarina (Politico Europe)",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "rikos",
+          "teknologia",
+          "huumekauppa"
+        ],
+        "kuvaus": "Politico Europen juttu Belgian poliisin kokaiinitakavarikoista, joita jengit yrittävät varastaa takaisin, johdatti Tuomaksen tarinaan rikollisten käyttämistä Sky ECC- ja Anom-viestisovelluksista, jotka poliisi ja FBI murtivat. Tuomas kehottaa googlaamaan sovellukset ja uppoutumaan aiheeseen.",
+        "google_linkki": "https://www.google.com/search?q=Sky+ECC+Anom",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
       }
     ]
   },
@@ -881,16 +901,16 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Maria Manner",
-        "teos": "Ei enää (Annie Ernaux)",
+        "teos": "Ei enää Eddy (Édouard Louis)",
         "paakategoria": "kirja",
         "kategoriat": [
           "ranskalainen kirjallisuus",
           "köyhyys",
           "yhteiskunta"
         ],
-        "kuvaus": "Ranskalainen romaani, joka kuvaa köyhyyttä karulla ja sosiologisella otteella. Oli aikanaan suuri hitti Ranskassa ja on käännetty suomeksi.",
-        "google_linkki": "https://www.google.com/search?q=Annie+Ernaux+Ei+en%C3%A4%C3%A4",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=Annie+Ernaux+La+Place",
+        "kuvaus": "Édouard Louis'n omaelämäkerrallinen romaani, joka kuvaa ranskalaista köyhyyttä karulla ja sosiologisella otteella. Kirja oli aikanaan suuri hitti Ranskassa, ja se on käännetty suomeksi.",
+        "google_linkki": "https://www.google.com/search?q=%C3%89douard+Louis+Ei+en%C3%A4%C3%A4+Eddy",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Ei+en%C3%A4%C3%A4+Eddy+%C3%89douard+Louis",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -1016,7 +1036,7 @@ window.VALIDATION_DATA = [
         "r_idx": 3,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Salla Vuorikoski",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Hunting Warhead",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -1024,7 +1044,7 @@ window.VALIDATION_DATA = [
           "dokumentti",
           "poliisityö"
         ],
-        "kuvaus": "CBC:n tekemä podcast-sarja, joka kertoo norjalaisesta hakkerista ja australialaisesta poliisiyksiköstä, jotka paljastavat Tor-verkossa toimivia lapsipornorinkejä. Rankasta aiheesta huolimatta ammattimaisesti ja inhimillisesti tehty.",
+        "kuvaus": "CBC:n tekemä podcast-sarja norjalaisesta hakkerista ja australialaisesta poliisiyksiköstä, jotka paljastavat Tor-verkossa toimivia lapsipornorinkejä. Tuomaksen mukaan rankasta aiheesta huolimatta ammattimaisesti ja inhimillisesti tehty.",
         "google_linkki": "https://www.google.com/search?q=Hunting+Warhead+CBC+podcast",
         "lisatieto_linkki": "https://open.spotify.com/search/Hunting%20Warhead",
         "alkupera": "ulkomainen",
@@ -1036,7 +1056,7 @@ window.VALIDATION_DATA = [
         "r_idx": 4,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Salla Vuorikoski",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "House of the Dragon",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -1044,7 +1064,7 @@ window.VALIDATION_DATA = [
           "draama",
           "HBO"
         ],
-        "kuvaus": "HBO:n Game of Thronesin esiosasarja, joka kertoo Targaryenien suvun tarinan. Sama intensiteetti, poliittinen juonittelu ja draama kuin alkuperäisessä sarjassa – positiivinen yllätys.",
+        "kuvaus": "HBO:n Game of Thronesin esiosasarja, joka kertoo Targaryenien suvun tarinan. Tuomas epäili ensin, mutta sarjassa on sama intensiteetti, poliittinen juonittelu ja draama kuin alkuperäisessä – positiivinen yllätys.",
         "google_linkki": "https://www.google.com/search?q=House+of+the+Dragon+HBO",
         "lisatieto_linkki": "https://www.imdb.com/title/tt11198330/",
         "alkupera": "",
@@ -1533,7 +1553,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Anna-Sofia Berner",
+        "suosittelija": "Marko Junkkari",
         "teos": "Keisari Aarnio",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -1541,7 +1561,7 @@ window.VALIDATION_DATA = [
           "rikos",
           "suomalainen"
         ],
-        "kuvaus": "Minna Passin ja Susanna Reinbothin kirjoittama tietokirja Helsingin huumepoliisin päällikkö Jari Aarniosta. Anna-Sofia Berner kuvailee sitä vilpittömästi parhaaksi kirjaksi, jonka on sinä vuonna lukenut.",
+        "kuvaus": "Minna Passin ja Susanna Reinbothin tietokirja Helsingin huumepoliisin päällikkö Jari Aarniosta. Marko kehuu sitä vilpittömästi luultavasti parhaaksi kirjaksi, jonka on sinä vuonna lukenut, ja Sohvi yhtyy kehuun.",
         "google_linkki": "https://www.google.com/search?q=Keisari+Aarnio+kirja",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Keisari+Aarnio",
         "alkupera": "",
@@ -1626,9 +1646,11 @@ window.VALIDATION_DATA = [
       },
       {
         "r_idx": 2,
-        "is_suspicious": false,
-        "epailyn_syyt": [],
-        "suosittelija": "Tommi Nieminen",
+        "is_suspicious": true,
+        "epailyn_syyt": [
+          "ei_osallistuja"
+        ],
+        "suosittelija": "Marko Junkkari",
         "teos": "The Righteous Gemstones",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -1636,10 +1658,32 @@ window.VALIDATION_DATA = [
           "uskonto",
           "amerikkalaiset sarjat"
         ],
-        "kuvaus": "Amerikkalainen komediasarja saarnaajaperheestä, joka käyttää uskontoa hyväkseen rahan kiristämiseen. John Goodmanin tähdittämä sarja on vedetty överiksi ja herättää voimakasta myötähäpeää – neljäs kausi juuri julkaistu.",
+        "kuvaus": "Amerikkalainen komediasarja tv-saarnaajaperheestä, joka käyttää uskontoa hyväkseen rahan keräämiseen. Markon mukaan John Goodmanin tähdittämä sarja on vedetty niin överiksi, että myötähäpeältä sitä jaksaa katsoa vain jakson kerrallaan – neljäs kausi juuri julkaistu Maxilla.",
         "google_linkki": "https://www.google.com/search?q=The+Righteous+Gemstones",
         "lisatieto_linkki": "https://www.imdb.com/title/tt8634332/",
         "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": true,
+        "epailyn_syyt": [
+          "ei_osallistuja"
+        ],
+        "suosittelija": "Anna-Sofia Berner",
+        "teos": "In the Dark (kausi 3)",
+        "paakategoria": "podcast",
+        "kategoriat": [
+          "true crime",
+          "tutkiva journalismi",
+          "Irakin sota"
+        ],
+        "kuvaus": "Pulitzer-palkittu tutkivan journalismin podcast-kausi, joka selvittää Yhdysvaltain merijalkaväen sotilaiden Irakissa surmaamien 24 siviilin tapausta ja sitä, miksi sotarikokset jäävät rankaisematta. Sohvin mukaan graafinen mutta huimaa journalismia.",
+        "google_linkki": "https://www.google.com/search?q=In+the+Dark+podcast+season+3+Haditha",
+        "lisatieto_linkki": "https://open.spotify.com/search/In%20the%20Dark%20podcast",
+        "alkupera": "ulkomainen",
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
@@ -1780,7 +1824,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Maria Manner",
         "teos": "Jacques Brel -dokumentti (Yle Areena)",
         "paakategoria": "elokuva",
         "kategoriat": [
@@ -1788,7 +1832,7 @@ window.VALIDATION_DATA = [
           "musiikki",
           "elämäkerta"
         ],
-        "kuvaus": "Ranskalaisbel­gialaista laulaja-lauluntekijää Jacques Breliä käsittelevä dokumentti, joka on katsottavissa Yle Areenasta. Suosittelija kehuu Brelin raivokasta lavapersoonaa ja löysi dokumentin kautta uuden syvyyden tuttuihin lauluihin.",
+        "kuvaus": "Yle Areenan dokumentti ranskalaisbelgialaisesta laulaja-lauluntekijä Jacques Brelistä. Maria kuuntelee Breliä aina, kun ei saa tartuttua mihinkään, ja löysi dokumentin kautta uutta syvyyttä tuttuihin lauluihin ja Brelin raivokkaaseen lavaesiintymiseen.",
         "google_linkki": "https://www.google.com/search?q=Jacques+Brel+dokumentti+Yle+Areena",
         "lisatieto_linkki": "https://www.imdb.com/find/?q=Jacques+Brel+documentary",
         "alkupera": "",
@@ -1800,7 +1844,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Futility Closet",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -1808,7 +1852,7 @@ window.VALIDATION_DATA = [
           "kuriositeetti",
           "blogi"
         ],
-        "kuvaus": "Blogi ja podcast, joka keskittyy historian erikoisiin kuriositeetteihin ja kummallisuuksiin. Sisältää satoja pieniä, äärimmäisen kiinnostavia tarinoita maailmanhistoriasta.",
+        "kuvaus": "Blogi ja podcast historian erikoisista kuriositeeteista ja kummallisuuksista. Tuomas suosittelee erityisesti blogia, jossa on satoja pieniä, äärimmäisen kiinnostavia tarinoita – kuten Bolognan rautatieaseman pysähtyneestä kellosta.",
         "google_linkki": "https://www.google.com/search?q=Futility+Closet+blog+podcast",
         "lisatieto_linkki": "https://open.spotify.com/search/Futility%20Closet",
         "alkupera": "ulkomainen",
@@ -1822,16 +1866,16 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
-        "teos": "Salamurhaajan oppipoika",
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Näkijän taru 1: Salamurhaajan oppipoika",
         "paakategoria": "kirja",
         "kategoriat": [
           "fantasia",
           "kirjasarja"
         ],
-        "kuvaus": "Robin Hobbin fantasiakirjasarjan ensimmäinen osa. Suosittelija pitää sitä yhtenä eniten vaikutuksen tehneistä kirjasarjoista koskaan ja aikoo lukea sen ääneen pojalleen.",
-        "google_linkki": "https://www.google.com/search?q=Salamurhaajan+oppipoika+Robin+Hobb",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=Salamurhaajan+oppipoika+Robin+Hobb",
+        "kuvaus": "Robin Hobbin Näkijän taru -fantasiasarjan ensimmäinen osa. Tuomas pitää sarjaa yhtenä eniten vaikutuksen tehneistä kirjasarjoista koskaan ja aikoo lukea sen suomeksi ääneen pojalleen.",
+        "google_linkki": "https://www.google.com/search?q=Robin+Hobb+Salamurhaajan+oppipoika",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Robin+Hobb+Salamurhaajan+oppipoika",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -1841,7 +1885,7 @@ window.VALIDATION_DATA = [
         "r_idx": 3,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Marko Junkkari",
         "teos": "Katiska",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -1849,7 +1893,7 @@ window.VALIDATION_DATA = [
           "tietokirja",
           "huumeet"
         ],
-        "kuvaus": "Rikostoimittajien Kia Kilpeläisen ja Rami Mäkisen kirja Niko Ranta-ahosta ja suomalaisesta huumeparonismista. Hämmentävä ja selkeästi kirjoitettu kuvaus suomalaisesta huumekaupasta.",
+        "kuvaus": "Rikostoimittajien Kia Kilpeläisen ja Rami Mäkisen nopeasti kirjoitettu kirja Niko Ranta-ahosta ja suomalaisesta huumekaupasta. Markon mielestä kirja on selkeä ja hämmentävä kuvaus suomalaisesta 'huumeparonista'.",
         "google_linkki": "https://www.google.com/search?q=Katiska+kirja+Kilpeläinen+Mäkinen",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Katiska+Kilpeläinen+Mäkinen",
         "alkupera": "",
@@ -2068,7 +2112,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Unto Hämäläinen",
+        "suosittelija": "Marko Junkkari",
         "teos": "Jaakko Teppo – elämäkerta",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -2076,7 +2120,7 @@ window.VALIDATION_DATA = [
           "suomalainen kulttuuri",
           "musiikki"
         ],
-        "kuvaus": "Kuplettilaulaja Jaakko Tepon elämäkerta, jonka Unto Hämäläinen osti kirjamessuilla lokakuussa ja löysi vasta myöhemmin vaatehuoneesta.",
+        "kuvaus": "Kuplettilaulaja Jaakko Tepon elämäkerta, jonka Marko osti kirjamessuilta lokakuussa ja löysi vasta myöhemmin vaatehuoneesta. Markon mukaan Teppo on huikea tapaus.",
         "google_linkki": "https://www.google.com/search?q=Jaakko+Teppo+elämäkerta",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Jaakko+Teppo+elämäkerta",
         "alkupera": "",
@@ -2088,7 +2132,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Unto Hämäläinen",
+        "suosittelija": "Marko Junkkari",
         "teos": "Harry Potter -kirjasarja",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -2096,7 +2140,7 @@ window.VALIDATION_DATA = [
           "fantasia",
           "ääneen lukeminen"
         ],
-        "kuvaus": "Unto Hämäläinen on alkanut lukea Harry Potter -kirjoja ääneen kahdeksanvuotiaalle pojalleen, ja on huomannut ääneen lukemisen olevan yllättävän hauskaa ja paljastavaa.",
+        "kuvaus": "Marko on alkanut lukea Harry Potter -kirjoja ääneen kahdeksanvuotiaalle pojalleen ja huomannut, että ääneen lukeminen on yllättävän hauskaa ja tuo kirjoista esiin asioita, jotka muuten jäisivät huomaamatta.",
         "google_linkki": "https://www.google.com/search?q=Harry+Potter+kirjasarja",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Harry+Potter",
         "alkupera": "",
@@ -2155,13 +2199,13 @@ window.VALIDATION_DATA = [
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
-        "piilotettu": false
+        "piilotettu": true
       },
       {
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "HyperNormalisation",
         "paakategoria": "elokuva",
         "kategoriat": [
@@ -2169,7 +2213,7 @@ window.VALIDATION_DATA = [
           "Lähi-itä",
           "historia"
         ],
-        "kuvaus": "Adam Curtisin BBC-dokumentti, joka seuraa itsemurhapommitusten syntyä ja leviämistä sekä selittää Lähi-idän nykyisen tilanteen taustoja silmiä avaavalla tavalla.",
+        "kuvaus": "Adam Curtisin BBC-dokumentti, joka seuraa itsemurhapommitusten syntyä ja leviämistä sekä selittää Lähi-idän nykyisen tilanteen taustoja silmiä avaavalla tavalla. Tuomaksen mukaan kannattaa ehdottomasti katsoa, jos kiinnostaa, miksi maailma on sellainen kuin on.",
         "google_linkki": "https://www.google.com/search?q=HyperNormalisation+Adam+Curtis",
         "lisatieto_linkki": "https://www.imdb.com/title/tt6156350/",
         "alkupera": "",
@@ -2275,16 +2319,35 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Marko Junkkari",
-        "teos": "Sunderland 'Til I Die",
+        "teos": "Take Us Home: Leeds United",
         "paakategoria": "tv-sarja",
         "kategoriat": [
           "jalkapallo",
           "dokumentti",
           "urheilu"
         ],
-        "kuvaus": "Netflix-dokumenttisarja, jossa kuvausryhmä pääsee seuraamaan jalkapalloseura Sunderlandin sisäistä elämää läheltä. Tragikoomisuudessaan liikuttava teos, jossa kaikki menee pieleen huolimatta suurista odotuksista.",
-        "google_linkki": "https://www.google.com/search?q=Sunderland+Til+I+Die+Netflix+dokumentti",
+        "kuvaus": "Dokumenttisarja, jossa kuvausryhmä seuraa jalkapalloseura Leeds Unitedin sisäistä elämää läheltä: johtoa, valmentajaa ja harjoituksia. Marko vertaa sitä Netflixin tragikoomiseen Sunderland 'Til I Die -sarjaan, mutta Leedsillä meni paremmin, ja se nousi Valioliigaan.",
+        "google_linkki": "https://www.google.com/search?q=Take+Us+Home+Leeds+United",
         "lisatieto_linkki": "https://www.imdb.com/title/tt8914684/",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Runo Aamulehden kuolinilmoituksessa",
+        "paakategoria": "kulttuuri",
+        "kategoriat": [
+          "runo",
+          "Aamulehti"
+        ],
+        "kuvaus": "Tuomas lukee runon, jonka joku oli kirjoittanut Aamulehden kuolinilmoitukseen ja joka kiersi netissä kuvakaappauksena. Hänestä se kertoo vaikuttavasti siitä, miten paljon hyvää ja pahaa yhteen ihmiselämään mahtuu.",
+        "google_linkki": "https://www.google.com/search?q=Aamulehti+kuolinilmoitus+runo+Synnyinkodissani+torvet+soivat",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -2522,7 +2585,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Salla Vuorikoski",
+        "suosittelija": "John Helin",
         "teos": "Helsingin uimastadionin ranskalaiset",
         "paakategoria": "ruoka",
         "kategoriat": [
@@ -2530,7 +2593,7 @@ window.VALIDATION_DATA = [
           "Helsinki",
           "kesä"
         ],
-        "kuvaus": "Helsingin uimastadionin ranskalaiset on suositeltu herkku. Suosittelija kehuu niitä kovasti.",
+        "kuvaus": "Helsingin uimastadionin ranskalaiset perunat ovat Johnin mukaan tosi hyviä, ja hän suosittelee niitä kaikille.",
         "google_linkki": "https://www.google.com/search?q=Helsingin+uimastadion+ranskalaiset",
         "lisatieto_linkki": "https://www.google.com/search?q=Helsingin+uimastadion+ravintola",
         "alkupera": "",
@@ -2542,7 +2605,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Salla Vuorikoski",
+        "suosittelija": "John Helin",
         "teos": "Ensitreffit alttarilla Australia",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -2550,7 +2613,7 @@ window.VALIDATION_DATA = [
           "reality",
           "Australia"
         ],
-        "kuvaus": "Australian versio Ensitreffit alttarilla -sarjasta, jossa parit on valittu maksimaalisen viihdearvon eikä yhteensopivuuden perusteella. Huomattavasti viihdyttävämpi kuin Suomen versio.",
+        "kuvaus": "Australian versio Ensitreffit alttarilla -sarjasta, jossa parit on valittu maksimaalisen viihdearvon eikä yhteensopivuuden perusteella. Johnin mukaan huomattavasti viihdyttävämpi kuin Suomen versio.",
         "google_linkki": "https://www.google.com/search?q=Married+at+First+Sight+Australia",
         "lisatieto_linkki": "https://www.imdb.com/find/?q=Married+at+First+Sight+Australia",
         "alkupera": "",
@@ -2638,6 +2701,26 @@ window.VALIDATION_DATA = [
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": true,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 6,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Sveitsin uimastadion, Hyvinkää",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "uimala",
+          "Hyvinkää",
+          "kesä"
+        ],
+        "kuvaus": "Tuomas antaa ruuhkaiselle Helsingin uimastadionille antisuosituksen ja kehottaa sen sijaan ottamaan junan Hyvinkäälle. Sveitsin uimastadion on vehreä ja väljä, ja siellä on upea arkkitehtuuri ja rauhallinen tunnelma.",
+        "google_linkki": "https://www.google.com/search?q=Sveitsin+uimastadion+Hyvink%C3%A4%C3%A4",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
         "piilotettu": false
       }
     ]
@@ -2792,6 +2875,26 @@ window.VALIDATION_DATA = [
         "kuvaus": "Ilta-Sanomien toimittaja Salli Hakala pestäytyi kuudeksi päiväksi turkulaiseen hoivakotiin sairaanhoitajana ja raportoi arjen todellisuudesta – sekä hyvistä hetkistä että vakavista puutteista hoivatyössä.",
         "google_linkki": "https://www.google.com/search?q=Totuus+palvelutalosta+Ilta-Sanomat+Salli+Hakala",
         "lisatieto_linkki": "https://www.google.com/search?q=Totuus+palvelutalosta+Ilta-Sanomat+Salli+Hakala",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Inkeri Harju",
+        "teos": "From",
+        "paakategoria": "tv-sarja",
+        "kategoriat": [
+          "kauhu",
+          "mysteeri",
+          "draama"
+        ],
+        "kuvaus": "Yhdysvaltalainen mysteeri- ja kauhusarja kylästä, johon ajautuneet ihmiset eivät pääse koskaan pois. Inkerin mielestä kauhu on sopivina annoksina ja kiinnostavinta on, miten erilaiset ihmiset pärjäävät; kaikki kaudet näkyvät MTV Katsomossa.",
+        "google_linkki": "https://www.google.com/search?q=From+tv-sarja",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=From",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -3147,7 +3250,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Marko Junkkari",
         "teos": "Slow Horses, kausi 3",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -3155,7 +3258,7 @@ window.VALIDATION_DATA = [
           "brittiläinen",
           "komedia"
         ],
-        "kuvaus": "Brittiläinen agenttisarja, jossa MI5:n huonoimmat agentit on sijoitettu erilliseen yksikköön. Gary Oldman loistaa pääosassa röyhkeänä ja epäsiistinä, mutta äärimmäisen terävänä agenttina.",
+        "kuvaus": "Brittiläinen agenttisarja, jossa MI5:n huonoimmat agentit on sijoitettu erilliseen yksikköön. Marko kehuu Gary Oldmania, joka loistaa pääosassa röyhkeänä ja epäsiistinä mutta äärimmäisen teräväkin agenttina.",
         "google_linkki": "https://www.google.com/search?q=Slow+Horses+kausi+3",
         "lisatieto_linkki": "https://www.imdb.com/title/tt5875444/",
         "alkupera": "",
@@ -3304,7 +3407,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Paavo Teittinen",
         "teos": "The Undoing Project",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -3312,7 +3415,7 @@ window.VALIDATION_DATA = [
           "taloustiede",
           "tietokirja"
         ],
-        "kuvaus": "Michael Lewisin kirja psykologeista Amos Tverskystä ja Daniel Kahnemanista, jotka tutkivat ihmisten kognitiivisia vinoumia. Heidän vaikutuksensa ulottuu psykologiasta laajalle taloustieteeseen.",
+        "kuvaus": "Michael Lewisin kirja psykologeista Amos Tverskystä ja Daniel Kahnemanista, jotka tutkivat ihmisten kognitiivisia vinoumia. Paavo lukee kirjaa parhaillaan, ja Tuomaskin kehui sitä: kaksikon vaikutus ulottuu psykologiasta laajalle taloustieteeseen.",
         "google_linkki": "https://www.google.com/search?q=The+Undoing+Project+Michael+Lewis",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=The+Undoing+Project+Michael+Lewis",
         "alkupera": "",
@@ -3359,6 +3462,25 @@ window.VALIDATION_DATA = [
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
+      },
+      {
+        "r_idx": 4,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Marko Junkkari",
+        "teos": "Rich McHughin Vanity Fair -kirjoitus Weinstein-jutun hautaamisesta NBC:llä",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "journalismi",
+          "MeToo"
+        ],
+        "kuvaus": "Ronan Farrow'n NBC-tuottajan Rich McHughin pitkä minämuotoinen Vanity Fair -teksti siitä, millaista oli yrittää viedä Weinstein-juttua eteenpäin NBC:llä. Marko suosittelee sitä Catch and Killin oheen.",
+        "google_linkki": "https://www.google.com/search?q=Rich+McHugh+Vanity+Fair+NBC+Weinstein",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
       }
     ]
   },
@@ -3382,7 +3504,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Marko Junkkari",
-        "teos": "Peril (Perillä)",
+        "teos": "Peril",
         "paakategoria": "kirja",
         "kategoriat": [
           "politiikka",
@@ -3391,7 +3513,7 @@ window.VALIDATION_DATA = [
         ],
         "kuvaus": "Bob Woodwardin ja Robert Costan hyvin dokumentoitu kirja Trumpin viimeisistä ajoista, tammikuun Capitolin hyökkäyksestä ja Bidenin kauden alusta. Vaikka aiheesta on kirjoitettu paljon, kirja jaksaa pöyristyttää.",
         "google_linkki": "https://www.google.com/search?q=Peril+Bob+Woodward+Robert+Costa",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=Peril+Woodward+Costa",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Peril+Bob+Woodward+Robert+Costa",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -3473,6 +3595,26 @@ window.VALIDATION_DATA = [
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Alma Onali",
+        "teos": "Hyökkäys USA:n kongressiin (Ulkolinja)",
+        "paakategoria": "tv-sarja",
+        "kategoriat": [
+          "dokumentti",
+          "Yle Areena",
+          "Yhdysvallat"
+        ],
+        "kuvaus": "Alma suosittelee Ylen Ulkolinjan dokumenttia Capitolin valtauksesta, jossa on runsaasti videomateriaalia ja mellakoitsijoiden haastatteluja. Hänen mielestään sen voi katsoa hyvin yhdessä Don't Look Up -elokuvan kanssa.",
+        "google_linkki": "https://www.google.com/search?q=Ulkolinja+Hyökkäys+USA:n+kongressiin",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
       }
     ]
   },
@@ -3495,7 +3637,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "This Naked Mind",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -3503,7 +3645,7 @@ window.VALIDATION_DATA = [
           "elämäntapa",
           "alkoholi"
         ],
-        "kuvaus": "Paras alkoholia käsittelevä kirja, mitä suosittelija on ikinä lukenut. Saatavilla myös äänikirjana.",
+        "kuvaus": "Annie Gracen kirja alkoholista ja juomatta olemisesta. Tuomaksen mielestä se on paras koskaan lukemansa alkoholia käsittelevä kirja; saatavilla myös äänikirjana.",
         "google_linkki": "https://www.google.com/search?q=This+Naked+Mind+kirja",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=This+Naked+Mind",
         "alkupera": "",
@@ -3535,7 +3677,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Maria Manner",
         "teos": "Three Identical Strangers",
         "paakategoria": "elokuva",
         "kategoriat": [
@@ -3543,7 +3685,7 @@ window.VALIDATION_DATA = [
           "adoptio",
           "kaksoset"
         ],
-        "kuvaus": "Dokumentti kolmesta identtisestä kolmosesta, jotka erotettiin toisistaan adoptiotoimiston toimesta ilman perheiden tai lasten tietoa. Tositapahtumiin perustuva ja hullun kiinnostava.",
+        "kuvaus": "Tositapahtumiin perustuva dokumentti kolmesta identtisestä kolmosesta, jotka adoptiotoimisto erotti toisistaan tutkimusmielessä kertomatta perheille. Maria ehti katsoa alun ja piti tarinaa aivan hullun kiinnostavana.",
         "google_linkki": "https://www.google.com/search?q=Three+Identical+Strangers+dokumentti",
         "lisatieto_linkki": "https://www.imdb.com/title/tt7664504/",
         "alkupera": "",
@@ -3802,7 +3944,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Iida Sofia Hirvonen",
-        "teos": "Villa Gyllenbergin esoteerisen taiteen näyttely",
+        "teos": "Salatun tiedon tie (Villa Gyllenberg)",
         "paakategoria": "kulttuuri",
         "kategoriat": [
           "taidenäyttely",
@@ -3810,8 +3952,8 @@ window.VALIDATION_DATA = [
           "Helsinki"
         ],
         "kuvaus": "Lehtisaaren ja Kuusisaaren lähistöllä sijaitsevassa kotimuseossa Villa Gyllenbergissä on esoteerisen taiteen näyttely, joka on taidokkaasti kuratoitu. Hyvä yhdistelmä esoteerista taidetta ja klassikoita, myös kaunis kesäkohde.",
-        "google_linkki": "https://www.google.com/search?q=Villa+Gyllenberg+esoteerinen+taide+n%C3%A4yttely",
-        "lisatieto_linkki": "https://www.google.com/search?q=Villa+Gyllenberg+Helsinki",
+        "google_linkki": "https://www.google.com/search?q=Salatun+tiedon+tie+Villa+Gyllenberg",
+        "lisatieto_linkki": "https://gyllenbergs.fi/fi/villa-gyllenberg/erikoisnayttelyt/pagaende-utstaellning",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -3822,7 +3964,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Onni Niemi",
-        "teos": "Variksen kaaduin sylin verta ja aloin pelätä pyöräilemistä",
+        "teos": "Näin variksen, kaaduin, syljin verta – ja aloin pelätä pyöräilemistä",
         "paakategoria": "artikkeli",
         "kategoriat": [
           "essee",
@@ -3830,8 +3972,8 @@ window.VALIDATION_DATA = [
           "pelko"
         ],
         "kuvaus": "Antti Hurskaisen essee Ylen Kulttuuricocktailissa käsittelee polkupyöräilyn kautta pelon olemusta ja sille alistumista. Erinomainen teksti pyöräilyyn liittyvistä peloista.",
-        "google_linkki": "https://www.google.com/search?q=Antti+Hurskainen+variksen+kaaduin+sy%C3%B6lin+verta+yle+kulttuuricocktail",
-        "lisatieto_linkki": "https://www.google.com/search?q=Antti+Hurskainen+essee+yle+kulttuuricocktail+py%C3%B6r%C3%A4ily",
+        "google_linkki": "https://www.google.com/search?q=Antti+Hurskainen+N%C3%A4in+variksen+kaaduin+syljin+verta+ja+aloin+pel%C3%A4t%C3%A4+py%C3%B6r%C3%A4ilemist%C3%A4",
+        "lisatieto_linkki": "https://yle.fi/aihe/artikkeli/2020/06/18/antti-hurskainen-nain-variksen-kaaduin-syljin-verta-ja-aloin-pelata",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -3891,6 +4033,27 @@ window.VALIDATION_DATA = [
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": true,
+        "epailyn_syyt": [
+          "ei_osallistuja"
+        ],
+        "suosittelija": "Anni Keski-Heikkilä",
+        "teos": "Rumpujen soittaminen (bändikerho)",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "harrastus",
+          "musiikki"
+        ],
+        "kuvaus": "Anni käy kaverinsa vetämässä bändikerhossa, jossa soittimia vaihdellaan, ja suosittelee etenkin rumpujen soittamista kaikille – se oli hänestä tosi hauskaa.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
       }
     ]
   },
@@ -3933,8 +4096,8 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
-        "teos": "Fissioaktori-blogi (Jaakko Leppänen)",
+        "suosittelija": "Marko Junkkari",
+        "teos": "Fissioreaktori-blogi (Jaakko Leppänen)",
         "paakategoria": "artikkeli",
         "kategoriat": [
           "tiede",
@@ -3942,8 +4105,28 @@ window.VALIDATION_DATA = [
           "Tšernobyl"
         ],
         "kuvaus": "VTT:n tutkimusprofessori Jaakko Leppäsen blogi, jossa hän käy läpi Tšernobyl-minisarjan jokaisen jakson ja kertoo ydinasiantuntijana, mikä on totta ja mikä fiktiota.",
-        "google_linkki": "https://www.google.com/search?q=Fissioaktori+blogi+Jaakko+Lepp%C3%A4nen",
+        "google_linkki": "https://www.google.com/search?q=Fissioreaktori+blogi+Jaakko+Lepp%C3%A4nen",
         "lisatieto_linkki": "https://fissioaktori.wordpress.com/",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Petja Pellin Tanskan vaalijutut (HS)",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "journalismi",
+          "Tanska",
+          "vaalit"
+        ],
+        "kuvaus": "Tuomas suosittelee HS:n Tukholman-kirjeenvaihtajan Petja Pellin juttuja Tanskan eduskuntavaaleista. Pelli selittää ymmärrettävästi Tanskan poikkeuksellista politiikkaa, kuten koko poliittisen kentän hyväksymiä tiukkoja maahanmuuttolinjauksia.",
+        "google_linkki": "https://www.google.com/search?q=Petja+Pelli+Tanska+vaalit+HS",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -3971,7 +4154,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Jaakko Lyytinen",
-        "teos": "Keski-ikäinen Oslo (Nina Lykke -romaani)",
+        "teos": "Kohonnut riski (Nina Lykke)",
         "paakategoria": "kirja",
         "kategoriat": [
           "norjalainen kirjallisuus",
@@ -3979,8 +4162,8 @@ window.VALIDATION_DATA = [
           "huumori"
         ],
         "kuvaus": "Viiltävä, pisteliäs ja hauska romaani keskiluokkaisesta keski-ikäisestä oslolaiselämästä. Jaakko Lyytisen mukaan hemmetin hyvä.",
-        "google_linkki": "https://www.google.com/search?q=Nina+Lykke+romaani+Oslo",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=Nina+Lykke",
+        "google_linkki": "https://www.google.com/search?q=Nina+Lykke+Kohonnut+riski",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Nina+Lykke+Kohonnut+riski",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -4358,7 +4541,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Maria Manner",
         "teos": "Dolly Parton's America",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -4366,7 +4549,7 @@ window.VALIDATION_DATA = [
           "kulttuuri",
           "Yhdysvallat"
         ],
-        "kuvaus": "Podcast-sarja Dolly Partonin elämästä ja kulttuurisesta merkityksestä Yhdysvalloissa. Suosittelijan mukaan ihastuttava, aito ja lempeä – ja kertoo paljon syvästi jakautuneesta Amerikasta.",
+        "kuvaus": "WNYC:n podcast-sarja Dolly Partonin elämästä, lauluista ja kulttuurisesta merkityksestä Yhdysvalloissa. Marian mukaan ihastuttava, aito ja lempeä – ja se kertoo paljon syvästi jakautuneesta Amerikasta.",
         "google_linkki": "https://www.google.com/search?q=Dolly+Parton%27s+America+podcast",
         "lisatieto_linkki": "https://open.spotify.com/search/Dolly%20Parton%27s%20America",
         "alkupera": "ulkomainen",
@@ -4411,6 +4594,26 @@ window.VALIDATION_DATA = [
         "kuvaus": "Richard Rhodesin massiivinen tietokirja energian historiasta – miten ihmiset ovat käyttäneet energiaa eri muodoissa, miksi kivihiili johti valaanpyyntiin ja miten energian kehitys on edennyt. Pulitzer-palkitun kirjailijan kokonaisvaltainen historiateos.",
         "google_linkki": "https://www.google.com/search?q=Energy+A+Human+History+Richard+Rhodes",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Energy+A+Human+History+Richard+Rhodes",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Bernie Sandersin kampanjavideo, jossa puhuu Killer Mike",
+        "paakategoria": "kulttuuri",
+        "kategoriat": [
+          "video",
+          "politiikka",
+          "USA"
+        ],
+        "kuvaus": "Bernie Sandersin vaalikampanjan video, jossa rap-artisti Killer Mike puhuu kiihtyvän intensiivisesti. Tuomaksen mukaan video nostatti kylmät väreet ja kyyneleet riippumatta siitä, mitä Sandersista ajattelee.",
+        "google_linkki": "https://www.google.com/search?q=Bernie+Sanders+Killer+Mike+campaign+video",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -4731,7 +4934,7 @@ window.VALIDATION_DATA = [
         "r_idx": 4,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Wieninjuojat",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -4739,7 +4942,7 @@ window.VALIDATION_DATA = [
           "ajankuva",
           "suomalainen kulttuuri"
         ],
-        "kuvaus": "Pilapiirtäjä Ville Rannan sarjakuvakirja, joka kertoo 2000-luvun alun Oulusta ja kulttuurilehti Kaltion ympäriltä, mukaan lukien Mohammed-pilakuvakohu. Inhimillinen ja hauska ajankuva.",
+        "kuvaus": "Pilapiirtäjä Ville Rannan sarjakuvakirja 2000-luvun alun Oulusta ja kulttuurilehti Kaltion ympäriltä, mukaan lukien Muhammed-pilakuvakohu. Tuomas kehuu inhimillistä ja hauskaa ajankuvaa.",
         "google_linkki": "https://www.google.com/search?q=Wieninjuojat+Ville+Ranta",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Wieninjuojat+Ville+Ranta",
         "alkupera": "",
@@ -4768,7 +4971,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuija Siltamäki",
         "teos": "RuPaul's Drag Race, kausi 11",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -4776,7 +4979,7 @@ window.VALIDATION_DATA = [
           "drag",
           "viihde"
         ],
-        "kuvaus": "Yhdysvaltain kuuluisimman drag queenin RuPaul Charlesin juontama tosi-tv-kilpailu, jossa drag queenit kilpailevat toisiaan vastaan. Yhdistää elementtejä huippumallikilpailuista ja muotisuunnitteluohjelmista.",
+        "kuvaus": "Yhdysvaltain kuuluisimman drag queenin RuPaulin juontama tosi-tv-kilpailu, jossa drag queenit kilpailevat toisiaan vastaan. Tuijan mielestä Netflixiin tullut 11. kausi on taas hurjan hauska yhdistelmä huippumallihakua ja Project Runwayta.",
         "google_linkki": "https://www.google.com/search?q=RuPaul%27s+Drag+Race+kausi+11",
         "lisatieto_linkki": "https://www.imdb.com/title/tt1353056/",
         "alkupera": "",
@@ -4865,16 +5068,35 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Joakim Westrén-Doll",
-        "teos": "Luzer",
+        "teos": "The Loser (Der Untergeher)",
         "paakategoria": "kirja",
         "kategoriat": [
           "itävaltalainen kirjallisuus",
           "klassikko",
           "musiikki"
         ],
-        "kuvaus": "Thomas Bernhardin romaani, jossa käsitellään myös Goldberg-variaatioita. Suosittelija mainitsi teoksen yhteytenä musiikkisuositukseensa.",
-        "google_linkki": "https://www.google.com/search?q=Thomas+Bernhard+The+Loser",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=The+Loser+Thomas+Bernhard",
+        "kuvaus": "Thomas Bernhardin romaani, jossa Glenn Gould ja Goldberg-variaatiot ovat keskeisessä roolissa. Joakim suosittelee sitä luettavaksi Goldberg-variaatioiden kuuntelun rinnalle.",
+        "google_linkki": "https://www.google.com/search?q=Thomas+Bernhard+Der+Untergeher+The+Loser",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Thomas+Bernhard+The+Loser",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Alma Onali",
+        "teos": "Antti Röngän haastattelu Helsingin Sanomissa",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "haastattelu",
+          "HS"
+        ],
+        "kuvaus": "Alma kehottaa lukemaan HS:n haastattelun kirjailija Antti Röngästä, joka puhuu herkästi ja avoimesti miesten seksuaalisuudesta ja siihen liittyvästä häpeästä.",
+        "google_linkki": "https://www.google.com/search?q=Antti+R%C3%B6nk%C3%A4+haastattelu+Helsingin+Sanomat",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -4897,7 +5119,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Salla Vuorikoski",
         "teos": "The Imitation Game",
         "paakategoria": "elokuva",
         "kategoriat": [
@@ -4905,7 +5127,7 @@ window.VALIDATION_DATA = [
           "tositarina",
           "draama"
         ],
-        "kuvaus": "Vuoden 2014 elokuva Alan Turingista ja Bletchley Parkin koodinmurtajista, jotka onnistuivat murtamaan saksalaisten Enigma-salauslaitteen toisen maailmansodan aikana. Pääosassa Benedict Cumberbatch.",
+        "kuvaus": "Vuoden 2014 elokuva Alan Turingista ja Bletchley Parkin koodinmurtajista, jotka murtivat saksalaisten Enigma-salauslaitteen toisen maailmansodan aikana. Pääosassa Benedict Cumberbatch; Salla kehuu, miten elokuva yhdistää sotahistorian ja Turingin traagisen henkilötarinan.",
         "google_linkki": "https://www.google.com/search?q=The+Imitation+Game+2014",
         "lisatieto_linkki": "https://www.imdb.com/title/tt2084970/",
         "alkupera": "",
@@ -4937,7 +5159,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Salla Vuorikoski",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Mees, kes teadis ussisõnu (The Man Who Spoke Snakish)",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -4945,7 +5167,7 @@ window.VALIDATION_DATA = [
           "historiallinen fiktio",
           "virolainen kirjallisuus"
         ],
-        "kuvaus": "Virolaisen Andrus Kivirähkin fantastinen romaani metsäasukki Lehetistä, joka kuvaa sitä historiallista hetkeä kun ihmiset siirtyivät metsäelämästä kyliin ja kristinuskoon. Ei ole suomennettu, mutta saatavilla englanniksi.",
+        "kuvaus": "Virolaisen Andrus Kivirähkin fantastinen romaani metsäasukki Leemetistä, joka kuvaa hetkeä, jolloin ihmiset siirtyivät metsäelämästä kyliin ja kristinuskoon. Tuomas luki kirjan englanniksi ja kuvaa sitä oudoksi, kiehtovaksi ja intensiiviseksi.",
         "google_linkki": "https://www.google.com/search?q=Andrus+Kivirähk+The+Man+Who+Spoke+Snakish",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=The+Man+Who+Spoke+Snakish+Kivirahk",
         "alkupera": "",
@@ -5029,6 +5251,25 @@ window.VALIDATION_DATA = [
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Alma Onali",
+        "teos": "Perhesiteet: Mika ja Elisa Aaltola (HS Kuukausiliite)",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "haastattelu",
+          "HS Kuukausiliite"
+        ],
+        "kuvaus": "HS Kuukausiliitteen Perhesiteet-palstan haastattelu sisaruksista Mika ja Elisa Aaltolasta. Alma melkein itki lukiessaan, koska haastattelu oli niin lämmin ja herkkä.",
+        "google_linkki": "https://www.google.com/search?q=Perhesiteet+Mika+Aaltola+Elisa+Aaltola+Kuukausiliite",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
       }
     ]
   },
@@ -5051,7 +5292,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Anna-Sofia Berner",
+        "suosittelija": "Jussi Niemeläinen",
         "teos": "Muistimerkintöjä Moskovasta",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -5059,7 +5300,7 @@ window.VALIDATION_DATA = [
           "Venäjä",
           "sota"
         ],
-        "kuvaus": "Suomen entisen Moskovan kirjeenvaihtajan Antti Helanterän päiväkirjakirja ajalta, jolloin Venäjän hyökkäyssota Ukrainaan alkoi. Kirja on samalla vakava ja humoristinen kuvaus Venäjästä.",
+        "kuvaus": "Moskovan-kirjeenvaihtajana toimineen Antti Helanterän päiväkirjakirja ajalta, jolloin Venäjän hyökkäyssota Ukrainaan alkoi. Jussin mielestä kirja on vakavasta aiheestaan huolimatta myös hauska, ja siinä on mainioita lohkaisuja.",
         "google_linkki": "https://www.google.com/search?q=Muistimerkint%C3%B6j%C3%A4+Moskovasta+Antti+Helanter%C3%A4",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Muistimerkint%C3%B6j%C3%A4+Moskovasta",
         "alkupera": "",
@@ -5085,13 +5326,13 @@ window.VALIDATION_DATA = [
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
-        "piilotettu": false
+        "piilotettu": true
       },
       {
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Jussi Niemeläinen",
+        "suosittelija": "Anna-Sofia Berner",
         "teos": "The Swedish Connection",
         "paakategoria": "elokuva",
         "kategoriat": [
@@ -5099,7 +5340,7 @@ window.VALIDATION_DATA = [
           "historia",
           "Ruotsi"
         ],
-        "kuvaus": "Ruotsalainen Netflix-elokuva toisen maailmansodan ajalta, jossa kellariin suljettu virkamies herää taistelemaan byrokratiaa vastaan ja auttaa lopulta suuren joukon juutalaisia pakenemaan natseilta Ruotsiin. Perustuu tositapahtumiin.",
+        "kuvaus": "Ruotsalainen Netflix-elokuva toisen maailmansodan ajalta: kellariin unohdettu virkamies herää taistelemaan byrokratiaa vastaan ja auttaa lopulta suuren joukon juutalaisia pakenemaan natseilta Ruotsiin. Sohvista synkkää, tositapahtumiin perustuvaa aihetta käsitellään yllättävän kevyesti ja itseironisesti.",
         "google_linkki": "https://www.google.com/search?q=The+Swedish+Connection+Netflix+elokuva",
         "lisatieto_linkki": "https://www.imdb.com/title/tt28793125/",
         "alkupera": "",
@@ -5144,7 +5385,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Maria Manner",
         "teos": "The Nuclear Family (The Atlantic)",
         "paakategoria": "artikkeli",
         "kategoriat": [
@@ -5152,7 +5393,7 @@ window.VALIDATION_DATA = [
           "perhe",
           "pitkä artikkeli"
         ],
-        "kuvaus": "David Brooksin pitkä artikkeli The Atlanticissa ydinperheen historiasta ja tulevaisuudesta – käy läpi, kuinka tuore keksintö ydinperhe on ja miksi se ei enää toimi, sekä mitä vaihtoehtoja voisi olla.",
+        "kuvaus": "David Brooksin pitkä artikkeli The Atlanticissa ydinperheen historiasta ja tulevaisuudesta – käy läpi, kuinka tuore keksintö ydinperhe on ja miksi se ei enää toimi, sekä mitä vaihtoehtoja voisi olla. Maria sai vinkin kollegaltaan, ja Tuomas kaivoi esiin kirjoittajan nimen.",
         "google_linkki": "https://www.google.com/search?q=The+Nuclear+Family+David+Brooks+The+Atlantic",
         "lisatieto_linkki": "https://www.theatlantic.com/magazine/archive/2020/03/the-nuclear-family-was-a-mistake/605536/",
         "alkupera": "",
@@ -5195,6 +5436,26 @@ window.VALIDATION_DATA = [
         "kuvaus": "Amerikkalaisia poliittisen satiirin ohjelmia, jotka löytyvät hyvin YouTubesta. Tuomaksen mukaan ne antavat mahtavan ja realistisen perspektiivin esimerkiksi Yhdysvaltain presidenttikamppailuun – paremmin kuin pelkät uutiset.",
         "google_linkki": "https://www.google.com/search?q=The+Daily+Show+Last+Week+Tonight+John+Oliver",
         "lisatieto_linkki": "https://www.imdb.com/title/tt3530232/",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Adam Curtisin dokumentit (HyperNormalisation)",
+        "paakategoria": "elokuva",
+        "kategoriat": [
+          "dokumentti",
+          "politiikka",
+          "Venäjä"
+        ],
+        "kuvaus": "BBC:n dokumentaristi Adam Curtisin elokuvat, joista Tuomas nosti esiin HyperNormalisationin ja sen kuvauksen Kremlin propagandisti Vladislav Surkovin tavasta luoda Venäjälle surrealistista poliittista sirkusta. Tuomaksen mukaan parasta, mitä voi katsoa.",
+        "google_linkki": "https://www.google.com/search?q=Adam+Curtis+HyperNormalisation",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=HyperNormalisation",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -5319,7 +5580,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Marko Junkkari",
-        "teos": "The Godfather - kirja (Mark Seal: Leave the Gun, Take the Cannoli)",
+        "teos": "Leave the Gun, Take the Cannoli (Mark Seal)",
         "paakategoria": "kirja",
         "kategoriat": [
           "elokuvahistoria",
@@ -5327,8 +5588,8 @@ window.VALIDATION_DATA = [
           "Hollywood"
         ],
         "kuvaus": "Teos kertoo Kummisetä-elokuvan tekemisestä yksityiskohtaisesti: Francis Ford Coppolan taistelusta elokuvan puolesta, Marlon Brandon kiistanalaisesta casting-valinnasta sekä Al Pacinon noususta tuntemattomasta teatterinäyttelijästä pääosaan.",
-        "google_linkki": "https://www.google.com/search?q=Mark+Seal+Leave+the+Gun+Take+the+Cannoli",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=Leave+the+Gun+Take+the+Cannoli+Mark+Seal",
+        "google_linkki": "https://www.google.com/search?q=Leave+the+Gun+Take+the+Cannoli+Mark+Seal",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Leave+the+Gun+Take+the+Cannoli",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -5416,16 +5677,16 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Alma Onali",
-        "teos": "Karita Mattilan oopperaesitys – Vesa Shireenin arvio Helsingin Sanomissa",
+        "teos": "Vesa Sirénin arvio Karita Mattilan oopperaesityksestä (HS)",
         "paakategoria": "artikkeli",
         "kategoriat": [
           "ooppera",
           "musiikkikritiikki",
           "kulttuuri"
         ],
-        "kuvaus": "Alma suositteli Helsingin Sanomissa julkaistua Vesa Shireenin oopperakritiikkiä Karita Mattilan esityksestä. Arvio kehuttiin kauniiksi ja laadukkaaksi journalismiksi – kirjoittaja kuvaili saksankielen kuulostavan laulaessa oliiviöljyltä.",
-        "google_linkki": "https://www.google.com/search?q=Vesa+Shireen+Karita+Mattila+ooppera+Helsingin+Sanomat",
-        "lisatieto_linkki": "https://www.hs.fi/haku/?query=Karita+Mattila+ooppera",
+        "kuvaus": "Alma suositteli Helsingin Sanomissa julkaistua Vesa Sirénin oopperakritiikkiä Karita Mattilan esityksestä. Arviota kehuttiin kauniiksi ja laadukkaaksi journalismiksi – kirjoittajan mukaan saksan kieli kuulosti laulettuna oliiviöljyltä.",
+        "google_linkki": "https://www.google.com/search?q=Vesa+Sir%C3%A9n+Karita+Mattila+ooppera+arvio+HS",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -5446,6 +5707,25 @@ window.VALIDATION_DATA = [
         "kuvaus": "Tuija suositteli Pokémon GO -mobiilipeliä, jonka hän oli ottanut uudelleen käyttöön. Hän kehui peliä erityisesti raitiovaunussa pelaamiseen, koska vauhti on sopivan hidas.",
         "google_linkki": "https://www.google.com/search?q=Pok%C3%A9mon+GO",
         "lisatieto_linkki": "https://pokemongolive.com/",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Milka Valtanen",
+        "teos": "Kiusalliset hiljaisuudet",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "vitsi",
+          "elämänohje"
+        ],
+        "kuvaus": "Milka kyseenalaistaa koko 'kiusallisten hiljaisuuksien varalle' -konseptin ja suosittelee vitsillä itse hiljaisuuksia: mikään ei hänen mielestään ole parempaa kuin jäätävä kiusallinen hiljaisuus.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -5531,6 +5811,63 @@ window.VALIDATION_DATA = [
     ]
   },
   {
+    "j_idx": 162,
+    "jakso_id": "tag:soundcloud,2010:tracks/923804611",
+    "jakso_otsikko": "5.11.2020: Yhdysvaltain edelleen keskeneräiset vaalit 2020",
+    "paivamaara": "5.11.2020",
+    "audio_url": "https://podcasts.captivate.fm/media/30670c8f-6fd4-425a-9396-9d4bf890a15e/923804611-uutisraportti-5112020-yhdysvaltain-edelleen-keskenera.mp3",
+    "kesto_sek": 3894,
+    "kesto_str": "01:04:54",
+    "rss_osallistujat": [
+      "Anna-Sofia Berner",
+      "Marko Junkkari",
+      "Tuomas Peltomäki"
+    ],
+    "rss_kuvaus": "Tämän viikon podcastissa aiheena Yhdysvaltain edelleen kesken oleva presidentinvaali. Studiossa Tuomas Peltomäki ja Marko Junkkari. Puhelimitse Yhdysvalloista mukana HS:n Washingtonin-kirjeenvaihtaja Anna-Sofia Berner.\nUutisraportti podcast on Helsingin Sanomien julkaisema viikottainen podcast, jossa puretaan ja analysoidaan sen viikon tärkeimmät uutisaiheet. Tarkoitus on siis puhua tärkeistä aihe",
+    "suositukset": [
+      {
+        "r_idx": 0,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "London Review of Booksin artikkeli Joe Bidenista",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "Yhdysvallat",
+          "politiikka",
+          "aikakauslehti"
+        ],
+        "kuvaus": "London Review of Booksin pitkä juttu Joe Bidenin elämästä ja poliittisesta urasta. Tuomaksen mielestä lehti on älyttömän hyvä, ja jutusta selviää muun muassa, että Biden on keskustaoikeistolainen ja ulkopoliittisesti haukkamainen demokraatti.",
+        "google_linkki": "https://www.google.com/search?q=London+Review+of+Books+Joe+Biden",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 1,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Latif Nasserin Twitter-ketju vaalikartasta ja muinaisesta rannikosta",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "historia",
+          "geologia",
+          "Yhdysvallat"
+        ],
+        "kuvaus": "Latif Nasserin Twitter-ketju siitä, miksi Yhdysvaltain etelän vaalikartalla näkyy demokraattien kaari: muinaisen meren ravinteikas maaperä johti puuvillaviljelmiin, orjuuteen ja lopulta orjien jälkeläisten äänestyskäyttäytymiseen. Tuomaksen mielestä vuosimiljoonien syy-seuraussuhde on huikea tarina.",
+        "google_linkki": "https://www.google.com/search?q=Latif+Nasser+Twitter+thread+Black+Belt+election+map",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      }
+    ]
+  },
+  {
     "j_idx": 279,
     "jakso_id": "tag:soundcloud,2010:tracks/1417180747",
     "jakso_otsikko": "5.1.2023: Inkoon kultaa, Hurja Agentti Tarina, republican't",
@@ -5549,7 +5886,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Salla Vuorikoski",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Tokyo Vice",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -5580,6 +5917,45 @@ window.VALIDATION_DATA = [
         "kuvaus": "Meri Valkaman romaani, jossa ihminen lähtee selvittämään isänsä ihmissuhteita ja kohtaloita Berliinissä. Taitavasti kirjoitettu, useita aikatasoja sisältävä teos, jonka Marko kuvailee kansainvälisen tason kirjaksi.",
         "google_linkki": "https://www.google.com/search?q=Sinun%2C+Margot+Meri+Valkama",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Sinun%2C+Margot+Meri+Valkama",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "No Limits – The New Yorkerin henkilökuva Kevin McCarthysta",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "journalismi",
+          "Yhdysvallat",
+          "politiikka"
+        ],
+        "kuvaus": "The New Yorkerin joulukuussa julkaisema henkilökuva republikaanien Kevin McCarthysta, joka yritti tulla valituksi edustajainhuoneen puhemieheksi. Tuomaksen mielestä juttu valottaa, miksi Trumpin tukijat eivät luota McCarthyyn.",
+        "google_linkki": "https://www.google.com/search?q=New+Yorker+No+Limits+Kevin+McCarthy",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Salla Vuorikoski",
+        "teos": "HS:n juttu Mika Kukkosen amerikkalaisesta kaksoisolennosta (Laura Kangasluoma)",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "journalismi",
+          "ihmiset"
+        ],
+        "kuvaus": "Laura Kangasluoman HS-juttu, jossa ulkoministeriön virkamies Mika Kukkonen tapaa etäyhteydellä häkellyttävän samannäköisen amerikkalaisen kaksoisolentonsa. Sallan mielestä hauskassa jutussa pohditaan myös asiantuntijan kanssa naamakaksosuutta.",
+        "google_linkki": "https://www.google.com/search?q=Helsingin+Sanomat+Mika+Kukkonen+kaksoisolento",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -5763,7 +6139,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Alli Hallonblad",
+        "suosittelija": "Joona Aaltonen",
         "teos": "Kristiinankaupungin merimuseo",
         "paakategoria": "kulttuuri",
         "kategoriat": [
@@ -5771,7 +6147,7 @@ window.VALIDATION_DATA = [
           "historia",
           "merihistoria"
         ],
-        "kuvaus": "Pieni paikallismuseo Kristiinankaupungissa, joka kertoo alueen laivateollisuudesta 1800-luvulla ja paikallisista kapteeneista. Pienet museot tarjoavat ainutlaatuisen mahdollisuuden päästä lähelle tavallisten ihmisten tarinoita.",
+        "kuvaus": "Joona suosittelee Kristiinankaupungin pientä merimuseota, joka kertoo alueen 1800-luvun laivateollisuudesta ja paikallisista kapteeneista. Hänen mielestään pienissä museoissa pääsee lähelle tavallisten ihmisten tarinoita.",
         "google_linkki": "https://www.google.com/search?q=Kristiinankaupungin+merimuseo",
         "lisatieto_linkki": "https://www.google.com/search?q=Kristiinankaupungin+merimuseo",
         "alkupera": "",
@@ -6095,9 +6471,11 @@ window.VALIDATION_DATA = [
     "suositukset": [
       {
         "r_idx": 0,
-        "is_suspicious": false,
-        "epailyn_syyt": [],
-        "suosittelija": "Jussi Niemeläinen",
+        "is_suspicious": true,
+        "epailyn_syyt": [
+          "ei_osallistuja"
+        ],
+        "suosittelija": "Jarno Hartikainen",
         "teos": "Philadelphia's Been Good to Me (Kurt Vile)",
         "paakategoria": "musiikki",
         "kategoriat": [
@@ -6105,7 +6483,7 @@ window.VALIDATION_DATA = [
           "americana",
           "kesämusiikki"
         ],
-        "kuvaus": "Kurt Vilen uusi albumi, joka on juurevaa perinnetietoista jenkkirokkia. Ammentaa paljon Neil Youngilta – täydellistä kesämusiikkia mökkimatkoille.",
+        "kuvaus": "Kurt Vilen uusi albumi, joka on juurevaa perinnetietoista jenkkirokkia. Jarnon mukaan levy ammentaa paljon Neil Youngilta ja on täydellistä kesämusiikkia mökkimatkoille.",
         "google_linkki": "https://www.google.com/search?q=Kurt+Vile+Philadelphia%27s+Been+Good+to+Me",
         "lisatieto_linkki": "https://open.spotify.com/search/Kurt%20Vile%20Philadelphia%27s%20Been%20Good%20to%20Me",
         "alkupera": "",
@@ -6212,7 +6590,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Marko Junkkari",
         "teos": "Wind of Change -podcast",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -6220,7 +6598,7 @@ window.VALIDATION_DATA = [
           "musiikki",
           "salaliittoteoria"
         ],
-        "kuvaus": "Podcast, jossa selvitetään oliko Scorpionsin klassikkobiisi Wind of Change CIA:n tekemä. Erittäin mukaansatempaava ja suositellaan lämpimästi.",
+        "kuvaus": "Podcast, jossa selvitetään, oliko Scorpionsin klassikkobiisi Wind of Change CIA:n tekemä. Marko innostui Tuomaksen edellisviikon vinkistä, kuunteli koko sarjan ja suosittelee sitä lämpimästi.",
         "google_linkki": "https://www.google.com/search?q=Wind+of+Change+podcast+Scorpions+CIA",
         "lisatieto_linkki": "https://open.spotify.com/search/Wind%20of%20Change%20podcast",
         "alkupera": "ulkomainen",
@@ -6292,7 +6670,7 @@ window.VALIDATION_DATA = [
         "r_idx": 4,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "The Education of an Idealist",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -6300,7 +6678,7 @@ window.VALIDATION_DATA = [
           "diplomatia",
           "muistelmat"
         ],
-        "kuvaus": "Samantha Powerin muistelmat – hän on entinen Yhdysvaltain YK-suurlähettiläs ja Obaman kauden korkea diplomaatti. Todella vaikuttava nainen, jonka kirjaa suositellaan ehdottomasti.",
+        "kuvaus": "Samantha Powerin muistelmat – hän on entinen Yhdysvaltain YK-suurlähettiläs ja Obaman kauden korkea diplomaatti. Tuomas ihailee Poweria suuresti ja suosittelee kirjaa ehdottomasti.",
         "google_linkki": "https://www.google.com/search?q=The+Education+of+an+Idealist+Samantha+Power",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=The+Education+of+an+Idealist+Samantha+Power",
         "alkupera": "",
@@ -6345,7 +6723,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Anni Keski-Heikkilä",
+        "suosittelija": "Salla Vuorikoski",
         "teos": "Antin koulumatka",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -6353,7 +6731,7 @@ window.VALIDATION_DATA = [
           "huumori",
           "yhteiskunta"
         ],
-        "kuvaus": "Antti Holman podcast, jossa hän puhuu vapaasti omasta elämästään ja tiivistää asioita yhteiskunnallisesti itseironisella otteella. Anni kuunteli sitä remontin aikana seinien maalaamisen yhteydessä.",
+        "kuvaus": "Antti Holman podcast, jossa hän puhuu vapaasti omasta elämästään ja tiivistää asioita itseironisella otteella. Salla kuunteli sitä remontin aikana seiniä maalatessaan.",
         "google_linkki": "https://www.google.com/search?q=Antin+koulumatka+podcast+Antti+Holma",
         "lisatieto_linkki": "https://open.spotify.com/search/Antin%20matka",
         "alkupera": "podme",
@@ -6365,7 +6743,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Anni Keski-Heikkilä",
         "teos": "Euroviisut 2023 – esityksiin perehtyminen etukäteen",
         "paakategoria": "kulttuuri",
         "kategoriat": [
@@ -6373,7 +6751,7 @@ window.VALIDATION_DATA = [
           "televisio",
           "Euroviisut"
         ],
-        "kuvaus": "Tuomas suosittelee katsomaan kaikki euroviisuesitykset ja semifinaalit etukäteen ennen lauantain finaalia, jotta finaalikokemus on paljon rikkaampi.",
+        "kuvaus": "Anni suosittelee katsomaan kaikki euroviisuesitykset ja vähintään semifinaalit etukäteen ennen lauantain finaalia, jotta finaalikokemus on paljon rikkaampi.",
         "google_linkki": "https://www.google.com/search?q=Eurovision+2023+semifinaalit+esitykset",
         "lisatieto_linkki": "https://www.google.com/search?q=Eurovision+Song+Contest+2023",
         "alkupera": "",
@@ -6385,7 +6763,7 @@ window.VALIDATION_DATA = [
         "r_idx": 3,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Salla Vuorikoski",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Annihilation",
         "paakategoria": "elokuva",
         "kategoriat": [
@@ -6393,7 +6771,7 @@ window.VALIDATION_DATA = [
           "kauhu",
           "luonto"
         ],
-        "kuvaus": "Scifi-kauhuelokuva, joka perustuu Jeff VanderMeerin samannimiseen kirjaan. Kertoo mystisestä Area X -alueesta ja siellä tapahtuvista selittämättömistä luonnonilmiöistä.",
+        "kuvaus": "",
         "google_linkki": "https://www.google.com/search?q=Annihilation+2018+elokuva",
         "lisatieto_linkki": "https://www.imdb.com/title/tt2798920/",
         "alkupera": "",
@@ -6405,7 +6783,7 @@ window.VALIDATION_DATA = [
         "r_idx": 4,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Salla Vuorikoski",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Annihilation (kirja)",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -6413,7 +6791,7 @@ window.VALIDATION_DATA = [
           "kauhu",
           "äänikirja"
         ],
-        "kuvaus": "Jeff VanderMeerin Southern Reach -trilogian ensimmäinen osa, joka kertoo mystisestä Area X -alueesta. Salla on kuunnellut sen äänikirjana ja pitänyt sitä yllättävän jännittävänä.",
+        "kuvaus": "Jeff VanderMeerin Southern Reach -trilogian ensimmäinen osa, joka kertoo mystisestä Area X -alueesta. Tuomas on kuunnellut sen äänikirjana ja pitänyt sitä yllättävän jännittävänä, melkein kauhuna.",
         "google_linkki": "https://www.google.com/search?q=Annihilation+Jeff+VanderMeer+kirja",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Annihilation+Jeff+VanderMeer",
         "alkupera": "",
@@ -6425,7 +6803,7 @@ window.VALIDATION_DATA = [
         "r_idx": 5,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Salla Vuorikoski",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "True Detective – kausi 1",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -6433,7 +6811,7 @@ window.VALIDATION_DATA = [
           "draama",
           "mystiikka"
         ],
-        "kuvaus": "Salla Vuorikosken lempisarja, jonka hän on katsonut kolmatta kertaa putkeen. Matthew McConaughey tähdittää tätä mystistä ja tunnelmallista rikosdraama-mestariteosta.",
+        "kuvaus": "Tuomaksen lempisarja, jonka hän on katsonut jo kolmatta kertaa. Matthew McConaugheyn tähdittämä ensimmäinen kausi on mystinen ja tunnelmallinen rikosdraaman mestariteos.",
         "google_linkki": "https://www.google.com/search?q=True+Detective+kausi+1+HBO",
         "lisatieto_linkki": "https://www.imdb.com/title/tt2356777/",
         "alkupera": "",
@@ -6462,7 +6840,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Anni Keski-Heikkilä",
+        "suosittelija": "Anna-Sofia Berner",
         "teos": "Sanalouhos",
         "paakategoria": "muu",
         "kategoriat": [
@@ -6470,7 +6848,7 @@ window.VALIDATION_DATA = [
           "verkkopeli",
           "visailu"
         ],
-        "kuvaus": "Helsingin Sanomien julkaisema suomenkielinen sanapeli, jossa löydetään sanoja ruudukosta. Muistuttaa New York Timesin Strands-peliä.",
+        "kuvaus": "Helsingin Sanomien julkaisema suomenkielinen sanapeli, jossa ruudukosta etsitään sanoja. Sohvin mukaan se muistuttaa New York Timesin Strands-peliä mutta on parempi, koska se on suomeksi.",
         "google_linkki": "https://www.google.com/search?q=Sanalouhos+Helsingin+Sanomat",
         "lisatieto_linkki": "https://www.hs.fi/sanalouhos/",
         "alkupera": "",
@@ -6482,7 +6860,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Anni Keski-Heikkilä",
         "teos": "Pako Pohjois-Koreasta",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -6490,9 +6868,28 @@ window.VALIDATION_DATA = [
           "Pohjois-Korea",
           "ihmisoikeudet"
         ],
-        "kuvaus": "Ylen Ulkolinja-dokumentti, jossa seurataan Pohjois-Koreasta loikkaavia ihmisiä heidän vaarallisella matkallaan Kiinan, Vietnamin ja Laosin kautta Thaimaahan. Dokumentissa esiintyy myös eteläkorealainen pappi, joka järjestää loikkareiden pakoa.",
+        "kuvaus": "Ylen Ulkolinja-dokumentti, jossa seurataan Pohjois-Koreasta loikkaavia ihmisiä heidän vaarallisella matkallaan Kiinan, Vietnamin ja Laosin kautta Thaimaahan. Mukana on myös eteläkorealainen pappi, joka järjestää loikkareiden pakoa.",
         "google_linkki": "https://www.google.com/search?q=Pako+Pohjois-Koreasta+Ulkolinja+Yle",
         "lisatieto_linkki": "https://areena.yle.fi/hae?q=Pako+Pohjois-Koreasta",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Anna-Sofia Berner",
+        "teos": "Strands (The New York Times)",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "peli",
+          "sanapeli"
+        ],
+        "kuvaus": "New York Timesin uusi sanapeli, jossa ruudukosta etsitään teemaan liittyviä sanoja. Sohvi jäi siihen koukkuun, ja sen voi pelata Sanalouhoksen rinnalla.",
+        "google_linkki": "https://www.google.com/search?q=New+York+Times+Strands",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -6520,15 +6917,15 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Marko Junkkari",
-        "teos": "Robert Murdoch -erikoisraportti (New York Times)",
+        "teos": "Rupert Murdoch -erikoisraportti (New York Times)",
         "paakategoria": "artikkeli",
         "kategoriat": [
           "media",
           "journalismi",
           "sukudraama"
         ],
-        "kuvaus": "New York Timesin laaja erikoisraportti Robert Murdochista, jossa on haastateltu satoja ihmisiä kolmelta mantereelta puolen vuoden ajan. Käsittelee Murdochin mediaimperiumin historiaa ja perheen sisäistä valtakamppailua.",
-        "google_linkki": "https://www.google.com/search?q=New+York+Times+Robert+Murdoch+erikoisraportti+2019",
+        "kuvaus": "New York Timesin laaja erikoisraportti Rupert Murdochista, jota varten haastateltiin satoja ihmisiä kolmella mantereella puolen vuoden ajan. Käsittelee Murdochin mediaimperiumin historiaa ja perheen sisäistä valtakamppailua.",
+        "google_linkki": "https://www.google.com/search?q=New+York+Times+Rupert+Murdoch+Imperial+Ambitions+2019",
         "lisatieto_linkki": "https://www.nytimes.com/",
         "alkupera": "",
         "lisalinkit": [],
@@ -6652,7 +7049,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Maria Manner",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "The World in a Grain: The Story of Sand and How It Transformed Civilization",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -6750,15 +7147,15 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Salla Vuorikoski",
-        "teos": "Leave the World Behind",
+        "teos": "A House of Dynamite",
         "paakategoria": "elokuva",
         "kategoriat": [
           "jännitys",
           "ydinuhka",
           "poliittinen thriller"
         ],
-        "kuvaus": "Jännityselokuva, jossa Yhdysvalloissa havaitaan mannertenvälinen ohjus matkalla kohti Chicagoa. Elokuva tarkastelee samoja tapahtumia useista näkökulmista – tavallisesta sotilaasta presidenttiin – ja pitää katsojan jännittyneenä loppuun asti.",
-        "google_linkki": "https://www.google.com/search?q=Leave+the+World+Behind+elokuva",
+        "kuvaus": "Kathryn Bigelow'n jännityselokuva, jossa Yhdysvalloissa havaitaan kohti Chicagoa syöksyvä mannertenvälinen ohjus. Samat kriittiset minuutit nähdään useista näkökulmista tavallisesta sotilaasta presidenttiin, ja jännite pysyy loppuun asti.",
+        "google_linkki": "https://www.google.com/search?q=A+House+of+Dynamite",
         "lisatieto_linkki": "https://www.imdb.com/title/tt12747748/",
         "alkupera": "",
         "lisalinkit": [],
@@ -6786,7 +7183,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Marko Junkkari",
         "teos": "Kaija Koo: Taipumaton",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -6794,7 +7191,7 @@ window.VALIDATION_DATA = [
           "musiikki",
           "suomalainen"
         ],
-        "kuvaus": "Jouni K. Kemppaisen kirjoittama elämäkerta Kaija Kärkkäisestä. Hyvin kirjoitettu, syvällinen teos, jota ei meinaa laskea kädestä.",
+        "kuvaus": "Markon kollegan Jouni K. Kemppaisen kirjoittama elämäkerta Kaija Kärkkäisestä. Marko kehuu hyvin kirjoitettua, syvälle menevää teosta, jota ei meinaa laskea kädestä.",
         "google_linkki": "https://www.google.com/search?q=Kaija+Koo+Taipumaton+Jouni+K.+Kemppainen",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Kaija+Koo+Taipumaton+Kemppainen",
         "alkupera": "",
@@ -6806,7 +7203,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Maria Manner",
         "teos": "Ujuni Ahmed -podcast",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -6814,7 +7211,7 @@ window.VALIDATION_DATA = [
           "politiikka",
           "islam"
         ],
-        "kuvaus": "Ihmisoikeusaktivisti Ujuni Ahmedin podcast, jonka uusimmassa jaksossa keskustellaan Afganistanin tilanteesta, muslimimaiden hiljaisuudesta ja naisten asemasta islamissa. Vieraina Aziza Hosseini ja Sahra Alim.",
+        "kuvaus": "Ihmisoikeusaktivisti Ujuni Ahmedin podcast, jonka Marian suosittelemassa jaksossa keskustellaan Afganistanin tilanteesta, muslimimaiden hiljaisuudesta ja naisten asemasta islamissa. Vieraina Aziza Hosseini ja Sahra Alim.",
         "google_linkki": "https://www.google.com/search?q=Ujuni+Ahmed+podcast",
         "lisatieto_linkki": "https://open.spotify.com/search/Ujuni%20Ahmed",
         "alkupera": "kotimainen",
@@ -6827,7 +7224,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Tuomas Peltomäki",
-        "teos": "Piraneesi",
+        "teos": "Piranesi",
         "paakategoria": "kirja",
         "kategoriat": [
           "fantasia",
@@ -6835,7 +7232,7 @@ window.VALIDATION_DATA = [
           "filosofinen"
         ],
         "kuvaus": "Susanna Clarken toinen romaani, kaunis ja pohdiskeleva fantasiakirja miehestä nimeltä Piranesi, joka asuu loputtomassa rakennuksessa täynnä patsaita. Muuttuu vähitellen dekkarimaiseksi mysteeriksi.",
-        "google_linkki": "https://www.google.com/search?q=Piraneesi+Susanna+Clarke+kirja",
+        "google_linkki": "https://www.google.com/search?q=Piranesi+Susanna+Clarke",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Piranesi+Susanna+Clarke",
         "alkupera": "",
         "lisalinkit": [],
@@ -7113,17 +7510,17 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Matilda Jokinen",
-        "teos": "Juuri Hyvää",
+        "suosittelija": "Venla Kuokkanen",
+        "teos": "Juurihoito",
         "paakategoria": "kirja",
         "kategoriat": [
           "suomalainen kirjallisuus",
           "huumori",
           "draama"
         ],
-        "kuvaus": "Miikka Nousiaisen romaani vuodelta 2016, jossa isän kaipuu yhdistyy humoristiseen ihmiskuvaukseen ja kummallisiin sattumuksiin. Sopii syksyn tunnelmaan – huumoria ja kevyttä vakavuutta.",
-        "google_linkki": "https://www.google.com/search?q=Miikka+Nousiainen+Juuri+Hyv%C3%A4%C3%A4",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=Juuri+Hyv%C3%A4%C3%A4+Miikka+Nousiainen",
+        "kuvaus": "Miika Nousiaisen romaani vuodelta 2016, jossa isän kaipuu yhdistyy humoristiseen ihmiskuvaukseen ja kummallisiin sattumuksiin. Venlan mukaan se sopii syksyn tunnelmaan – huumoria ja kevyttä vakavuutta.",
+        "google_linkki": "https://www.google.com/search?q=Juurihoito+Miika+Nousiainen",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Juurihoito+Miika+Nousiainen",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -7398,16 +7795,16 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
-        "teos": "Kalorilaskuriappi (esim. MyFitnessPal)",
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Kalorilaskurisovellus (esim. FatSecret)",
         "paakategoria": "muu",
         "kategoriat": [
           "terveys",
           "ravitsemus",
           "sovellus"
         ],
-        "kuvaus": "Marko suosittelee kalorilaskuriappin lataamista vähintään viikoksi, jotta näkee konkreettisesti mitä syö. Appi hakee tiedot suomalaisesta Fineli-tietokannasta ja auttaa hahmottamaan ruokavalion koostumuksen.",
-        "google_linkki": "https://www.google.com/search?q=kalorilaskuri+appi+MyFitnessPal",
+        "kuvaus": "Tuomas suosittelee lataamaan kalorilaskurisovelluksen, kuten FatSecretin, ja seuraamaan sen avulla viikon tai kaksi, mitä syö. Sovellus hakee tiedot suomalaisesta Fineli-tietokannasta ja auttaa hahmottamaan ruokavalion koostumuksen.",
+        "google_linkki": "https://www.google.com/search?q=FatSecret+kalorilaskuri",
         "lisatieto_linkki": "https://www.myfitnesspal.com/",
         "alkupera": "",
         "lisalinkit": [],
@@ -7507,6 +7904,26 @@ window.VALIDATION_DATA = [
         "google_linkki": "https://www.google.com/search?q=Drive+to+Survive+Netflix+Formula+1",
         "lisatieto_linkki": "https://www.imdb.com/title/tt8289930/",
         "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Alma Onali",
+        "teos": "Vesa Rantasen haastattelu Ylen Ykkösaamussa",
+        "paakategoria": "podcast",
+        "kategoriat": [
+          "radio",
+          "urheilu",
+          "haastattelu"
+        ],
+        "kuvaus": "Ilta-Sanomien urheilutoimituksen esihenkilö Vesa Rantanen puhui Ylen Ykkösaamussa suoraan Olympiakomitean häirintäkohusta. Alma suositteli haastattelua sapekkaana urheilunäkökulmana tapaukseen.",
+        "google_linkki": "https://www.google.com/search?q=Vesa+Rantanen+Ykk%C3%B6saamu+Olympiakomitea",
+        "lisatieto_linkki": "",
+        "alkupera": "yle",
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
@@ -7630,7 +8047,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Maria Manner",
+        "suosittelija": "Marko Junkkari",
         "teos": "Is Amazon Unstoppable? (The New Yorker)",
         "paakategoria": "artikkeli",
         "kategoriat": [
@@ -7638,8 +8055,8 @@ window.VALIDATION_DATA = [
           "teknologia",
           "tutkiva journalismi"
         ],
-        "kuvaus": "Kahdeksantoista sivun kattava artikkeli Amazonin liiketoiminnasta, sen koiruuksista ja siitä, miten yhtiö hyödyntää alustaansa muiden yritysten kustannuksella.",
-        "google_linkki": "https://www.google.com/search?q=Amazon+New+Yorker+artikkeli+2019",
+        "kuvaus": "Kahdeksantoista sivun kattava New Yorkerin juttu Amazonin liiketoiminnasta ja koiruuksista, esimerkiksi siitä, miten yhtiö kopioi alustallaan menestyviä tuotteita omikseen. Markon mielestä jutussa on koottuna kaikki maailman pahuus.",
+        "google_linkki": "https://www.google.com/search?q=Is+Amazon+Unstoppable+Charles+Duhigg+New+Yorker",
         "lisatieto_linkki": "https://www.newyorker.com/magazine/2019/10/21/is-amazon-unstoppable",
         "alkupera": "",
         "lisalinkit": [],
@@ -7670,7 +8087,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Was It Worth It? (New York Magazine)",
         "paakategoria": "artikkeli",
         "kategoriat": [
@@ -7678,7 +8095,7 @@ window.VALIDATION_DATA = [
           "yhteiskunta",
           "naisasiat"
         ],
-        "kuvaus": "New York Magazinen artikkeli MeToo-liikkeen kaksivuotispäivänä, jossa tarkastellaan kriittisesti mitä liike on käytännössä tuonut uhreille ja onko oikeutta todella saatu.",
+        "kuvaus": "New York Magazinen artikkeli MeToo-liikkeen kaksivuotispäivänä, jossa Irin Carmon ja Amelia Schonbek kysyvät Harvey Weinsteinista kertoneilta naisilta, oliko se sen arvoista. Tuomaksen mielestä juttu on tärkeä mutta masentava.",
         "google_linkki": "https://www.google.com/search?q=Was+It+Worth+It+New+York+Magazine+MeToo+2019",
         "lisatieto_linkki": "https://nymag.com/",
         "alkupera": "",
@@ -8061,6 +8478,26 @@ window.VALIDATION_DATA = [
         "kuvaus": "Steve Collin kirjoittama tositapahtumiin perustuva teos 1980-luvun suuresta yritysvaltaustaistelusta Getty Oil -öljyyhtiön ympärillä. Huikea non-fiction-teos, joka kuvaa monimutkaisen valtataistelun lähes kärpäisenä katossa -metodilla.",
         "google_linkki": "https://www.google.com/search?q=The+Taking+of+Getty+Oil+Steve+Coll",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=The+Taking+of+Getty+Oil",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Anna-Sofia Berner",
+        "teos": "V13",
+        "paakategoria": "kirja",
+        "kategoriat": [
+          "tietokirja",
+          "oikeudenkäynti",
+          "terrorismi"
+        ],
+        "kuvaus": "Emmanuel Carrèren kirja Pariisin vuoden 2015 terrori-iskujen lähes vuoden kestäneestä oikeudenkäynnistä ja oikeussaliin syntyneestä yhteisöstä. Sohvin mukaan paikoin sekava mutta todella kiinnostava muistutus siitä ajasta.",
+        "google_linkki": "https://www.google.com/search?q=V13+Emmanuel+Carr%C3%A8re",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=V13+Emmanuel+Carr%C3%A8re",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -8464,7 +8901,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Marko Junkkari",
-        "teos": "A Very Stable Genius (suom. Minä yksin)",
+        "teos": "A Very Stable Genius",
         "paakategoria": "kirja",
         "kategoriat": [
           "politiikka",
@@ -8473,7 +8910,7 @@ window.VALIDATION_DATA = [
         ],
         "kuvaus": "Washington Postin toimittajien Philip Ruckerin ja Carol Leonnigin kirja Trumpin ensimmäisestä presidenttikaudesta ja Valkoisen talon sekasortoisista vuosista. Ilmestyi samana päivänä suomeksi nimellä Minä yksin – Donald Trump ja Valkoisen talon hullut päivät.",
         "google_linkki": "https://www.google.com/search?q=A+Very+Stable+Genius+Rucker+Leonnig",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=A+Very+Stable+Genius+Rucker+Leonnig",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=A+Very+Stable+Genius",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -8515,6 +8952,26 @@ window.VALIDATION_DATA = [
         "google_linkki": "https://www.google.com/search?q=Vege-messut+Helsinki",
         "lisatieto_linkki": "https://www.google.com/search?q=Vege-messut+Helsinki",
         "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Heikki Hiilamon haastattelu Ylen radiossa (Politiikkaradio)",
+        "paakategoria": "podcast",
+        "kategoriat": [
+          "radio",
+          "haastattelu",
+          "syntyvyys"
+        ],
+        "kuvaus": "Ylen radiohaastattelu, jossa professori Heikki Hiilamo selittää suomalaisten syntyvyyden romahdusta. Tuomas kehuu haastattelua sairaan mielenkiintoiseksi, vaikka sen sanoma on järkyttävä; hän ei muistanut varmasti, oliko ohjelma Politiikkaradio vai Ykkösaamu.",
+        "google_linkki": "https://www.google.com/search?q=Heikki+Hiilamo+Politiikkaradio+syntyvyys+2020",
+        "lisatieto_linkki": "https://open.spotify.com/search/Politiikkaradio",
+        "alkupera": "yle",
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
@@ -8660,16 +9117,16 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Maria Manner",
-        "teos": "Yhdeksäntoista – Ruotsin akatemian romahdus",
+        "teos": "Yhdeksästoista jäsen – Ruotsin akatemian romahdus",
         "paakategoria": "kirja",
         "kategoriat": [
           "tietokirja",
           "journalismi",
           "MeToo"
         ],
-        "kuvaus": "Matilda Gustafssonin tietokirja Ruotsin kulttuurieliitin romahduksesta, seksuaalisesta häirinnästä ja journalistisesta paljastusprosessista. Kirja kertoo Dagens Nyheterin paljastamasta kulttuuriprofiilista, joka tuomittiin raiskauksesta.",
-        "google_linkki": "https://www.google.com/search?q=Yhdeksäntoista+Ruotsin+akatemian+romahdus+Matilda+Gustafsson",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=Nineteen+Swedish+Academy+Matilda+Gustafsson",
+        "kuvaus": "Matilda Gustavssonin tietokirja Ruotsin kulttuurieliitistä, seksuaalisesta häirinnästä ja journalistisesta paljastusprosessista. Kirja kertoo Dagens Nyheterin paljastamasta kulttuurivaikuttajasta, joka tuomittiin lopulta raiskauksesta.",
+        "google_linkki": "https://www.google.com/search?q=Yhdeksästoista+jäsen+Matilda+Gustavsson",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Yhdeksästoista+jäsen+Matilda+Gustavsson",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -8974,6 +9431,26 @@ window.VALIDATION_DATA = [
         "kuvaus": "Susanna Päivärinnan uusi asiajournalismi-ohjelma IL-TV:ssä. Tuomas suosittelee seuraamaan ohjelmaa suurella mielenkiinnolla, vaikka ei ole vielä nähnyt sitä.",
         "google_linkki": "https://www.google.com/search?q=Sensuroimaton+P%C3%A4iv%C3%A4rinta+IL-TV",
         "lisatieto_linkki": "https://www.imdb.com/find/?q=Sensuroimaton+P%C3%A4iv%C3%A4rinta",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 1,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Marko Junkkari",
+        "teos": "Tulevaisuuden valtiopäivät (Porvoo)",
+        "paakategoria": "kulttuuri",
+        "kategoriat": [
+          "tapahtuma",
+          "politiikka",
+          "demokratia"
+        ],
+        "kuvaus": "Porvoossa järjestetty koko päivän tapahtuma, jossa pohdittiin demokratian tulevaisuutta ja rakennettiin kokonaan uusia puolueita. Marko piti tapahtumaa kunnianhimoisena ja hauskana seurata, koska valtioneuvosto piti siellä istuntonsa ensimmäistä kertaa julkisesti.",
+        "google_linkki": "https://www.google.com/search?q=Tulevaisuuden+valtiop%C3%A4iv%C3%A4t+Porvoo+2017",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -9467,6 +9944,26 @@ window.VALIDATION_DATA = [
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
+      },
+      {
+        "r_idx": 5,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Marko Junkkari",
+        "teos": "NFL-otteluiden katsominen tallenteelta",
+        "paakategoria": "urheilu",
+        "kategoriat": [
+          "amerikkalainen jalkapallo",
+          "NFL",
+          "Viaplay"
+        ],
+        "kuvaus": "Marko on innostunut amerikkalaisesta jalkapallosta ja katsoo Viaplayn NFL-otteluita mieluiten jälkikäteen tallenteelta. Kun mainoskatkot ja pelikatkot kelaa yli, ottelun ehtii katsoa reilussa puolessa tunnissa.",
+        "google_linkki": "https://www.google.com/search?q=NFL+Viaplay",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
       }
     ]
   },
@@ -9540,6 +10037,26 @@ window.VALIDATION_DATA = [
         "kuvaus": "HBO:n fantasiasarja, jonka uusi kausi on alkanut. Kertoo yhdeksästä eri maailmasta ja tytöstä, joka lähtee selvittämään mystistä tomua universumien välillä. Sopii koko perheelle.",
         "google_linkki": "https://www.google.com/search?q=His+Dark+Materials+HBO+sarja",
         "lisatieto_linkki": "https://www.imdb.com/title/tt5607976/",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Maria Manner",
+        "teos": "Yhdeksästoista jäsen – Ruotsin akatemian romahdus",
+        "paakategoria": "kirja",
+        "kategoriat": [
+          "tietokirja",
+          "journalismi",
+          "metoo"
+        ],
+        "kuvaus": "Matilda Gustavssonin tietokirja Ruotsin akatemian #metoo-skandaalista ja sen paljastaneesta journalistisesta prosessista. Maria kehottaa lukemaan sen heti, jos ei ole vielä lukenut.",
+        "google_linkki": "https://www.google.com/search?q=Yhdeksästoista+jäsen+Matilda+Gustavsson",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Yhdeksästoista+jäsen+Matilda+Gustavsson",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -9698,6 +10215,25 @@ window.VALIDATION_DATA = [
         "google_linkki": "https://www.google.com/search?q=aitojamakuja.fi+pienteurastamot+lähiruoka",
         "lisatieto_linkki": "https://www.aitojamakuja.fi",
         "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Hard Fork",
+        "paakategoria": "podcast",
+        "kategoriat": [
+          "teknologia",
+          "tekoäly"
+        ],
+        "kuvaus": "The New York Timesin teknologiapodcast, jossa NotebookLM:n kehittämisessä mukana ollut kirjailija Steven Johnson antoi Tuomaksen mukaan erinomaisen haastattelun. Tuomas kehuu podcastia muutenkin hyväksi.",
+        "google_linkki": "https://www.google.com/search?q=Hard+Fork+podcast",
+        "lisatieto_linkki": "https://open.spotify.com/search/Hard%20Fork",
+        "alkupera": "ulkomainen",
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
@@ -10219,15 +10755,15 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Hilla Körkkö",
-        "teos": "Linnanmäki",
+        "teos": "Taika-laite (Linnanmäki)",
         "paakategoria": "kulttuuri",
         "kategoriat": [
           "huvipuisto",
           "kesä",
           "Helsinki"
         ],
-        "kuvaus": "Helsinkiläinen huvipuisto Linnanmäki, jonne kannattaa mennä koulujen alettua, jolloin jonot ovat lyhyemmät. Kesän klassikkokäynti.",
-        "google_linkki": "https://www.google.com/search?q=Linnanmäki+Helsinki",
+        "kuvaus": "Linnanmäen Taika-laite, jossa Hillan mielestä pitää käydä kerran kesässä – mieluiten koulujen alettua, kun jonot ovat lyhyemmät.",
+        "google_linkki": "https://www.google.com/search?q=Taika+Linnanm%C3%A4ki",
         "lisatieto_linkki": "https://www.linnanmaki.fi",
         "alkupera": "",
         "lisalinkit": [],
@@ -10259,16 +10795,16 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Emil Elo",
-        "teos": "Suon villi laulu (Where the Crawdads Sing)",
+        "teos": "Suon villi laulu (Delia Owens)",
         "paakategoria": "kirja",
         "kategoriat": [
           "romaani",
           "esikoiskirja",
           "amerikkalainen kirjallisuus"
         ],
-        "kuvaus": "Delia Owensin, amerikkalaisen eläintieteilijän, esikoisromaani, josta tuli valtava bestseller Yhdysvalloissa. Poikkeuksellisen kauniisti kirjoitettu teos, joka sai lukijan ihastumaan lausetasolla.",
+        "kuvaus": "Yhdysvaltalaisen eläintieteilijä Delia Owensin ikääntyneenä kirjoittama esikoisromaani (Where the Crawdads Sing), josta tuli bestseller. Emil ihastui sen kauniiseen kieleen lausetasolla.",
         "google_linkki": "https://www.google.com/search?q=Suon+villi+laulu+Delia+Owens",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=Suon+villi+laulu+Delia+Owens",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Where+the+Crawdads+Sing",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -10295,14 +10831,14 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Matilda Jokinen",
+        "suosittelija": "Joona Aaltonen",
         "teos": "Indiana Jones ja kohtalonpyörä",
         "paakategoria": "elokuva",
         "kategoriat": [
           "seikkailu",
           "toiminta"
         ],
-        "kuvaus": "Uusin Indiana Jones -elokuva, jota Matilda odottaa innolla. Historiaa rakastava professori seikkailee aarteiden perässä tuttuun tapaan.",
+        "kuvaus": "Uusin Indiana Jones -elokuva, jota Joona odottaa innolla. Historiaa rakastava professori seikkailee aarteiden perässä tuttuun tapaan.",
         "google_linkki": "https://www.google.com/search?q=Indiana+Jones+ja+kohtalonpyörä",
         "lisatieto_linkki": "https://www.imdb.com/title/tt1462764/",
         "alkupera": "",
@@ -10314,7 +10850,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Joona Aaltonen",
+        "suosittelija": "Venla Kuokkanen",
         "teos": "Vankilakokeilu Skandinavian malliin (dokumentti)",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -10322,7 +10858,7 @@ window.VALIDATION_DATA = [
           "vankila",
           "yhteiskunta"
         ],
-        "kuvaus": "Kolmiosainen dokumentti Yle Areenassa, joka kertoo yhdysvaltalaisesta vankilasta, jossa on otettu oppia Ruotsin ja Skandinavian vankilanhoidosta. Rinnastaa karut amerikkalaiset vankilaolot pohjoismaiseen malliin.",
+        "kuvaus": "Kolmiosainen dokumentti Yle Areenassa, joka kertoo yhdysvaltalaisesta vankilasta, jossa on otettu oppia Ruotsin ja Skandinavian vankilanhoidosta. Venlan mukaan se rinnastaa karut amerikkalaiset vankilaolot pohjoismaiseen malliin.",
         "google_linkki": "https://www.google.com/search?q=vankilakokeilu+Skandinavian+malliin+dokumentti+Yle+Areena",
         "lisatieto_linkki": "https://areena.yle.fi/hae?q=vankilakokeilu+skandinavian+malliin",
         "alkupera": "",
@@ -10378,6 +10914,50 @@ window.VALIDATION_DATA = [
         "kuvaus": "Elokuvaohjaaja Errol Morrisin vuonna 2012 kirjoittama tietokirja, joka käy läpi Jeffrey MacDonaldin kolmoismurhaoikeudenkäynnin vuodelta 1979 ja kritisoi psykopaattidiagnoosin käyttöä oikeudessa. Silmiä avaava teos oikeudenmukaisuudesta ja psykologisista ennakkoluuloista.",
         "google_linkki": "https://www.google.com/search?q=A+Wilderness+of+Error+Errol+Morris",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=A+Wilderness+of+Error+Errol+Morris",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": true,
+        "epailyn_syyt": [
+          "ei_tunnettu"
+        ],
+        "suosittelija": "Sonja Saarikoski",
+        "teos": "Max Perkins: Editor of Genius",
+        "paakategoria": "kirja",
+        "kategoriat": [
+          "elämäkerta",
+          "kirjallisuus",
+          "kirjoittaminen"
+        ],
+        "kuvaus": "A. Scott Bergin elämäkerta F. Scott Fitzgeraldin, Ernest Hemingwayn ja Thomas Wolfen kustannustoimittajasta Max Perkinsistä. Sonjan mielestä se on opettavampi kirjoittamisopas kuin yksikään kirjoittamisen oppikirja ja samalla kuvaus aikansa New Yorkista.",
+        "google_linkki": "https://www.google.com/search?q=Max+Perkins+Editor+of+Genius+A.+Scott+Berg",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Max+Perkins+Editor+of+Genius",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": true,
+        "epailyn_syyt": [
+          "ei_tunnettu"
+        ],
+        "suosittelija": "Sonja Saarikoski",
+        "teos": "Nuoret ja lupaavat (Unge lovende)",
+        "paakategoria": "tv-sarja",
+        "kategoriat": [
+          "draama",
+          "komedia",
+          "norjalainen"
+        ],
+        "kuvaus": "Norjalainen komediadraamasarja nuorista aikuisista Oslossa. Sonjan mielestä se on paljon parempi kuin Skam, ja Sohvi pitää sitä hyvänä vinkkinä nyt kun Skam on ohi.",
+        "google_linkki": "https://www.google.com/search?q=Nuoret+ja+lupaavat+Unge+lovende",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=Unge+lovende",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -10865,7 +11445,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Salla Vuorikoski",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "The Rest Is History",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -10873,13 +11453,33 @@ window.VALIDATION_DATA = [
           "brittiläinen",
           "sivistys"
         ],
-        "kuvaus": "Brittiläinen historiapodcast, jossa Tom Holland ja Dominic Sandbrook käyvät läpi historiallisia tapahtumia viihdyttävällä ja sivistyneellä otteella. Erittäin suositeltava.",
+        "kuvaus": "Brittiläinen historiapodcast, jossa Tom Holland ja Dominic Sandbrook avaavat yksittäisten tapahtumien kautta kokonaisten maiden taustoja – Tuomas kuunteli esimerkiksi MM-kisamaiden erikoisjakson Marokon Riffin sodasta. Sivistynyt, mutta hauska ja terävä.",
         "google_linkki": "https://www.google.com/search?q=The+Rest+Is+History+podcast",
         "lisatieto_linkki": "https://open.spotify.com/search/The%20Rest%20Is%20History",
         "alkupera": "ulkomainen",
         "lisalinkit": [
           "https://podcasts.apple.com/fi/podcast/the-rest-is-history/id1537788786"
         ],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Salla Vuorikoski",
+        "teos": "Titanic",
+        "paakategoria": "elokuva",
+        "kategoriat": [
+          "draama",
+          "romantiikka",
+          "klassikko"
+        ],
+        "kuvaus": "James Cameronin klassikkoelokuva vuodelta 1997. Salla kertoi Cameronin tuoreesta hypotermiatutkimuksesta, jonka mukaan vain toinen Jackista ja Rosesta olisi voinut selvitä oven päällä – nyt elokuvan voi katsoa uudelleen sielu rauhassa.",
+        "google_linkki": "https://www.google.com/search?q=Titanic+1997+elokuva",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=Titanic+1997",
+        "alkupera": "",
+        "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
       }
@@ -11142,15 +11742,15 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Anna-Sofia Berner",
-        "teos": "Landman",
+        "teos": "The Lowdown",
         "paakategoria": "tv-sarja",
         "kategoriat": [
           "rikos",
           "komedia",
           "Amerikka"
         ],
-        "kuvaus": "Tv-sarja Oklahomasta, jossa Billy Bob Thornton esittää paikallista toimittajaa, joka alkaa selvittää mahtisuvun konnantekojen ja epäilyttävän kuoleman salaisuuksia. Koominen pohjavire ja antisankarihahmo tekevät siitä viihdyttävää katsottavaa.",
-        "google_linkki": "https://www.google.com/search?q=Landman+tv-sarja",
+        "kuvaus": "Oklahomaan sijoittuva Disney+:n sarja, jossa Ethan Hawke esittää paikallista renttutoimittajaa, joka alkaa selvittää mahtisuvun konnuuksia ja sitä, oliko itsemurhaksi väitetty kuolema sittenkin murha. Koominen pohjavire ja antisankarihahmo tekevät siitä Sohvin mielestä ilon katsoa.",
+        "google_linkki": "https://www.google.com/search?q=The+Lowdown+tv-sarja+Ethan+Hawke",
         "lisatieto_linkki": "https://www.imdb.com/title/tt14186672/",
         "alkupera": "",
         "lisalinkit": [],
@@ -11414,6 +12014,46 @@ window.VALIDATION_DATA = [
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
+      },
+      {
+        "r_idx": 6,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Vallisaari",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "retkeily",
+          "Helsinki",
+          "nykytaide"
+        ],
+        "kuvaus": "Helsingin edustalla oleva Vallisaari, jossa on myös Helsinki Biennaalin nykytaidenäyttely. Tuomas suosittelee lähtemään myöhään illalla ja palaamaan viimeisellä lautalla auringonlaskun aikaan, kun kaupungin valot syttyvät.",
+        "google_linkki": "https://www.google.com/search?q=Vallisaari+Helsinki",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 7,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Salla Vuorikoski",
+        "teos": "NS-Dokumentationszentrum München",
+        "paakategoria": "kulttuuri",
+        "kategoriat": [
+          "museo",
+          "historia",
+          "München"
+        ],
+        "kuvaus": "Münchenin natsiajan hallintorakennusten alueella sijaitseva nelikerroksinen museo, joka kertoo kaupungin luisumisesta natsismiin ja siitä irtautumisesta nykypäivään asti. Salla laskee sen kolmen parhaan näkemänsä museon joukkoon, ja vieressä on rakennus, jossa Münchenin sopimus allekirjoitettiin.",
+        "google_linkki": "https://www.google.com/search?q=NS-Dokumentationszentrum+M%C3%BCnchen",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
       }
     ]
   },
@@ -11457,7 +12097,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Anni Keski-Heikkilä",
+        "suosittelija": "Inkeri Harju",
         "teos": "Stepa – uusi levy",
         "paakategoria": "musiikki",
         "kategoriat": [
@@ -11465,7 +12105,7 @@ window.VALIDATION_DATA = [
           "suomalainen musiikki",
           "hip-hop"
         ],
-        "kuvaus": "Suomalaisen räppäri Stepan tuore levy, jossa on kauniisti käytetty suomen kieltä. Sisältää muun muassa biisin 'Oulu' Oulu-henkisille kuuntelijoille.",
+        "kuvaus": "Suomalaisen räppäri Stepan tuore levy, jossa suomen kieltä käytetään kauniisti. Inkeri nostaa esiin erityisesti Oulu-aiheisen biisin kaikille Oulu-mielisille.",
         "google_linkki": "https://www.google.com/search?q=Stepa+räppäri+uusi+levy+2022",
         "lisatieto_linkki": "https://open.spotify.com/search/Stepa%20r%C3%A4pp%C3%A4ri",
         "alkupera": "",
@@ -11497,7 +12137,7 @@ window.VALIDATION_DATA = [
         "r_idx": 3,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Joona Aaltonen",
+        "suosittelija": "Anni Keski-Heikkilä",
         "teos": "Politiikka-Suomi – audiohenkilökuvat (podcast)",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -11505,7 +12145,7 @@ window.VALIDATION_DATA = [
           "dokumentti",
           "Suomi"
         ],
-        "kuvaus": "Dokumenttisarja Politiikka-Suomen haastatteluihin pohjautuvat audiohenkilökuvat eri poliitikoista. Erityisesti jo politiikasta vetäytyneiden poliitikkojen rehellinen puhe tekee sarjasta kiinnostavan.",
+        "kuvaus": "Dokumenttisarja Politiikka-Suomen haastatteluihin pohjautuvat audiohenkilökuvat eri poliitikoista. Anni kuuntelee niitä nyt ensimmäistä kertaa ja pitää parhaina jo politiikasta vetäytyneiden poliitikkojen rehellisiä henkilökuvia.",
         "google_linkki": "https://www.google.com/search?q=Politiikka-Suomi+audiohenkilökuvat+podcast",
         "lisatieto_linkki": "https://supla.fi/haku?search_term=Politiikka-Suomi",
         "alkupera": "kotimainen",
@@ -11689,7 +12329,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Anna-Sofia Berner",
-        "teos": "The Upshot -kolumni (New York Times, Thomas Edsall)",
+        "teos": "Thomas B. Edsallin kolumni (The New York Times)",
         "paakategoria": "artikkeli",
         "kategoriat": [
           "politiikka",
@@ -11697,8 +12337,8 @@ window.VALIDATION_DATA = [
           "journalismi"
         ],
         "kuvaus": "New York Timesin kolumnisti Thomas Edsallin säännöllinen kolumni, jossa hän kokoaa tutkijoiden näkemyksiä ajankohtaisista yhteiskunnallisista kysymyksistä. Hyvä lääke yhteiskuntatieteen kaipuuseen.",
-        "google_linkki": "https://www.google.com/search?q=New+York+Times+The+Upshot+Thomas+Edsall+column",
-        "lisatieto_linkki": "https://www.google.com/search?q=New+York+Times+The+Upshot+Thomas+Edsall+column",
+        "google_linkki": "https://www.google.com/search?q=Thomas+B.+Edsall+New+York+Times+column",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -11786,16 +12426,16 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Tuomas Peltomäki",
-        "teos": "The Kitchen Wise (Keys to Good Cooking)",
+        "teos": "KitchenWise (Shirley O. Corriher)",
         "paakategoria": "kirja",
         "kategoriat": [
           "keittokirja",
           "ruokatiede",
           "kokkaus"
         ],
-        "kuvaus": "Keittokirja, joka selittää ruoanlaiton tieteelliset perusteet tavalliselle kotikokille ilman liiallista kemian jargonia. Askel tai kaksi peruskeittokirjaa ylöspäin.",
-        "google_linkki": "https://www.google.com/search?q=Keys+to+Good+Cooking+J.+Kenji+Lopez-Alt",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=Keys+to+Good+Cooking",
+        "kuvaus": "Ruokakemisti Shirley O. Corriherin keittokirja, joka selittää ruoanlaiton tieteelliset perusteet tavalliselle kotikokille ilman liiallista kemian jargonia. Tuomaksen mukaan askel tai kaksi peruskeittokirjaa ylöspäin.",
+        "google_linkki": "https://www.google.com/search?q=KitchenWise+Shirley+O.+Corriher",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=KitchenWise+Shirley+Corriher",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -11805,7 +12445,7 @@ window.VALIDATION_DATA = [
         "r_idx": 3,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "We Own This City",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -11813,7 +12453,7 @@ window.VALIDATION_DATA = [
           "draama",
           "David Simon"
         ],
-        "kuvaus": "David Simonin uusi HBO-sarja. Suosittelija mainitsee sen ohimennen The Wiren tekijän uutena teoksena, mutta ei ole itse vielä nähnyt sitä.",
+        "kuvaus": "David Simonin uusi HBO-sarja. Tuomas mainitsee sen ohimennen The Wiren tekijän uutena teoksena, mutta ei ole itse vielä nähnyt sitä.",
         "google_linkki": "https://www.google.com/search?q=We+Own+This+City+HBO",
         "lisatieto_linkki": "https://www.imdb.com/title/tt14192504/",
         "alkupera": "",
@@ -11958,7 +12598,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "It's Official: Russiagate Is This Generation's WMD",
         "paakategoria": "artikkeli",
         "kategoriat": [
@@ -11966,9 +12606,29 @@ window.VALIDATION_DATA = [
           "media",
           "Yhdysvallat"
         ],
-        "kuvaus": "Matt Taibbi kirjoitti analyyttisen ja brutaalin tekstin Trumpin, Muellerin tutkinnan ja median suhteesta. Marko Junkkari kuvailee sitä erittäin hyväksi, tiukaksi ja hienoksi tekstiksi.",
+        "kuvaus": "Matt Taibbi kirjoitti analyyttisen ja brutaalin tekstin Trumpin, Muellerin tutkinnan ja median suhteesta. Tuomas kuvailee sitä erittäin hyväksi, tiukaksi ja hienoksi tekstiksi.",
         "google_linkki": "https://www.google.com/search?q=It%27s+Official+Russiagate+Is+This+Generation%27s+WMD+Matt+Taibbi",
         "lisatieto_linkki": "https://www.google.com/search?q=Matt+Taibbi+Russiagate+WMD+Medium",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Aino Frilander",
+        "teos": "Ranskalaisia käsittelevä juttu (Financial Times Weekend)",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "ruoka",
+          "Lontoo",
+          "Financial Times"
+        ],
+        "kuvaus": "Financial Timesin viikonloppuliitteen koko sivun juttu siitä, miten perinteikkäät lontoolaiset fish and chips -paikat valmistavat täydelliset ranskalaiset. Aino merkitsi kaikki jutun paikat Google Mapsiin.",
+        "google_linkki": "https://www.google.com/search?q=Financial+Times+Weekend+chips+London+chip+shops+2019",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -12035,7 +12695,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Thomas Merton: The Monk Who Became a Prophet (The New Yorker)",
         "paakategoria": "artikkeli",
         "kategoriat": [
@@ -12043,9 +12703,29 @@ window.VALIDATION_DATA = [
           "elämäkerta",
           "New Yorker"
         ],
-        "kuvaus": "New Yorker -lehden artikkeli katolilaisesta munkista Thomas Mertonista, jota pidetään modernina profeettana. Marko Junkkari suosittelee sitä yllättävän hienona ja humaanina lukukokemuksena.",
+        "kuvaus": "New Yorker -lehden artikkeli katolilaisesta munkista Thomas Mertonista, jota pidetään modernina profeettana. Tuomas suosittelee sitä yllättävän hienona ja humaanina lukukokemuksena.",
         "google_linkki": "https://www.google.com/search?q=Thomas+Merton+The+Monk+Who+Became+a+Prophet+New+Yorker",
         "lisatieto_linkki": "https://www.newyorker.com/books/under-review/thomas-merton-the-monk-who-became-a-prophet",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Marko Junkkari",
+        "teos": "Antton Rönnholmin Kalevala-mittainen sote-runo",
+        "paakategoria": "kulttuuri",
+        "kategoriat": [
+          "runous",
+          "politiikka",
+          "huumori"
+        ],
+        "kuvaus": "SDP:n puoluesihteeri Antton Rönnholm julkaisi Kalevalan päivänä Facebookissa pitkän Kalevala-mittaisen runon sote-uudistuksesta. Marko lukee siitä otteita ja ihastelee, miten valinnanvapauden palvelusetelit on saatu runomittaan.",
+        "google_linkki": "https://www.google.com/search?q=Antton+Rönnholm+Kalevala+sote+runo",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -12073,15 +12753,15 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Marko Junkkari",
-        "teos": "Many Mistakes – kirja omista mokista ja epäonnistumisista",
+        "teos": "Money Men",
         "paakategoria": "kirja",
         "kategoriat": [
           "itsensä kehittäminen",
           "huumori"
         ],
-        "kuvaus": "Marko Junkkari suosittelee tätä kirjaa, jonka kirjoittaja on Dan MacCrum. Kirja käsittelee omia mokia ja epäonnistumisia.",
-        "google_linkki": "https://www.google.com/search?q=Many+Mistakes+Dan+MacCrum",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=Many+Mistakes+Dan+MacCrum",
+        "kuvaus": "Financial Timesin tutkivan toimittajan Dan McCrumin kirja saksalaisen maksunvälittäjä Wirecardin huijauksen paljastamisesta. Marko kehuu, miten tyylikkäästi kirjoittaja kertoo myös omista mokistaan ja epäonnistumisistaan.",
+        "google_linkki": "https://www.google.com/search?q=Money+Men+Dan+McCrum",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Money+Men+Dan+McCrum",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -12131,7 +12811,7 @@ window.VALIDATION_DATA = [
         "r_idx": 3,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Ville Ranta – pilapiirtäjä",
         "paakategoria": "kulttuuri",
         "kategoriat": [
@@ -12139,7 +12819,7 @@ window.VALIDATION_DATA = [
           "pilapiirros",
           "suomalainen kulttuuri"
         ],
-        "kuvaus": "Marko Junkkari suosittelee Ville Rantaa Suomen parhaana satiirikkona, joka pitää pintansa vuodesta toiseen erinomaisilla pilapiirroksissaan.",
+        "kuvaus": "Tuomaksen mielestä pilapiirtäjä Ville Ranta on yhä Suomen paras satiirikko, joka pitää pintansa vuodesta toiseen erinomaisilla pilapiirroksillaan.",
         "google_linkki": "https://www.google.com/search?q=Ville+Ranta+pilapiirtäjä",
         "lisatieto_linkki": "https://www.google.com/search?q=Ville+Ranta+pilapiirrokset",
         "alkupera": "",
@@ -12436,6 +13116,25 @@ window.VALIDATION_DATA = [
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Marko Junkkari",
+        "teos": "Eduskunnan kyselytunti",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "politiikka",
+          "eduskunta"
+        ],
+        "kuvaus": "Eduskunnan torstainen kyselytunti kello 16, jota voi seurata suorana verkkolähetyksenä. Marko veikkaa, että Sirpa Paateron postikohu tekee keskustelusta ainutlaatuisen sekavan ja omituisen, ja suosittelee kyselytuntia kaikkina muinakin torstaina.",
+        "google_linkki": "https://www.google.com/search?q=eduskunnan+kyselytunti+verkkolähetys",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
       }
     ]
   },
@@ -12708,7 +13407,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Maria Manner",
-        "teos": "Muistissanne kiinni",
+        "teos": "Toisissamme kiinni (Vivian Gornick)",
         "paakategoria": "kirja",
         "kategoriat": [
           "muistelmat",
@@ -12716,8 +13415,8 @@ window.VALIDATION_DATA = [
           "klassikko"
         ],
         "kuvaus": "Vivian Gornickin klassikkomuistelmateos 1980-luvun New Yorkista, jossa hän kävelee vanhan äitinsä kanssa pitkin katuja ja muistelee lapsuuttaan New Yorkin juutalaiskortteleissa.",
-        "google_linkki": "https://www.google.com/search?q=Vivian+Gornick+Muistissanne+kiinni",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=Vivian+Gornick+Fierce+Attachments",
+        "google_linkki": "https://www.google.com/search?q=Vivian+Gornick+Toisissamme+kiinni",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Vivian+Gornick+Toisissamme+kiinni",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -13334,7 +14033,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Salla Vuorikoski",
         "teos": "Norjan hiihtotähdet",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -13354,7 +14053,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Marko Junkkari",
         "teos": "Political Gabfest",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -13362,7 +14061,7 @@ window.VALIDATION_DATA = [
           "Amerikka",
           "uutisanalyysi"
         ],
-        "kuvaus": "Amerikkalainen politiikkapodcast, joka käsittelee maailman tapahtumia viisaasti ja tiiviisti. Toimii osittain inspiraationa Uutisraportti-podcastille.",
+        "kuvaus": "Amerikkalainen politiikkapodcast, joka käsittelee maailman tapahtumia viisaasti ja tiiviisti. Marko kuunteli sitä pitkällä automatkalla Lapista, ja se on toiminut osittain esikuvana Uutisraportti-podcastille.",
         "google_linkki": "https://www.google.com/search?q=Political+Gabfest+podcast",
         "lisatieto_linkki": "https://open.spotify.com/search/Political%20Gabfest",
         "alkupera": "ulkomainen",
@@ -13376,7 +14075,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Salla Vuorikoski",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Obscure Islands (amanvir.com/obscure-islands)",
         "paakategoria": "muu",
         "kategoriat": [
@@ -13479,8 +14178,8 @@ window.VALIDATION_DATA = [
           "rentoutuminen"
         ],
         "kuvaus": "Antti Holman rento ja käsikirjoittamaton podcast, jossa hän juttelee vapaasti arkipäiväisistä asioista automatkallaan. Kuuntelijoille tulee hyvä mieli.",
-        "google_linkki": "https://www.google.com/search?q=Antti+Holman+koulumatka+podcast",
-        "lisatieto_linkki": "https://open.spotify.com/search/Antin%20matka",
+        "google_linkki": "https://www.google.com/search?q=Antin+koulumatka+podcast",
+        "lisatieto_linkki": "https://open.spotify.com/search/Antin%20koulumatka",
         "alkupera": "podme",
         "lisalinkit": [],
         "antisuositus": false,
@@ -13522,6 +14221,25 @@ window.VALIDATION_DATA = [
         "google_linkki": "",
         "lisatieto_linkki": "",
         "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Making Sense with Sam Harris: jakso Timothy Snyderin kanssa",
+        "paakategoria": "podcast",
+        "kategoriat": [
+          "historia",
+          "turvallisuuspolitiikka"
+        ],
+        "kuvaus": "Sam Harrisin podcastin jakso, jossa Yalen historian professori Timothy Snyder keskustelee siitä, miten Yhdysvalloissa on alettu käydä samantyyppistä ydinasekeskustelua kuin Suomessa. Tuomaksen mielestä jakso oli todella hyvä.",
+        "google_linkki": "https://www.google.com/search?q=Sam+Harris+Making+Sense+Timothy+Snyder",
+        "lisatieto_linkki": "https://open.spotify.com/search/Making%20Sense%20Sam%20Harris%20Timothy%20Snyder",
+        "alkupera": "ulkomainen",
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
@@ -13798,7 +14516,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuija Siltamäki",
         "teos": "Radio Sodoma, toinen tuotantokausi",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -13806,7 +14524,7 @@ window.VALIDATION_DATA = [
           "komedia",
           "Yle Areena"
         ],
-        "kuvaus": "Antti Holman kirjoittama ja näyttelemä radiokuunnelma, jonka toinen tuotantokausi on saatavilla Yle Areenassa. Tällä kaudella Sodomaniemen paikallisradiossa kamppaillaan organisaatiouudistuksen kanssa.",
+        "kuvaus": "Antti Holman kirjoittama ja näyttelemä radiokuunnelma, jonka toinen tuotantokausi on Yle Areenassa. Tuijan mukaan sitä kannattaa kuunnella mieluummin kuin mitään muuta – tällä kaudella Sodomaniemen paikallisradiossa kamppaillaan organisaatiouudistuksen kanssa.",
         "google_linkki": "https://www.google.com/search?q=Radio+Sodoma+toinen+tuotantokausi+Yle+Areena",
         "lisatieto_linkki": "https://areena.yle.fi/hae?q=Radio+Sodoma&service=radio",
         "alkupera": "yle",
@@ -13990,6 +14708,25 @@ window.VALIDATION_DATA = [
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Salla Vuorikoski",
+        "teos": "Siivoa pakastin välillä",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "arki",
+          "kotitalous"
+        ],
+        "kuvaus": "Salla neuvoo käymään pakastimen sisällön välillä läpi: kun pakastin hajosi yllättäen arkiaamuna, sen uumenista paljastui unohtuneita pullia.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
       }
     ]
   },
@@ -14155,7 +14892,7 @@ window.VALIDATION_DATA = [
           "poliittinen kriisi"
         ],
         "kuvaus": "Romaani, joka kuvaa Venezuelan poliittista kriisiä ja arkea. Suositellaan, koska taide voi välittää poliittisia kriisejä paremmin kuin uutiset.",
-        "google_linkki": "https://www.google.com/search?q=Caracasissa+on+vielä+yö",
+        "google_linkki": "https://www.google.com/search?q=Caracasissa+on+vielä+yö+Karina+Sainz+Borgo",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Caracasissa+on+vielä+yö",
         "alkupera": "",
         "lisalinkit": [],
@@ -14277,7 +15014,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Maria Manner",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Awakenings (Heräämisiä)",
         "paakategoria": "elokuva",
         "kategoriat": [
@@ -14285,9 +15022,28 @@ window.VALIDATION_DATA = [
           "lääketiede",
           "1990-luku"
         ],
-        "kuvaus": "Robin Williamsin tähdittämä koskettava draama vuodelta 1990, joka perustuu neurologi Oliver Sacksin omakohtaiseen kirjaan. Elokuva kertoo potilaista, jotka ovat vuosikymmeniä olleet oman kehonsa vankina von Economon taudin vuoksi, ja lääkäristä joka yrittää herättää heidät elämään L-dopa-lääkkeellä.",
+        "kuvaus": "Robin Williamsin tähdittämä koskettava draama vuodelta 1990, joka perustuu neurologi Oliver Sacksin kirjaan. Elokuva kertoo potilaista, jotka ovat vuosikymmeniä olleet oman kehonsa vankina von Economon taudin vuoksi, ja lääkäristä joka yrittää herättää heidät elämään L-dopa-lääkkeellä.",
         "google_linkki": "https://www.google.com/search?q=Awakenings+1990+elokuva",
         "lisatieto_linkki": "https://www.imdb.com/title/tt0099077/",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Maria Manner",
+        "teos": "Diego Maradona (dokumentti)",
+        "paakategoria": "elokuva",
+        "kategoriat": [
+          "dokumentti",
+          "jalkapallo"
+        ],
+        "kuvaus": "Yle Areenassa nähty dokumenttielokuva jalkapallolegenda Diego Maradonasta, jonka Maria kehuu ihanaksi, sympaattiseksi ja hyvin tehdyksi. Suositus tuli Maradonan kuoleman jälkeisellä viikolla.",
+        "google_linkki": "https://www.google.com/search?q=Diego+Maradona+dokumentti+Yle+Areena",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=Diego+Maradona+2019",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -14488,16 +15244,36 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Marko Junkkari",
         "teos": "One Battle After Another",
         "paakategoria": "elokuva",
         "kategoriat": [
           "draama",
           "Paul Thomas Anderson"
         ],
-        "kuvaus": "Paul Thomas Andersonin ohjaama elokuva, joka saa ensi-iltansa Suomessa. Podcastissa kehuttiin sitä runsaasti ja suositeltiin lämpimästi.",
+        "kuvaus": "Paul Thomas Andersonin ohjaama uutuuselokuva, joka saa ensi-iltansa Suomessa. Marko nosti sen kovasti kehuttuna leffana, joka pitää nähdä.",
         "google_linkki": "https://www.google.com/search?q=One+Battle+After+Another+Paul+Thomas+Anderson",
         "lisatieto_linkki": "https://www.imdb.com/title/tt30144839/",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Salla Vuorikoski",
+        "teos": "Eddington",
+        "paakategoria": "elokuva",
+        "kategoriat": [
+          "musta komedia",
+          "trilleri",
+          "salaliittoteoriat"
+        ],
+        "kuvaus": "Ari Asterin korona-aikaan pikkukaupunkiin sijoittuva elokuva, jossa sheriffi (Joaquin Phoenix) haastaa pormestarin (Pedro Pascal) ja tapahtumat kääntyvät yhä oudommiksi. Salla suosittelee pitkää mutta viihdyttävää elokuvaa etenkin rajuista käänteistä pitäville.",
+        "google_linkki": "https://www.google.com/search?q=Eddington+elokuva+2025",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=Eddington",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -14758,7 +15534,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Alma Onali",
+        "suosittelija": "Tuija Siltamäki",
         "teos": "Jos tämä on ihminen",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -14766,7 +15542,7 @@ window.VALIDATION_DATA = [
           "holokausti",
           "muistelmat"
         ],
-        "kuvaus": "Primo Levin omakohtainen teos Auschwitzin keskitysleirin kauhuista ja ihmisyyden merkityksestä äärimmäisissä olosuhteissa. Suositellaan asioiden mittasuhteiden palauttamiseksi.",
+        "kuvaus": "Primo Levin omakohtainen teos Auschwitzin keskitysleirin kauhuista ja ihmisyyden katoamisesta ja palaamisesta äärimmäisissä olosuhteissa. Tuija suosittelee sitä asioiden mittasuhteiden palauttamiseksi.",
         "google_linkki": "https://www.google.com/search?q=Jos+t%C3%A4m%C3%A4+on+ihminen+Primo+Levi",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Jos+t%C3%A4m%C3%A4+on+ihminen",
         "alkupera": "",
@@ -14873,7 +15649,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Iida Sofia Hirvonen",
+        "suosittelija": "Onni Niemi",
         "teos": "Koiria ja ihmisiä",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -14881,7 +15657,7 @@ window.VALIDATION_DATA = [
           "eläimet",
           "dokumentti"
         ],
-        "kuvaus": "Panu Hietasen podcast Yle Areenassa, joka käsittelee koirien ja ihmisen yhteen nivoutunutta historiaa tutkimusmatkoilta sotatantereille ja kansainväliseen politiikkaan. Aiheina muun muassa koira tiibetiläisessä buddhalaisuudessa, eläinteologia ja koira kylmän sodan aikana.",
+        "kuvaus": "Panu Hietanevan Yle Areenan podcast koiran ja ihmisen yhteen nivoutuneesta historiasta tutkimusmatkoilta sotatantereille ja kansainväliseen politiikkaan. Onni suosittelee sitä jaksojen otsikoiden perusteella: aiheina muun muassa koira tiibetiläisessä buddhalaisuudessa, eläinteologia ja koira kylmässä sodassa.",
         "google_linkki": "https://www.google.com/search?q=Koiria+ja+ihmisi%C3%A4+Panu+Hietanen+podcast",
         "lisatieto_linkki": "https://areena.yle.fi/hae?q=Koiria+ja+ihmisi%C3%A4&service=radio",
         "alkupera": "yle",
@@ -14893,7 +15669,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Onni Niemi",
+        "suosittelija": "Alma Onali",
         "teos": "Antti Holman oopperajuhlat",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -14901,10 +15677,50 @@ window.VALIDATION_DATA = [
           "kulttuuri",
           "huumori"
         ],
-        "kuvaus": "Antti Holman tekemä hauska oopperaaiheinen podcast Yle Areenassa. Kevyttä ja viihdyttävää kuunneltavaa, jossa Holma esittelee oopperaa omalla tyylillään ilman loukkaavuutta.",
+        "kuvaus": "Antti Holman Ylelle tekemä hauska oopperaa käsittelevä podcast. Alma epäili aluksi aihetta, mutta pitää sarjaa kevyenä ja viihdyttävänä kuunneltavana, jossa Holma on hauska loukkaamatta ketään.",
         "google_linkki": "https://www.google.com/search?q=Antti+Holman+oopperajuhlat+Yle",
         "lisatieto_linkki": "https://areena.yle.fi/hae?q=Antti+Holman+oopperajuhlat&service=radio",
         "alkupera": "yle",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Iida Sofia Hirvonen",
+        "teos": "Funeral Parade of Roses",
+        "paakategoria": "elokuva",
+        "kategoriat": [
+          "japanilainen elokuva",
+          "klassikko",
+          "Cinema Orion"
+        ],
+        "kuvaus": "Toshio Matsumoton japanilainen uuden aallon elokuva vuodelta 1969, josta Cinema Orion esitti 4K-restauroidun version. Elokuva kuvaa Tokion alamaailmaa ja underground-yöelämää, jossa transihmiset seikkailevat; Iida Sofia odotti innolla pääsevänsä katsomaan sitä koronakevään jälkeen.",
+        "google_linkki": "https://www.google.com/search?q=Funeral+Parade+of+Roses",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=Funeral+Parade+of+Roses",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Alma Onali",
+        "teos": "Wind of Change",
+        "paakategoria": "podcast",
+        "kategoriat": [
+          "tutkiva journalismi",
+          "musiikki",
+          "kylmä sota"
+        ],
+        "kuvaus": "Patrick Radden Keefen tutkiva podcast-sarja huhusta, jonka mukaan CIA olisi kirjoittanut Scorpionsin hitin Wind of Change. Alma suosittelee sitä jo kolmatta kertaa Uutisraportissa.",
+        "google_linkki": "https://www.google.com/search?q=Wind+of+Change+podcast",
+        "lisatieto_linkki": "https://open.spotify.com/search/Wind%20of%20Change%20podcast",
+        "alkupera": "ulkomainen",
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
@@ -15064,7 +15880,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Marko Junkkari",
-        "teos": "Stenbäck",
+        "teos": "Stenbeck",
         "paakategoria": "tv-sarja",
         "kategoriat": [
           "ruotsalainen draama",
@@ -15072,7 +15888,7 @@ window.VALIDATION_DATA = [
           "sukutarina"
         ],
         "kuvaus": "Ruotsalainen tosipohjainen draamasarja Jan Stenbeckistä ja Kinnevik-sukuyhtiöstä. Kertoo Ruotsin muuttumisesta ja mainostelevision synnystä sekä sukutraumasta.",
-        "google_linkki": "https://www.google.com/search?q=Stenb%C3%A4ck+tv-sarja+Yle+Areena",
+        "google_linkki": "https://www.google.com/search?q=Stenbeck+sarja+Yle+Areena",
         "lisatieto_linkki": "https://www.imdb.com/title/tt27923524/",
         "alkupera": "",
         "lisalinkit": [],
@@ -15211,6 +16027,63 @@ window.VALIDATION_DATA = [
         "kuvaus": "Outo ja mahtava some-tili, jossa julkaistaan visuaalisesti kummallisia ja yllättäviä videoita ja kuvia. Yli kaksi miljoonaa seuraajaa. Joka postaus saa sanomaan ääneen: mikä toi on?",
         "google_linkki": "https://www.google.com/search?q=love.wats+instagram",
         "lisatieto_linkki": "https://www.instagram.com/love.wats/",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      }
+    ]
+  },
+  {
+    "j_idx": 62,
+    "jakso_id": "tag:soundcloud,2010:tracks/611206827",
+    "jakso_otsikko": "25.4.2019: Äitiys ja johtajuus, hallitusneuvottelut, EU-vaalit, Sri Lanka",
+    "paivamaara": "25.4.2019",
+    "audio_url": "https://podcasts.captivate.fm/media/1b568a44-bd3c-46e0-9476-54e03e7448b3/611206827-uutisraportti-2542019-aitiys-ja-johtajuus-hallitusneu.mp3",
+    "kesto_sek": 4032,
+    "kesto_str": "01:07:12",
+    "rss_osallistujat": [
+      "Aino Frilander",
+      "Marko Junkkari",
+      "Tuomas Peltomäki"
+    ],
+    "rss_kuvaus": "Tämän viikon jaksossa Tuomas Peltomäki, Marko Junkkari ja Aino Frilander keskustelevat Annika Saarikon valinnasta – hän valitsi oman vauvansa puoluejohdon sijaan, ja tämä avasi tulvaportit toimittajien thinkpieceille, lisäksi arvioidaan johtajattoman keskustan motiivia osallistua hallitusneuvotteluihin. Europarlamenttivaalit lähestyvät (kuukausi ja 1 päivä!) joten käydään läpi aivan peruskysymyksi",
+    "suositukset": [
+      {
+        "r_idx": 0,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Marko Junkkari",
+        "teos": "Roger Scrutonin haastattelukohu (The Spectator)",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "media",
+          "somekohu",
+          "Iso-Britannia"
+        ],
+        "kuvaus": "The Spectatorin juttu siitä, miten New Statesmanin haastattelu irrotti filosofi Roger Scrutonin sanomiset asiayhteydestään ja maksoi hänelle hallituksen neuvonantajan paikan – kunnes haastattelunauha paljasti totuuden. Markon mielestä kerrankin somekohun uhri sai oikeutta.",
+        "google_linkki": "https://www.google.com/search?q=Spectator+Roger+Scruton+New+Statesman+interview+tape",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 1,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Aino Frilander",
+        "teos": "Hand dryers v paper towels: the surprisingly dirty fight for the right to dry your hands (The Guardian)",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "long read",
+          "arki",
+          "The Guardian"
+        ],
+        "kuvaus": "Samanth Subramanianin pitkä Guardian-juttu siitä, miten käsipyyhepaperin ja käsienkuivaimien taistelu maailman julkisissa vessoissa on edennyt vuosikymmenten mittaan. Aino löysi jutun juuri ennen podcastia ja hehkutti aihetta upeaksi.",
+        "google_linkki": "https://www.google.com/search?q=Hand+dryers+v+paper+towels+the+surprisingly+dirty+fight+Guardian",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -15539,6 +16412,26 @@ window.VALIDATION_DATA = [
         "kuvaus": "Tallinnassa vanhassa lentokonehallissa sijaitseva interaktiivinen merimuseo, jossa pääsee muun muassa ampumaan konekiväärillä lentokoneita. Sopii myös lapsiperheille.",
         "google_linkki": "https://www.google.com/search?q=Lennusadam+Viron+merimuseo+Tallinna",
         "lisatieto_linkki": "https://www.google.com/search?q=Lennusadam+Viron+merimuseo+Tallinna",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tommi Nieminen",
+        "teos": "Laura Saarikosken raportit Grundysta (HS)",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "reportaasi",
+          "USA",
+          "politiikka"
+        ],
+        "kuvaus": "HS:n Washingtonin-kirjeenvaihtaja Laura Saarikoski raportoi viikon ajan pienestä Grundyn kylästä Virginiasta ja etsii trumpilaisuuden juuria. Tommi on innoissaan jo ensimmäisestä havainnosta: paikallisnuorilla ei ole muuta tekemistä kuin polttaa autonrenkaita.",
+        "google_linkki": "https://www.google.com/search?q=Laura+Saarikoski+Grundy+Virginia+Helsingin+Sanomat",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -16183,7 +17076,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Alma Onali",
         "teos": "YL-analyysi: Toimittaja hiihti Malmin lentokentällä ja ajatteli suuria ajatuksia",
         "paakategoria": "artikkeli",
         "kategoriat": [
@@ -16191,7 +17084,7 @@ window.VALIDATION_DATA = [
           "media",
           "journalismi"
         ],
-        "kuvaus": "Ylioppilaslehdessä julkaistu Tuija Siltamäen satiirinen kolumni, joka räjäyttää auki toimittajien kliseet kansallisista yhteisistä kokemuksista kuten hiihdosta ja saunasta. Taitavasti rakennettu satiiri, joka nauraa toimittajien paatokselliselle kansallisromantiikalle.",
+        "kuvaus": "Ylioppilaslehdessä julkaistu Tuija Siltamäen satiirinen kolumni, joka räjäyttää auki toimittajien kliseet kansallisista yhteisistä kokemuksista kuten hiihdosta ja saunasta. Alma ihastui taitavasti rakennettuun satiiriin, joka nauraa toimittajien paatokselliselle kansallisromantiikalle.",
         "google_linkki": "https://www.google.com/search?q=YL-analyysi+Tuija+Siltam%C3%A4ki+toimittaja+hiihti+Malmin+lentokent%C3%A4ll%C3%A4",
         "lisatieto_linkki": "https://www.google.com/search?q=YL-analyysi+Tuija+Siltam%C3%A4ki+toimittaja+hiihti+Malmin+lentokent%C3%A4ll%C3%A4",
         "alkupera": "",
@@ -16260,7 +17153,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Anna-Sofia Berner",
         "teos": "Schitt's Creek",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -16268,7 +17161,7 @@ window.VALIDATION_DATA = [
           "sitcom",
           "perhe"
         ],
-        "kuvaus": "Kanadalainen komediasarja ylirikkaasta perheestä, joka menettää omaisuutensa ja joutuu asumaan omistamassaan motellissa pikkukaupungissa. Alkaa hitaasti mutta kasvaa lämpimäksi ja rakastettavaksi sitcomiksi.",
+        "kuvaus": "Kanadalainen komediasarja ylirikkaasta perheestä, joka menettää omaisuutensa ja joutuu asumaan omistamassaan motellissa pikkukaupungissa. Sohvin mukaan se alkaa hitaasti, mutta kasvaa lämpimäksi ja rakastettavaksi sitcomiksi.",
         "google_linkki": "https://www.google.com/search?q=Schitt%27s+Creek",
         "lisatieto_linkki": "https://www.imdb.com/title/tt3526078/",
         "alkupera": "",
@@ -16280,7 +17173,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Anna-Sofia Berner",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Tytöt 18",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -16288,7 +17181,7 @@ window.VALIDATION_DATA = [
           "suomalainen",
           "nuoret"
         ],
-        "kuvaus": "Ohjaaja Kati Laukkasen Ylelle tekemä dokumenttisarja, joka seuraa lastensuojelujärjestelmässä kasvaneita tyttöjä heidän täyttäessään 18 vuotta ja astuessaan aikuisten maailmaan. Poikkeuksellisen inhimillinen ja lähelle tuleva käsittelytapa.",
+        "kuvaus": "Ohjaaja Kati Laukkasen Ylelle tekemä dokumenttisarja, joka seuraa lastensuojelujärjestelmässä kasvaneita tyttöjä heidän täyttäessään 18 vuotta ja astuessaan aikuisten maailmaan. Tuomaksen mukaan käsittelytapa on poikkeuksellisen inhimillinen ja lähelle tuleva.",
         "google_linkki": "https://www.google.com/search?q=Tyt%C3%B6t+18+Yle+dokumenttisarja",
         "lisatieto_linkki": "https://www.imdb.com/find/?q=Tyt%C3%B6t+18",
         "alkupera": "",
@@ -16373,7 +17266,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Salla Vuorikoski",
         "teos": "Faian vikavalhe",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -16381,7 +17274,7 @@ window.VALIDATION_DATA = [
           "perhe",
           "historia"
         ],
-        "kuvaus": "Yle Areenan podcast, jossa Axa Faler kertoo oman sukunsa tarinaa sukupolvien ketjussa. Sivuaa sisällissodan tapahtumia ja isä-poika-suhdetta – kansainvälistä tasoa oleva teos.",
+        "kuvaus": "Yle Areenan podcast, jossa Axa Faler kertoo oman sukunsa tarinaa sukupolvien ketjussa. Sivuaa sisällissodan tapahtumia ja isä-poika-suhdetta – Sallan mielestä kansainvälistä tasoa oleva teos.",
         "google_linkki": "https://www.google.com/search?q=Faian+vikavalhe+podcast",
         "lisatieto_linkki": "https://areena.yle.fi/hae?q=Faian+vikavalhe&service=radio",
         "alkupera": "yle",
@@ -16625,16 +17518,16 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Aino Frilander",
-        "teos": "Brexit (elokuva)",
+        "suosittelija": "Marko Junkkari",
+        "teos": "Brexit: The Uncivil War",
         "paakategoria": "elokuva",
         "kategoriat": [
           "politiikka",
           "draama",
           "Britannia"
         ],
-        "kuvaus": "Oikeisiin tapahtumiin perustuva fiktiivinen elokuva Brexitistä, joka kuvaa erityisen tehokkaasti sosiaalisen median käyttöpuolen. Suosittelijan mukaan tosi hieno ja kannattaa katsoa.",
-        "google_linkki": "https://www.google.com/search?q=Brexit+2019+elokuva",
+        "kuvaus": "Oikeisiin tapahtumiin perustuva draamaelokuva Brexit-kampanjasta, joka kuvaa erityisen hyvin sosiaalisen median käytön vaalivaikuttamisessa. Markon mukaan tosi hieno ja katsomisen arvoinen.",
+        "google_linkki": "https://www.google.com/search?q=Brexit+The+Uncivil+War",
         "lisatieto_linkki": "https://www.imdb.com/title/tt8425058/",
         "alkupera": "",
         "lisalinkit": [],
@@ -16646,7 +17539,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Tuomas Peltomäki",
-        "teos": "Blatstein Analysis Convinced a Jury, She Stabbed Her Teenage Son. Now Even Freedom Can't Give Her Back Her Life",
+        "teos": "Blood Spatter Analysis Convinced a Jury She Stabbed Her Teenage Son. Now Even Freedom Can't Give Her Back Her Life",
         "paakategoria": "artikkeli",
         "kategoriat": [
           "oikeuslaitos",
@@ -16654,8 +17547,8 @@ window.VALIDATION_DATA = [
           "tiede"
         ],
         "kuvaus": "ProPublican ja New York Times Magazinen yhteisartikkeli toimittaja Pamela Colloffilta. Juttu käsittelee veriroiskeanalyysin epätieteellisyyttä ja sen roolia väärissä tuomioissa – silmiä avaava ja tärkeä.",
-        "google_linkki": "https://www.google.com/search?q=ProPublica+NYT+Magazine+Pamela+Colloff+bloodstain+analysis+jury",
-        "lisatieto_linkki": "https://www.google.com/search?q=ProPublica+NYT+Magazine+Pamela+Colloff+bloodstain+analysis+jury",
+        "google_linkki": "https://www.google.com/search?q=Pamela+Colloff+blood+spatter+Julie+Rea+ProPublica",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -16676,6 +17569,45 @@ window.VALIDATION_DATA = [
         "kuvaus": "Fareed Zakarian artikkeli Foreign Policy -lehdessä siitä, kuinka taloustiede menetti selitysvoimansa globalisaation jälkeen ja kuinka muut yhteiskuntatieteet selittävät nykymaailmaa paremmin.",
         "google_linkki": "https://www.google.com/search?q=Fareed+Zakaria+The+End+of+Economics+Foreign+Policy",
         "lisatieto_linkki": "https://2019globalthinkers.foreignpolicy.com/gt-essay/the-end-of-economics-fareed-zakaria/",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Marko Junkkari",
+        "teos": "Does Journalism Have a Future? (The New Yorker)",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "journalismi",
+          "media"
+        ],
+        "kuvaus": "Jill Leporen pitkä New Yorker -essee, joka lähtee liikkeelle hänen lapsuutensa paikallislehdestä ja erittelee, mistä median murros ja kriisi johtuvat ja mitä on tulossa. Markon mielestä juttu oli analyyttinen ja tehokas.",
+        "google_linkki": "https://www.google.com/search?q=Jill+Lepore+Does+Journalism+Have+a+Future+New+Yorker",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 4,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Aino Frilander",
+        "teos": "Netin listat historian absurdeimmista vallankaappauksista",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "historia",
+          "internet",
+          "huumori"
+        ],
+        "kuvaus": "Gabonin ja Venezuelan tapahtumien innoittamana Aino on uppoutunut internetin listauksiin historian sekavimmista vallankaappauksista ja -kumouksista, erityisesti brittiläisten yksityiskoulujen kasvattamien herrasmiesvallankaappaajien sekoiluihin. Hän kutsuu kaikki samaan kaninkoloon.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -16916,16 +17848,16 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Iida Sofia Hirvonen",
-        "teos": "Ville Vuorenmaan taidenäyttely – Tikketi-galleria, Kamppi",
+        "teos": "Ville Vuorenmaan taidenäyttely – Tiketti-galleria, Kamppi",
         "paakategoria": "kulttuuri",
         "kategoriat": [
           "kuvataide",
           "nostalgia",
           "kotimainentaide"
         ],
-        "kuvaus": "Ville Vuorenmaan taidenäyttely Tikketi-galleriassa Kampissa, jossa nostalgisoidaan 80- ja 90-luvun nuoruutta. Teokset käsittelevät työttömyyttä, avokonttoria ja näyttelyn avajaisten stressiä sarjakuvamaisella ja lämpimällä otteella.",
-        "google_linkki": "https://www.google.com/search?q=Ville+Vuorenmaa+taidenäyttely+Tikketi+galleria+Kamppi",
-        "lisatieto_linkki": "https://www.google.com/search?q=Ville+Vuorenmaa+taiteilija",
+        "kuvaus": "Ville Vuorenmaan taidenäyttely Tiketti-galleriassa Kampissa, jossa nostalgisoidaan 80- ja 90-luvun nuoruutta. Teokset käsittelevät työttömyyttä, avokonttoria ja näyttelyn avajaisten stressiä sarjakuvamaisella ja lämpimällä otteella.",
+        "google_linkki": "https://www.google.com/search?q=Ville+Vuorenmaa+näyttely+Tiketti-galleria",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -17003,6 +17935,26 @@ window.VALIDATION_DATA = [
         "kuvaus": "Anni Keski-Heikkilä suosittelee Ylen aamu-tv:tä aamuiseksi uutisseurannaksi – se antaa hyvän yleiskuvan päivän tapahtumista ja luo aikaansaavan olon.",
         "google_linkki": "https://www.google.com/search?q=Ylen+aamu-tv",
         "lisatieto_linkki": "https://www.imdb.com/title/tt0368470/",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Ilmo Ilkka",
+        "teos": "Ison-Britannian lakkokesä (The Guardianin live-seuranta)",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "uutisseuranta",
+          "Iso-Britannia",
+          "politiikka"
+        ],
+        "kuvaus": "Ilmo kehottaa seuraamaan Ison-Britannian tilannetta, jossa raideliikenteen lakot ja kiihtyvä inflaatio ovat saaneet vertaamaan kesää 1970-luvun ”tyytymättömyyden talveen”. Hän seuraa tilannetta muun muassa The Guardianin live-seurannasta.",
+        "google_linkki": "https://www.google.com/search?q=The+Guardian+UK+strikes+live",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -17122,7 +18074,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Paavo Teittinen",
+        "suosittelija": "Aino Frilander",
         "teos": "The Curse of Genius",
         "paakategoria": "artikkeli",
         "kategoriat": [
@@ -17130,7 +18082,7 @@ window.VALIDATION_DATA = [
           "kasvatus",
           "lahjakkuus"
         ],
-        "kuvaus": "1843-aikakauslehden artikkeli lahjakkuuden taakasta – miksi lahjakkaat lapset voivat huonosti ja miten tasapäistävä yhteiskunta ei tue poikkeusyksilöitä riittävästi.",
+        "kuvaus": "1843-aikakauslehden artikkeli lahjakkuuden taakasta – miksi lahjakkaat lapset voivat huonosti ja miten tasapäistävä yhteiskunta ei tue poikkeusyksilöitä riittävästi. Aino aikoo lukea jutun loppuun.",
         "google_linkki": "https://www.google.com/search?q=The+Curse+of+Genius+1843+magazine",
         "lisatieto_linkki": "https://www.google.com/search?q=The+Curse+of+Genius+1843+magazine",
         "alkupera": "",
@@ -17523,7 +18475,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Genome: The Autobiography of a Species in 23 Chapters",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -17531,7 +18483,7 @@ window.VALIDATION_DATA = [
           "evoluutiobiologia",
           "genetiikka"
         ],
-        "kuvaus": "Matt Ridleyn teos, joka kertoo ihmisen evoluution historian kahdenkymmenenkolmen geenin kautta. Suosittelijan mukaan huikeaa luettavaa.",
+        "kuvaus": "Matt Ridleyn teos, joka kertoo ihmisen evoluution historian geenien kautta. Tuomaksen mukaan huikeaa luettavaa.",
         "google_linkki": "https://www.google.com/search?q=Genome+Matt+Ridley",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Genome+Matt+Ridley",
         "alkupera": "",
@@ -17543,7 +18495,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "The Red Queen: Sex and the Evolution of Human Nature",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -17551,7 +18503,7 @@ window.VALIDATION_DATA = [
           "evoluutiobiologia",
           "seksuaalisuus"
         ],
-        "kuvaus": "Matt Ridleyn vuonna 1992 julkaistu klassikko seksuaalisuuden evoluutiosta. Suosittelijan mukaan paras kirja ikinä – sen luettuaan ymmärtää ympäröivästä maailmasta 75 prosenttia enemmän.",
+        "kuvaus": "Matt Ridleyn vuonna 1992 julkaistu klassikko seksuaalisuuden evoluutiosta. Tuomaksen mukaan paras kirja ikinä – sen luettuaan ymmärtää ympäröivästä maailmasta 75 prosenttia enemmän.",
         "google_linkki": "https://www.google.com/search?q=The+Red+Queen+Matt+Ridley",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=The+Red+Queen+Matt+Ridley",
         "alkupera": "",
@@ -17563,7 +18515,7 @@ window.VALIDATION_DATA = [
         "r_idx": 3,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Anna-Sofia Berner",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Kuinka menestyä suomalaisessa televisiossa (blogikirjoitus)",
         "paakategoria": "artikkeli",
         "kategoriat": [
@@ -17571,9 +18523,29 @@ window.VALIDATION_DATA = [
           "televisio",
           "suomalainen kulttuuri"
         ],
-        "kuvaus": "Antti Holman hauska ja terävä blogikirjoitus siitä, miten suomalaisessa televisiossa pärjää – ja miksi suomalainen televisio on niin kuin se on. Sisäpiiriläisen näkökulma mediamaisemaan.",
+        "kuvaus": "Antti Holman hauska ja terävä blogikirjoitus siitä, miten suomalaisessa televisiossa pärjää – ja miksi suomalainen televisio on niin kuin se on. Tuomas luki jakson lopuksi siitä pitkiä otteita ja ihaili Holman kirjoitustyyliä.",
         "google_linkki": "https://www.google.com/search?q=Antti+Holma+kuinka+menestyä+suomalaisessa+televisiossa",
         "lisatieto_linkki": "https://www.google.com/search?q=Antti+Holma+kuinka+menestyä+suomalaisessa+televisiossa",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 4,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Anna-Sofia Berner",
+        "teos": "Hulttio – Mannerheimin nuoruus",
+        "paakategoria": "kirja",
+        "kategoriat": [
+          "tietokirja",
+          "historia",
+          "elämäkerta"
+        ],
+        "kuvaus": "Teemu Keskisarjan kirja Mannerheimin nuoruudesta, joka kertoo suurmiehen sijaan ihmisestä. Sohvi lainasi kirjan äidiltään ja yllättyi, miten kiinnostavaa ajankuvaa köyhtyneen aatelismiehen kasvusta ja kadettikoulun arjesta se tarjoaa.",
+        "google_linkki": "https://www.google.com/search?q=Hulttio+Mannerheimin+nuoruus+Keskisarja",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Hulttio+Mannerheimin+nuoruus",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -17949,7 +18921,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Elli Harju",
-        "teos": "Luusarit (kausi 4)",
+        "teos": "Luuserit (kausi 4)",
         "paakategoria": "tv-sarja",
         "kategoriat": [
           "komedia",
@@ -17957,8 +18929,8 @@ window.VALIDATION_DATA = [
           "suomalainen"
         ],
         "kuvaus": "Suomalainen teinisarja, jonka neljäs kausi on saatavilla Yle Areenassa. Seuraa kolmea nuorta miestä, jotka yrittävät perustaa yrityksen Kruunuhaan kalliiseen vuokrakämppäänsä – kaikki menee pieleen.",
-        "google_linkki": "https://www.google.com/search?q=Luusarit+sarja+Yle+Areena",
-        "lisatieto_linkki": "https://www.imdb.com/find/?q=Luusarit",
+        "google_linkki": "https://www.google.com/search?q=Luuserit+Yle+Areena",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=Luuserit",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -18118,7 +19090,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Maria Manner",
         "teos": "Fatwa (BBC podcast)",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -18126,7 +19098,7 @@ window.VALIDATION_DATA = [
           "politiikka",
           "islam"
         ],
-        "kuvaus": "Kymmenenosainen BBC:n podcast Salman Rushdien vastaisen fatwán taustoista ja seurauksista. Jokainen jakso on noin 15 minuuttia pitkä, ja sarja valottaa myös sitä, miten muslimien vihasta tehtiin poliittinen ase.",
+        "kuvaus": "Kymmenenosainen BBC:n podcast Salman Rushdien vastaisen fatwan taustoista ja seurauksista. Jokainen jakso on noin 15 minuuttia pitkä, ja sarja valottaa myös sitä, miten muslimien vihasta tehtiin poliittinen ase.",
         "google_linkki": "https://www.google.com/search?q=Fatwa+BBC+podcast",
         "lisatieto_linkki": "https://open.spotify.com/search/Fatwa%20BBC%20podcast",
         "alkupera": "ulkomainen",
@@ -18138,7 +19110,7 @@ window.VALIDATION_DATA = [
         "r_idx": 3,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Bon Appétit YouTube-kanava",
         "paakategoria": "muu",
         "kategoriat": [
@@ -18149,6 +19121,25 @@ window.VALIDATION_DATA = [
         "kuvaus": "Ammattitasoinen ruoka-alan YouTube-kanava, jossa kokit valmistavat ruokia isossa new yorkilaisessa keittiössä. Kanava taustoittaa reseptejä, tekniikoita ja ruokakulttuurin historiaa erinomaisesti.",
         "google_linkki": "https://www.google.com/search?q=Bon+App%C3%A9tit+YouTube-kanava",
         "lisatieto_linkki": "https://www.youtube.com/@bonappetit",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 4,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Food Wishes (Chef John) YouTube-kanava",
+        "paakategoria": "ruoka",
+        "kategoriat": [
+          "YouTube",
+          "ruoanlaitto"
+        ],
+        "kuvaus": "Chef Johnin YouTube-kokkikanava, jolla on yli tuhat videota lähes mistä tahansa ruoasta. Tuomas on vannonut sen nimeen vuosia ja kehuu kuvaustapaa, jossa kokki ei itse näy vaan ruoka on pääosassa.",
+        "google_linkki": "https://www.google.com/search?q=Food+Wishes+Chef+John",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -18235,7 +19226,7 @@ window.VALIDATION_DATA = [
         "r_idx": 3,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Anni Keski-Heikkilä",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "HS Visio -podcast: Fortum-kuviot",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -18243,7 +19234,7 @@ window.VALIDATION_DATA = [
           "energia",
           "Fortum"
         ],
-        "kuvaus": "Helsingin Sanomien Visio-podcastin jakso, jossa Jarno Hartikainen selittää Fortumin ja Uniperin kauppaan liittyvät tapahtumat ja vastuukysymykset.",
+        "kuvaus": "Helsingin Sanomien Visio-podcastin jakso, jossa Jarno Hartikainen selittää Fortumin ja Uniperin kauppaan liittyvät tapahtumat ja vastuukysymykset. Tuomas suosittelee sitä jakson lopuksi.",
         "google_linkki": "https://www.google.com/search?q=HS+Visio+podcast+Fortum",
         "lisatieto_linkki": "https://open.spotify.com/search/HS%20Visio%20Fortum",
         "alkupera": "hs",
@@ -18532,7 +19523,7 @@ window.VALIDATION_DATA = [
         "r_idx": 5,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Milka Valtanen",
+        "suosittelija": "Tuija Siltamäki",
         "teos": "HS Teema: Saksa",
         "paakategoria": "artikkeli",
         "kategoriat": [
@@ -18569,7 +19560,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Emil Elo",
+        "suosittelija": "Sara Vainio",
         "teos": "Kiipeily olympialaisissa",
         "paakategoria": "urheilu",
         "kategoriat": [
@@ -18599,6 +19590,25 @@ window.VALIDATION_DATA = [
         "kuvaus": "Maakuntamatkailukohde Karvialla, jossa on hyvä tunnelma ja voi nauttia munkeista – suositeltu hengähdyspaikka kiireisen arjen vastapainoksi.",
         "google_linkki": "https://www.google.com/search?q=Anne+Mattilan+Taidekahvila+Karvia",
         "lisatieto_linkki": "https://www.google.com/search?q=Anne+Mattilan+Taidekahvila+Karvia",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Emil Elo",
+        "teos": "Veden juominen helteellä",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "terveys",
+          "kesä"
+        ],
+        "kuvaus": "Emil suosittelee juomaan reilusti vettä helteellä: hän sai kunnon päänsäryn juostessaan lenkkiä 27 asteen lämmössä liian vähillä nesteillä.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -18644,7 +19654,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Perussuomalaiset – Halla-ahon ja Purran linjalla",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -18655,6 +19665,26 @@ window.VALIDATION_DATA = [
         "kuvaus": "Eduskuntatutkimuskeskuksen johtajan Markku Joki-Sipilän kirja perussuomalaisten taustasta ja puolueen kehityksestä Halla-ahon ja Purran aikakaudella. Vetävästi kirjoitettu, mutta herättää ristiriitaisia tunteita puolueen puolustelun sävyn vuoksi.",
         "google_linkki": "https://www.google.com/search?q=Markku+Joki-Sipil%C3%A4+Perussuomalaiset+Halla-ahon+ja+Purran+linjalla",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Perussuomalaiset+Halla-ahon+ja+Purran+linjalla+Joki-Sipil%C3%A4",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Marko Junkkari",
+        "teos": "Is Taylor Swift Underpaid? (Paul Krugman, The New York Times)",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "talous",
+          "musiikki",
+          "kolumni"
+        ],
+        "kuvaus": "Nobel-ekonomisti Paul Krugmanin New York Timesin kolumni supertähtitaloudesta, jossa Beyoncén Tukholman-keikan inflaatiovaikutuksesta päädytään vertaamaan Taylor Swiftin tuloja 1800-luvun laulajatähti Jenny Lindin palkkioihin. Markon mielestä kirjoitus on täynnä mahtavia yksityiskohtia.",
+        "google_linkki": "https://www.google.com/search?q=Paul+Krugman+Is+Taylor+Swift+Underpaid",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -18779,7 +19809,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Marko Junkkari",
-        "teos": "S-Town (Shit Town)",
+        "teos": "S-Town",
         "paakategoria": "podcast",
         "kategoriat": [
           "rikostarina",
@@ -18788,7 +19818,7 @@ window.VALIDATION_DATA = [
         ],
         "kuvaus": "Palkittu dokumentaarinen podcast, jossa toimittaja lähtee selvittämään murhaa pienessä amerikkalaisessa kaupungissa. Kokonaisvaltainen ja upea tarina, joka kertoo murhasta, kaupungista ja sen asukkaista.",
         "google_linkki": "https://www.google.com/search?q=S-Town+podcast",
-        "lisatieto_linkki": "https://open.spotify.com/search/S-Town%20podcast",
+        "lisatieto_linkki": "https://open.spotify.com/search/S-Town",
         "alkupera": "ulkomainen",
         "lisalinkit": [],
         "antisuositus": false,
@@ -18809,6 +19839,26 @@ window.VALIDATION_DATA = [
         "kuvaus": "Alan Mooren sarjakuva Jack the Ripperin tarinoista, jossa kirurgi William Gull esitetään murhaajana. Syvällinen ja hyytävä teos, joka kuvaa 1800-luvun lopun englantilaista yhteiskuntaa vapaamuurarimystiikkoineen.",
         "google_linkki": "https://www.google.com/search?q=From+Hell+Alan+Moore+sarjakuva",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=From+Hell+Alan+Moore",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Maria Manner",
+        "teos": "Roskapihdit",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "elämäntapa",
+          "ulkoilu",
+          "ympäristö"
+        ],
+        "kuvaus": "Maria hankki Tokmannilta eurolla roskapihdit ja kertoo roskien keräämisen ulkoillessa olevan hullun rentouttavaa. Leikkipuistossa lasten kanssa on samalla jotain tekemistä.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -18907,7 +19957,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Anna-Sofia Berner",
         "teos": "Karoliina Helvalin näyttely – Galleria Anhava",
         "paakategoria": "kulttuuri",
         "kategoriat": [
@@ -18915,7 +19965,7 @@ window.VALIDATION_DATA = [
           "näyttely",
           "maalaus"
         ],
-        "kuvaus": "Taidemaalari Karoliina Helvan näyttely Galleria Anhavassa Fredrikinkadun ja Kalevankadun kulmassa. Tuomas suosittelee käymään, sillä siellä on hienoja tauluja.",
+        "kuvaus": "Taidemaalari Karoliina Helvalin näyttely Galleria Anhavassa Fredrikinkadun ja Kalevankadun kulmassa. Sohvi osti taiteilijalta Kaktus-nimisen taulun ja suosittelee käymään, sillä näyttelyssä on hienoja tauluja.",
         "google_linkki": "https://www.google.com/search?q=Karoliina+Helva+Galleria+Anhava",
         "lisatieto_linkki": "https://www.google.com/search?q=Karoliina+Helva+Galleria+Anhava",
         "alkupera": "",
@@ -18927,7 +19977,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Narcos",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -18935,7 +19985,7 @@ window.VALIDATION_DATA = [
           "draama",
           "tositapahtumat"
         ],
-        "kuvaus": "Netflixin sarja Pablo Escobarista ja Medellínin kartellista. Marko kehuu sarjaa aivan huikeaksi ja täysin tositarinaan perustuvaksi.",
+        "kuvaus": "Netflixin sarja Pablo Escobarista ja Medellínin kartellista. Tuomas kehuu sarjaa aivan huikeaksi ja tositarinaan perustuvaksi, vaikka on katsonut vasta kaksi jaksoa.",
         "google_linkki": "https://www.google.com/search?q=Narcos+Netflix",
         "lisatieto_linkki": "https://www.imdb.com/title/tt2707408/",
         "alkupera": "",
@@ -18947,7 +19997,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Anna-Sofia Berner",
+        "suosittelija": "Marko Junkkari",
         "teos": "Westworld",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -18955,7 +20005,7 @@ window.VALIDATION_DATA = [
           "draama",
           "trilleri"
         ],
-        "kuvaus": "Anna-Sofia Berner suosittelee katsomaan ainakin seitsemänteen jaksoon asti, jolloin tulee iso käänne. Tuomas myöntää vihdoin hyväksyvänsä sarjan.",
+        "kuvaus": "HBO:n scifi-western, josta Marko oli aiemmin epäileväinen. Nyt hän hyväksyy sarjan, sillä viimeistä edellisessä jaksossa tulee iso käänne, ja kehottaa katsomaan ainakin seitsemänteen jaksoon asti.",
         "google_linkki": "https://www.google.com/search?q=Westworld+tv-sarja",
         "lisatieto_linkki": "https://www.imdb.com/title/tt0475784/",
         "alkupera": "",
@@ -19550,6 +20600,25 @@ window.VALIDATION_DATA = [
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Joona Aaltonen",
+        "teos": "Tekemättömyys ja pötköttely",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "elämäntapa",
+          "lepo"
+        ],
+        "kuvaus": "Iltavuorojen täyttämän viikon jälkeen Joona suosittelee viikonloppua, jona ei tehdä yhtään mitään – pelkkää pötköttelyä.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
       }
     ]
   },
@@ -19612,17 +20681,17 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
-        "teos": "Ihana Agnes",
+        "suosittelija": "Salla Vuorikoski",
+        "teos": "Je m'appelle Agneta",
         "paakategoria": "elokuva",
         "kategoriat": [
           "komedia",
           "ruotsalainen",
           "Netflix"
         ],
-        "kuvaus": "Ruotsalainen Netflix-komedia, jossa keski-ikäinen nainen lähtee au pairiksi Ranskaan ja päätyy hoivaamaan iäkästä taiteilijaa. Hauska ja absurdi elokuva, joka puhuttelee elämäänsä kyllästyneitä.",
-        "google_linkki": "https://www.google.com/search?q=Ihana+Agnes+Netflix+ruotsalainen+elokuva",
-        "lisatieto_linkki": "https://www.imdb.com/find/?q=Ihana+Agnes",
+        "kuvaus": "Ruotsalainen Netflix-komedia, jossa keski-ikäinen Agneta lähtee au pairiksi Ranskaan ja päätyy hoivaamaan iäkästä taiteilijaa. Sallan mielestä hauska ja absurdi elokuva puhuttelee elämäänsä kyllästyneitä.",
+        "google_linkki": "https://www.google.com/search?q=Je+m%27appelle+Agneta+Netflix",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=Je+m%27appelle+Agneta",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -19632,7 +20701,7 @@ window.VALIDATION_DATA = [
         "r_idx": 3,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Jussi Niemeläinen",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "The Ruffian -blogi",
         "paakategoria": "artikkeli",
         "kategoriat": [
@@ -19640,7 +20709,7 @@ window.VALIDATION_DATA = [
           "Britannia",
           "politiikka"
         ],
-        "kuvaus": "Ian Lesleyn kirjoittama Substack-blogi, jossa käsitellään Britannian politiikkaa, kulttuuria ja yhteiskuntaa erinomaisella kirjoitustyylillä. Osittain maksullinen, mutta suosittelijan mukaan ehdottomasti lukemisen arvoinen.",
+        "kuvaus": "Ian Leslien kirjoittama Substack-blogi, jossa käsitellään Britannian politiikkaa, kulttuuria ja yhteiskuntaa erinomaisella kirjoitustyylillä. Osittain maksullinen, mutta Tuomaksen mukaan ehdottomasti lukemisen arvoinen – Beatles-juttuja lukuun ottamatta.",
         "google_linkki": "https://www.google.com/search?q=The+Ruffian+blog+Ian+Leslie+Substack",
         "lisatieto_linkki": "https://www.ian-leslie.com/",
         "alkupera": "",
@@ -20310,7 +21379,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Onni Niemi",
+        "suosittelija": "Iida Sofia Hirvonen",
         "teos": "Sosiaalinen media ja politiikka -juttusarja",
         "paakategoria": "artikkeli",
         "kategoriat": [
@@ -20318,7 +21387,7 @@ window.VALIDATION_DATA = [
           "sosiaalinen media",
           "demokratia"
         ],
-        "kuvaus": "Politiikasta.fi-sivustolla julkaistu juttusarja, johon tutkijat ovat kirjoittaneet mediasta, demokratiasta ja somealustojen vaikutuksesta julkiseen keskusteluun ja poliittiseen tilanteeseen.",
+        "kuvaus": "Politiikasta.fi-sivustolla julkaistu juttusarja, johon tutkijat ovat kirjoittaneet mediasta, demokratiasta ja somealustojen vaikutuksesta julkiseen keskusteluun ja poliittiseen tilanteeseen. Iida Sofian mielestä siitä saa paljon pureskeltavaa.",
         "google_linkki": "https://www.google.com/search?q=Sosiaalinen+media+ja+politiikka+juttusarja+politiikasta.fi",
         "lisatieto_linkki": "https://politiikasta.fi/category/juttusarjat/sosiaalinen-media-ja-politiikka/",
         "alkupera": "",
@@ -20330,7 +21399,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Iida Sofia Hirvonen",
+        "suosittelija": "Onni Niemi",
         "teos": "Keijo Vilhunen -podcast",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -20338,7 +21407,7 @@ window.VALIDATION_DATA = [
           "dokumentti",
           "suomalainen"
         ],
-        "kuvaus": "Ylen podcast, joka kertoo entisen jengipomon Keijo Vilhusen elämäntarinan. Sarjaa on tutkinut ja juontaa rikos- ja oikeustoimittaja Merja Miettinen.",
+        "kuvaus": "Ylen podcast, joka kertoo entisen jengipomon Keijo Vilhusen elämäntarinan. Sarjan on tutkinut ja sitä juontaa rikos- ja oikeustoimittaja Merja Miettinen, ja Onnin mukaan se on kiinnostava etenkin Aarnion tapauksen taustaa vasten.",
         "google_linkki": "https://www.google.com/search?q=Keijo+Vilhunen+podcast+Yle",
         "lisatieto_linkki": "https://areena.yle.fi/hae?q=Keijo+Vilhunen&service=radio",
         "alkupera": "yle",
@@ -20963,7 +22032,7 @@ window.VALIDATION_DATA = [
         "alkupera": "hs",
         "lisalinkit": [],
         "antisuositus": false,
-        "piilotettu": false
+        "piilotettu": true
       }
     ]
   },
@@ -21979,7 +23048,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Aino Frilander",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "If You Want to Kill Someone, We Are the Right Guys (Wired)",
         "paakategoria": "artikkeli",
         "kategoriat": [
@@ -21999,7 +23068,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Aino Frilander",
         "teos": "Rom-Coms Were Corny and Retrograde. Why Do I Miss Them So Much? (New York Times Magazine)",
         "paakategoria": "artikkeli",
         "kategoriat": [
@@ -22212,7 +23281,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Salla Vuorikoski",
         "teos": "Jutteleminen vieraiden ihmisten kanssa",
         "paakategoria": "muu",
         "kategoriat": [
@@ -22220,7 +23289,7 @@ window.VALIDATION_DATA = [
           "sosiaalisuus",
           "arki"
         ],
-        "kuvaus": "Suositus rohkaistua juttelemaan tuntemattomien kanssa esimerkiksi junassa. Avaa uusia maailmoja ja saa aivot erilaisille raiteille.",
+        "kuvaus": "Salla jutteli Seinäjoen-junamatkalla vieruskaverinsa kanssa tuntikausia ja suosittelee rohkaistumaan keskusteluun tuntemattomien kanssa. Se avaa uusia maailmoja ja saa aivot erilaisille raiteille.",
         "google_linkki": "",
         "lisatieto_linkki": "",
         "alkupera": "",
@@ -22269,7 +23338,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Salla Vuorikoski",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "We Might Have Long Covid All Wrong – artikkeli (The New Republic)",
         "paakategoria": "artikkeli",
         "kategoriat": [
@@ -22277,7 +23346,7 @@ window.VALIDATION_DATA = [
           "lääketiede",
           "long covid"
         ],
-        "kuvaus": "Natalie Shuren kirjoittama artikkeli The New Republic -lehdessä käsittelee pitkän koronan, väsymysoireyhtymän ja funktionaalisten neurologisten häiriöiden historiaa antiikin hysteria-käsitteestä nykypäivään. Juttu argumentoi, että kyse on todellisista neurologisista sairauksista, ei kuvitelluista oireista.",
+        "kuvaus": "Natalie Shuren kirjoittama artikkeli The New Republic -lehdessä käsittelee pitkän koronan, väsymysoireyhtymän ja funktionaalisten neurologisten häiriöiden historiaa antiikin hysteria-käsitteestä nykypäivään. Tuomaksen mukaan juttu perustelee hyvin, että kyse on todellisista neurologisista sairauksista, ei kuvitelluista oireista.",
         "google_linkki": "https://www.google.com/search?q=We+Might+Have+Long+Covid+All+Wrong+New+Republic+Natalie+Shure",
         "lisatieto_linkki": "https://newrepublic.com/article/168965/might-long-covid-wrong",
         "alkupera": "",
@@ -22306,7 +23375,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Alma Onali",
+        "suosittelija": "Marko Junkkari",
         "teos": "Succession",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -22314,7 +23383,7 @@ window.VALIDATION_DATA = [
           "perhedraama",
           "yhdysvaltalainen"
         ],
-        "kuvaus": "Suosittelija kehuu sarjaa maailman parhaaksi tv-sarjaksi. Sarjan henkilöt ovat lastenmielisiä ja inhottavia, mutta se tekee siitä koukuttavan.",
+        "kuvaus": "Marko pitää sarjaa ehkä maailman parhaana tv-sarjana. Henkilöt ovat lapsellisia ja inhottavia, mikä tekee kolmannesta kaudesta koukuttavan.",
         "google_linkki": "https://www.google.com/search?q=Succession+tv-sarja",
         "lisatieto_linkki": "https://www.imdb.com/title/tt7660850/",
         "alkupera": "",
@@ -22326,14 +23395,14 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Alma Onali",
+        "suosittelija": "Maria Manner",
         "teos": "Sinun, Margot",
         "paakategoria": "kirja",
         "kategoriat": [
           "romaani",
           "suomalainen kirjallisuus"
         ],
-        "kuvaus": "Meri Valkaman romaani, jonka kirjoittamiseen kului kymmenen vuotta. Teos voitti Helsingin Sanomien erikoiskirjapalkinnon ja loppui kaupoista heti ilmestymisensä jälkeen.",
+        "kuvaus": "Meri Valkaman esikoisromaani, jonka kirjoittamiseen kului kymmenen vuotta. Maria odottaa pääsevänsä lukemaan kirjaa, joka voitti HS:n esikoiskirjapalkinnon ja loppui kaupoista heti ilmestymisensä jälkeen.",
         "google_linkki": "https://www.google.com/search?q=Sinun+Margot+Meri+Valkama",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Sinun+Margot+Meri+Valkama",
         "alkupera": "",
@@ -22345,7 +23414,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Alma Onali",
         "teos": "Lämpenevä maa – Ilmastolukutaidon käsikirja",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -22353,7 +23422,7 @@ window.VALIDATION_DATA = [
           "ilmastonmuutos",
           "ympäristö"
         ],
-        "kuvaus": "Tiedetoimittaja Mikko Pelttarin tietokirja, joka käy tiiviisti läpi ilmastotietoa ja auttaa kehittämään omaa ajattelua ilmastonmuutoksesta. Ei ota kantaa vaan ruokkii lukijan omaa pohdintaa.",
+        "kuvaus": "Tiedetoimittaja Mikko Pelttarin tietokirja, joka käy tiiviisti läpi ilmastotietoa ja auttaa kehittämään omaa ajattelua ilmastonmuutoksesta. Almasta kirja ei ota kantaa vaan ruokkii lukijan omaa pohdintaa.",
         "google_linkki": "https://www.google.com/search?q=L%C3%A4mpene%C3%A4+maa+Ilmastolukutaidon+k%C3%A4sikirja+Mikko+Pelttari",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=L%C3%A4mpene%C3%A4+maa+Mikko+Pelttari",
         "alkupera": "",
@@ -22478,7 +23547,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Competition is for Losers – How to Start a Startup -luento (Peter Thiel)",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -22486,7 +23555,7 @@ window.VALIDATION_DATA = [
           "yrittäjyys",
           "luento"
         ],
-        "kuvaus": "Peter Thielin luento Sam Altmanin vetämältä How to Start a Startup -kurssilta, jossa käsitellään monopoleja ja kilpailua. Luento on kuunneltavissa Spotifyssa ja luettavissa esseenä Wall Street Journalissa.",
+        "kuvaus": "Peter Thielin luento Sam Altmanin vetämältä Stanfordin How to Start a Startup -kurssilta vuodelta 2014: kilpailu on häviäjille ja kapitalismin päämäärä on monopoli. Tuomaksen mielestä silmiä avaava – luento on kuunneltavissa Spotifyssa ja luettavissa esseenä Wall Street Journalissa.",
         "google_linkki": "https://www.google.com/search?q=Peter+Thiel+Competition+is+for+Losers+How+to+Start+a+Startup",
         "lisatieto_linkki": "https://open.spotify.com/episode/4mx8GP3GTjApwWwi4O8Lud",
         "alkupera": "ulkomainen",
@@ -22518,7 +23587,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Marko Junkkari",
         "teos": "Slow Horses",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -22526,7 +23595,7 @@ window.VALIDATION_DATA = [
           "brittiläinen",
           "trilleri"
         ],
-        "kuvaus": "Brittiläinen vakoilusarja Apple TV+:ssa, jossa MI5:n hylkäämät agentit toimivat omassa yksikössään ja päätyvät tutkimaan merkittäviä tapauksia. Viides kausi on parhaillaan käynnissä.",
+        "kuvaus": "Brittiläinen vakoilusarja Apple TV+:ssa, jossa MI5:n hylkäämät agentit on sijoitettu omaan yksikköönsä pois jaloista ja he päätyvät silti tutkimaan isoja tapauksia. Marko hehkuttaa sarjaa jälleen, kun viides kausi on alkanut.",
         "google_linkki": "https://www.google.com/search?q=Slow+Horses+Apple+TV",
         "lisatieto_linkki": "https://www.imdb.com/title/tt5875444/",
         "alkupera": "",
@@ -22595,7 +23664,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Krakatau: The Day the World Exploded",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -22603,9 +23672,29 @@ window.VALIDATION_DATA = [
           "tietokirja",
           "luonnonkatastrofi"
         ],
-        "kuvaus": "Simon Winchesterin kirja Krakatau-tulivuoren purkauksesta vuonna 1883. Kirja selittää purkaustarinan ohella laajasti maustekauppaa, geologian tieteen syntyä ja Indonesian historiaa 1800-luvun lopulla.",
+        "kuvaus": "Simon Winchesterin kirja Krakataun tulivuoren purkauksesta vuonna 1883. Tuomas kehuu Winchesterin tapaa selittää aiheen ympäriltä laajasti esimerkiksi maustekauppaa, geologian tieteen syntyä ja Indonesian historiaa.",
         "google_linkki": "https://www.google.com/search?q=Krakatoa+The+Day+the+World+Exploded+Simon+Winchester",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Krakatoa+The+Day+the+World+Exploded+Simon+Winchester",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Hanna Mahlamäki",
+        "teos": "Koivisto (Yle-dokumenttisarja)",
+        "paakategoria": "tv-sarja",
+        "kategoriat": [
+          "dokumentti",
+          "historia",
+          "Yle Areena"
+        ],
+        "kuvaus": "Yle Areenan sarja presidentti Mauno Koiviston elämästä lapsuudesta sota-aikaan ja politiikkaan. Hanna katsoi sitä Mindhunterin rinnalla ja piti sitä todella hyvänä.",
+        "google_linkki": "https://www.google.com/search?q=Koivisto+Yle+Areena+dokumenttisarja",
+        "lisatieto_linkki": "https://areena.yle.fi/1-4599008",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -23015,6 +24104,25 @@ window.VALIDATION_DATA = [
         ],
         "antisuositus": false,
         "piilotettu": false
+      },
+      {
+        "r_idx": 5,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "John Helin",
+        "teos": "Älypelit puhelimessa: sudokut, ristikot ja shakki",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "pelit",
+          "ajanviete"
+        ],
+        "kuvaus": "John kertoo löytäneensä sudokut uudelleen ja kehottaa lataamaan puhelimen täyteen älypelejä, kuten Hesarin sudokun. Kaveriporukassa on löydetty myös shakki uudelleen.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
       }
     ]
   },
@@ -23053,7 +24161,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Alma Onali",
         "teos": "Decoupling",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -23061,7 +24169,7 @@ window.VALIDATION_DATA = [
           "talous",
           "geopolitiikka"
         ],
-        "kuvaus": "Marko Junkkarin aiemmin suosittelema podcast, jonka hän mainitsee jälleen miellyttävänä kuunneltavana. Monet muutkin ovat löytäneet sen.",
+        "kuvaus": "Alman aiemmin suosittelema podcast, jonka hän mainitsee jälleen miellyttävänä kuunneltavana. Moni muukin on hänen ilokseen löytänyt sen.",
         "google_linkki": "https://www.google.com/search?q=Decoupling+podcast",
         "lisatieto_linkki": "https://open.spotify.com/search/Decoupling%20podcast",
         "alkupera": "ulkomainen",
@@ -23073,7 +24181,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Alma Onali",
         "teos": "Swedish Grace -näyttely, Tukholma",
         "paakategoria": "kulttuuri",
         "kategoriat": [
@@ -23081,7 +24189,7 @@ window.VALIDATION_DATA = [
           "näyttely",
           "1920-luku"
         ],
-        "kuvaus": "Tukholman Nationalmuseumissa esillä oleva näyttely, joka esittelee 1920-luvun ruotsalaista muotoilua – modernismin ja traditionaalisen virtauksen puristuksessa syntynyttä muotokieltä.",
+        "kuvaus": "Tukholman Nationalmuseumissa esillä oleva näyttely 1920-luvun ruotsalaisesta muotoilusta, joka syntyi modernismin ja traditionaalisen virtauksen puristuksessa. Alma suosittelee Tukholmaa ensimmäiseksi pandemian jälkeiseksi matkakohteeksi.",
         "google_linkki": "https://www.google.com/search?q=Swedish+Grace+n%C3%A4yttely+Nationalmuseum+Tukholma",
         "lisatieto_linkki": "https://www.google.com/search?q=Swedish+Grace+n%C3%A4yttely+Nationalmuseum+Tukholma",
         "alkupera": "",
@@ -23093,7 +24201,7 @@ window.VALIDATION_DATA = [
         "r_idx": 3,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Niemi",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -23101,7 +24209,7 @@ window.VALIDATION_DATA = [
           "historia",
           "identiteetti"
         ],
-        "kuvaus": "Juha Hurmeen kirja, jonka Marko suosittelee luettavaksi ymmärtääkseen, kuinka tiukasti Suomi ja Ruotsi kuuluvat yhteen.",
+        "kuvaus": "Juha Hurmeen kirja, jonka Tuomas suosittelee luettavaksi ymmärtääkseen, kuinka tiukasti Suomi ja Ruotsi kuuluvat yhteen.",
         "google_linkki": "https://www.google.com/search?q=Juha+Hurme+Niemi+kirja",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Juha+Hurme+Niemi",
         "alkupera": "",
@@ -23565,6 +24673,25 @@ window.VALIDATION_DATA = [
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Joe Biden lukee Seamus Heaneyn runon The Cure at Troy",
+        "paakategoria": "kulttuuri",
+        "kategoriat": [
+          "runous",
+          "video"
+        ],
+        "kuvaus": "YouTube-video, jossa Joe Biden lausuu irlantilaisen Seamus Heaneyn runon The Cure at Troy. Tuomaksen mielestä esitys on täydellinen ja kertoo Bidenin sivistyksestä; hän soitti pätkän jaksossa.",
+        "google_linkki": "https://www.google.com/search?q=Joe+Biden+The+Cure+at+Troy+Seamus+Heaney",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
       }
     ]
   },
@@ -23739,7 +24866,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Maria Manner",
         "teos": "Murha Amsterdamissa",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -23747,7 +24874,7 @@ window.VALIDATION_DATA = [
           "islam",
           "Eurooppa"
         ],
-        "kuvaus": "Ian Buruman kirja Theo van Goghin murhasta Amsterdamissa ja maallistuneen liberaalin Euroopan yhteentörmäyksestä poliittisen islamin kanssa. Hyvin kirjoitettu teos, joka pohtii tapahtumiin johtaneita syitä.",
+        "kuvaus": "Ian Buruman kirja Theo van Goghin murhasta Amsterdamissa ja maallistuneen liberaalin Euroopan yhteentörmäyksestä poliittisen islamin kanssa. Maria suosittelee hyvin kirjoitettua teosta Ranskan ja asuinalueiden eriytymisen keskustelun taustaksi.",
         "google_linkki": "https://www.google.com/search?q=Murha+Amsterdamissa+Ian+Buruma",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Murder+in+Amsterdam+Ian+Buruma",
         "alkupera": "",
@@ -24126,7 +25253,7 @@ window.VALIDATION_DATA = [
         "r_idx": 3,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Heini Pitkänen",
+        "suosittelija": "Rasmus Helaniemi",
         "teos": "Suomenlinna",
         "paakategoria": "kulttuuri",
         "kategoriat": [
@@ -24134,7 +25261,7 @@ window.VALIDATION_DATA = [
           "Helsinki",
           "kesä"
         ],
-        "kuvaus": "Helsingin edustalla sijaitseva merilinnoitus, jossa on useita kahviloita ja jonne pääsee lautalla. Suositellaan erityisesti kesäiltoina käytäväksi, vaikka olisi viimeksi käynyt lapsena.",
+        "kuvaus": "Helsingin edustalla sijaitseva merilinnoitus, jossa on useita kahviloita ja jonne pääsee lautalla. Rasmus suosittelee sitä erityisesti kesäiltoihin, vaikka olisi viimeksi käynyt siellä lapsena.",
         "google_linkki": "https://www.google.com/search?q=Suomenlinna+Helsinki",
         "lisatieto_linkki": "https://www.suomenlinna.fi",
         "alkupera": "",
@@ -24146,7 +25273,7 @@ window.VALIDATION_DATA = [
         "r_idx": 4,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Rasmus Helaniemi",
+        "suosittelija": "Heini Pitkänen",
         "teos": "Idon Games: Myrsky-lautapeli",
         "paakategoria": "muu",
         "kategoriat": [
@@ -24154,7 +25281,7 @@ window.VALIDATION_DATA = [
           "pakohuonepeli",
           "rikostutkinta"
         ],
-        "kuvaus": "Rikostutkintateemainen lautapeli, jossa ratkaistaan henkirikos erilaisten fyysisten ja digitaalisten johtolankoja avulla. Sopii kaveriporukoille ja deitti-iltoihin, kestää noin 2–4 tuntia.",
+        "kuvaus": "Rikostutkintateemainen lautapeli, jossa ratkaistaan henkirikos erilaisten fyysisten ja digitaalisten johtolankojen avulla. Heinin mukaan sopii kaveriporukoille ja deitti-iltoihin, ja peli kestää noin 2–4 tuntia.",
         "google_linkki": "https://www.google.com/search?q=Idon+Games+Myrsky+lautapeli",
         "lisatieto_linkki": "https://www.google.com/search?q=Idon+Games+Myrsky+lautapeli+osta",
         "alkupera": "",
@@ -24223,7 +25350,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Teemu Muhonen",
+        "suosittelija": "Tuija Siltamäki",
         "teos": "Pietarilaisia novelleja (Nikolai Gogol)",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -24231,7 +25358,7 @@ window.VALIDATION_DATA = [
           "novellit",
           "klassikko"
         ],
-        "kuvaus": "Gogolin hauskat ja oudot Pietarin-novellit, joista tunnetuin on Nenä – tarina kollegiasessori Kovaljovista, joka herää eräänä aamuna ilman nenäänsä. Suosittelija kehuu kokoelmaa yllättävän viihdyttäväksi.",
+        "kuvaus": "Gogolin hauskat ja oudot Pietarin-novellit, joista tunnetuin on Nenä – tarina kollegiasessori Kovaljovista, joka herää eräänä aamuna ilman nenäänsä. Tuija on lukenut kokoelmaa iltaisin ja pitää sitä yllättävän viihdyttävänä.",
         "google_linkki": "https://www.google.com/search?q=Gogol+Pietarilaisia+novelleja",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Gogol+Petersburg+Tales",
         "alkupera": "",
@@ -24473,7 +25600,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Ajankohtaisen kakkosen vihailta 2013 -video",
         "paakategoria": "muu",
         "kategoriat": [
@@ -24481,7 +25608,7 @@ window.VALIDATION_DATA = [
           "historia",
           "video"
         ],
-        "kuvaus": "Vuoden 2013 Ajankohtaisen kakkosen vihaillasta peräisin oleva videopätkä, jossa nykyiset poliittiset johtajat esiintyvät nuorina. Huvittava historiallinen dokumentti suomalaisesta politiikasta.",
+        "kuvaus": "Ajankohtaisen kakkosen vihaillasta vuodelta 2013 peräisin oleva videopätkä, jossa nykyiset poliittiset johtajat esiintyvät nuorina. Tuomaksen mukaan huvittava historiallinen dokumentti suomalaisesta politiikasta.",
         "google_linkki": "https://www.google.com/search?q=Ajankohtainen+kakkonen+vihailta+2013+Sanna+Marin",
         "lisatieto_linkki": "https://www.google.com/search?q=Ajankohtainen+kakkonen+vihailta+2013+Sanna+Marin",
         "alkupera": "",
@@ -24588,7 +25715,7 @@ window.VALIDATION_DATA = [
           "https://podcasts.apple.com/fi/podcast/%C3%A4%C3%A4rioikeisto-suomessa-ja-perussuomalaiset-vieraana/id1501094207?i=1000492805200"
         ],
         "antisuositus": false,
-        "piilotettu": false
+        "piilotettu": true
       },
       {
         "r_idx": 4,
@@ -24729,14 +25856,14 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Marko Junkkari",
         "teos": "Einari",
         "paakategoria": "kirja",
         "kategoriat": [
           "elämäkerta",
           "suomalainen kirjallisuus"
         ],
-        "kuvaus": "Antti Heikkisen kirjoittama kirja, jonka äänikirjaversion lukee kirjailija itse. Tuomas Peltomäki kuvailee sitä todella kiehtovaksi ja suosittelee lämpimästi.",
+        "kuvaus": "Antti Heikkisen osin fiktiivinen elämäkerta Ponssen perustajasta Einari Vidgrénistä, jossa yhdistyvät Suomen taloushistoria ja yläsavolaisuus. Marko pitää kirjaa mahtavana ja kiehtovana; äänikirjan lukee kirjailija itse.",
         "google_linkki": "https://www.google.com/search?q=Einari+Antti+Heikkinen",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Einari+Antti+Heikkinen",
         "alkupera": "",
@@ -24748,7 +25875,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Why We Sleep",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -24756,7 +25883,7 @@ window.VALIDATION_DATA = [
           "terveys",
           "uni"
         ],
-        "kuvaus": "Matthew Walkerin tietokirja unen fysiologiasta, mekanismeista ja evoluutiosta. Marko Junkkari lukee teosta ja pitää sitä todella hyvänä ja mielenkiintoisena.",
+        "kuvaus": "Matthew Walkerin tietokirja unen fysiologiasta, mekanismeista ja evoluutiosta. Tuomas lukee kirjaa toiveenaan korjata oma sekaisin mennyt unirytminsä ja pitää sitä todella hyvänä ja mielenkiintoisena.",
         "google_linkki": "https://www.google.com/search?q=Why+We+Sleep+Matthew+Walker",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Why+We+Sleep+Matthew+Walker",
         "alkupera": "",
@@ -24997,7 +26124,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Anni Keski-Heikkilä",
         "teos": "Kaija Koo: Taipumaton (Jouni K. Kemppainen)",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -25005,7 +26132,7 @@ window.VALIDATION_DATA = [
           "musiikki",
           "ajankuva"
         ],
-        "kuvaus": "Jouni K. Kemppäisen kirjoittama elämäkerta laulaja Kaija Koosta. Kirja tarjoaa rankasta elämästä kertovan tarinan sekä ajankuvaa 1980- ja 1990-luvuilta.",
+        "kuvaus": "Jouni K. Kemppäisen kirjoittama elämäkerta laulaja Kaija Koosta. Anni yllättyi, miten rankka elämä Kaija Koolla on ollut, ja kehuu kirjaa myös 1980- ja 1990-lukujen ajankuvana.",
         "google_linkki": "https://www.google.com/search?q=Kaija+Koo+Taipumaton+Jouni+K.+Kemppainen",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Kaija+Koo+Taipumaton+Kemppainen",
         "alkupera": "",
@@ -25037,7 +26164,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Anni Keski-Heikkilä",
+        "suosittelija": "Petja Pelli",
         "teos": "Munkkivuori",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -25045,7 +26172,7 @@ window.VALIDATION_DATA = [
           "1980-luku",
           "jännitys"
         ],
-        "kuvaus": "Jani Vuolasen ohjaama suomalainen draamasarja, joka sijoittuu 1980-luvun alun Munkkivuoreen. Sarjassa lapsi katoaa ja tapahtumat kerrotaan lasten näkökulmasta. Saatavilla Elisa Viihteeltä.",
+        "kuvaus": "Jani Volasen ohjaama suomalainen draamasarja, joka sijoittuu 1980-luvun alun Munkkivuoreen, jossa lapsi katoaa, ja tapahtumat kerrotaan lasten näkökulmasta. Petja katsoi sarjan puolisonsa kanssa Elisa Viihteeltä ja kehuu sitä omaperäiseksi.",
         "google_linkki": "https://www.google.com/search?q=Munkkivuori+sarja+Jani+Vuolanen+Elisa+Viihde",
         "lisatieto_linkki": "https://www.imdb.com/title/tt11861938/",
         "alkupera": "",
@@ -25115,16 +26242,16 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Maria Manner",
-        "teos": "Antti Holma – elämäkerta (äänikirja)",
+        "teos": "Kaikki elämästä(ni)",
         "paakategoria": "kirja",
         "kategoriat": [
           "äänikirja",
           "elämäkerta",
           "suomalaisuus"
         ],
-        "kuvaus": "Antti Holman omaelämäkerrallinen äänikirja lapsuudesta ja nuoruudesta Sonkajärvellä. Rehellinen, humaani ja tarkkasilmäinen kuvaus suomalaisuudesta.",
-        "google_linkki": "https://www.google.com/search?q=Antti+Holma+elämäkerta+äänikirja",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=Antti+Holma",
+        "kuvaus": "Antti Holman omaelämäkerrallinen kirja lapsuudesta ja nuoruudesta, jota Maria suosittelee nimenomaan Holman itsensä lukemana äänikirjana. Rehellinen, humaani ja tarkkasilmäinen kuvaus suomalaisuudesta; Tuomas yhtyi suositukseen.",
+        "google_linkki": "https://www.google.com/search?q=Antti+Holma+Kaikki+el%C3%A4m%C3%A4st%C3%A4(ni)",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Antti+Holma+Kaikki+el%C3%A4m%C3%A4st%C3%A4ni",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -25191,7 +26318,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Matilda Jokinen",
+        "suosittelija": "Venla Kuokkanen",
         "teos": "Huono tyttö",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -25199,9 +26326,28 @@ window.VALIDATION_DATA = [
           "yhteiskunta",
           "ihmisoikeudet"
         ],
-        "kuvaus": "Sara Al Husainin omaelämäkerrallinen romaani pakkoavioliitosta. Kertoo Suomessa asuneen naisen pakottamisesta naimisiin irakilaisen serkkunsa kanssa ja ottaa kantaa naisten asemaan muslimiyhteisössä.",
+        "kuvaus": "Sara Al Husainin omaelämäkerrallinen romaani pakkoavioliitosta: Suomessa asunut nainen pakotetaan naimisiin irakilaisen serkkunsa kanssa. Venlan mukaan kirja ei ole kepeää luettavaa, mutta hyvin kiinnostava ja ottaa kantaa naisten asemaan muslimiyhteisössä.",
         "google_linkki": "https://www.google.com/search?q=Huono+tyttö+Sara+Al+Husain",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Huono+tyttö+Sara+Al+Husain",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Matilda Jokinen",
+        "teos": "Loppukesästä nauttiminen: terassit, piknikit ja uinti",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "kesä",
+          "elämäntapa"
+        ],
+        "kuvaus": "Matilda muistuttaa, ettei kesää ole enää paljon jäljellä, ja kehottaa lähtemään heti terassille, piknikille ja merenrantaan uimaan ennen kuin vesi kylmenee.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -25280,6 +26426,44 @@ window.VALIDATION_DATA = [
         "kuvaus": "Kyberturvallisuudesta ja hakkeroinnista kertova tietokirja, joka on kirjoitettu yleiskielisesti kaikkien luettavaksi. Käsittelee mm. Maerskin hakkerointitapausta. Saatavilla myös äänikirjana.",
         "google_linkki": "https://www.google.com/search?q=Mikko+Hyppönen+Internet+kirja",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Mikko+Hyppönen+Internet",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Hanna Havusto",
+        "teos": "Varmista vessanpöntön varaosien saatavuus",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "koti",
+          "arkivinkki"
+        ],
+        "kuvaus": "Jos olet hankkimassa vessanpönttöä, varmista, että siihen saa varaosia – Hanna kuuli ystävältään, etteivät pöntön kannet ole standardikokoisia.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 4,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Rasmus Helaniemi",
+        "teos": "Sanuli",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "peli",
+          "sanapeli"
+        ],
+        "kuvaus": "Wordle-sanapelin suomenkielinen versio, jota Rasmus suositteli lennosta Murdle-vinkin perään.",
+        "google_linkki": "https://www.google.com/search?q=Sanuli+sanapeli",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -25480,7 +26664,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Paavo Teittinen",
         "teos": "The Boys",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -25488,7 +26672,7 @@ window.VALIDATION_DATA = [
           "supersankarit",
           "Amazon Prime"
         ],
-        "kuvaus": "Marko Junkkari kertoo tilanneensa Amazon Prime -tilauksen juuri tämän sarjan takia Tuomaksen suosittelupuheen jälkeen ja katsoneensa sen aamulla loppuun.",
+        "kuvaus": "Amazon Primen supersankarisarja, jonka vuoksi Paavo tilasi palvelun Tuomaksen edellisviikon kehujen jälkeen ja katsoi sen loppuun. Erittäin kova.",
         "google_linkki": "https://www.google.com/search?q=The+Boys+tv-sarja",
         "lisatieto_linkki": "https://www.imdb.com/title/tt1190634/",
         "alkupera": "",
@@ -25577,7 +26761,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Salla Vuorikoski",
         "teos": "Aikalisä-podcast (Roope Salminen)",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -25585,7 +26769,7 @@ window.VALIDATION_DATA = [
           "julkisuus",
           "kulttuuri"
         ],
-        "kuvaus": "Roope Salmisen juontama podcast, jossa käsitellään analyyttisesti ja oivaltavasti muun muassa julkisuutta ja kulttuuria. Terävä ja laaja-alainen keskusteluohjelma.",
+        "kuvaus": "Roope Salmisen juontama podcast, jossa käsitellään analyyttisesti ja oivaltavasti muun muassa julkisuutta ja kulttuuria. Salla kuunteli sitä valmistautuessaan omaan vierailuunsa ohjelmassa ja yllättyi sen terävyydestä.",
         "google_linkki": "https://www.google.com/search?q=Aikalis%C3%A4+podcast+Roope+Salminen",
         "lisatieto_linkki": "https://open.spotify.com/search/Aikalis%C3%A4%20Roope%20Salminen",
         "alkupera": "kotimainen",
@@ -25597,7 +26781,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Stratechery",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -25605,7 +26789,7 @@ window.VALIDATION_DATA = [
           "bisnesanalyysi",
           "geopolitiikka"
         ],
-        "kuvaus": "Taiwanissa asuvan amerikkalaisen analyytikon Ben Thompsonin uutiskirje ja podcast, joka tarjoaa syvällisiä analyyseja teknologiajättien toiminnasta ja Euroopan teknologisesta jälkeenjääneisyydestä. Viimeisin jakso käsitteli SpaceX:n menestystä suhteessa eurooppalaiseen Ariane-rakettiohjelmaan.",
+        "kuvaus": "Taiwanissa asuvan amerikkalaisen analyytikon Ben Thompsonin uutiskirje ja podcast, joka tarjoaa syvällisiä analyyseja teknologiajättien toiminnasta ja Euroopan teknologisesta jälkeenjääneisyydestä. Tuomas nosti esiin jakson, joka käsitteli SpaceX:n menestystä suhteessa eurooppalaiseen Ariane-rakettiohjelmaan.",
         "google_linkki": "https://www.google.com/search?q=Stratechery+podcast+newsletter",
         "lisatieto_linkki": "https://open.spotify.com/search/Stratechery",
         "alkupera": "ulkomainen",
@@ -25708,7 +26892,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Anni Keski-Heikkilä",
         "teos": "Eläinten vallankumous",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -25716,7 +26900,7 @@ window.VALIDATION_DATA = [
           "poliittinen allegoria",
           "dystopia"
         ],
-        "kuvaus": "George Orwellin klassinen eläinsatu, jossa maatilan eläimet syrjäyttävät ihmisomistajansa, mutta uusi systeemi ajautuu fasismiin ja totalitarismiin. Edelleen häkellyttävän ajankohtainen teos.",
+        "kuvaus": "George Orwellin klassinen eläinsatu, jossa maatilan eläimet syrjäyttävät ihmisomistajansa, mutta uusi systeemi ajautuu totalitarismiin. Anni luuli lukeneensa kirjan, mutta tarttui siihen nyt uudelleen ja piti sitä edelleen häkellyttävän ajankohtaisena.",
         "google_linkki": "https://www.google.com/search?q=Eläinten+vallankumous+George+Orwell",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Animal+Farm+George+Orwell",
         "alkupera": "",
@@ -25761,7 +26945,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Maija-Riitta Ollila",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Making Sense with Sam Harris",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -25769,7 +26953,7 @@ window.VALIDATION_DATA = [
           "filosofia",
           "tiede"
         ],
-        "kuvaus": "Sam Harrisin isännöimä podcast, jossa käsitellään muun muassa tekoälyä ja singulariteettia. Maija-Riitta Ollilan mukaan aina sataprosenttista laatua ja tekoälyjaksot erityisen mielenkiintoisia.",
+        "kuvaus": "Sam Harrisin isännöimä podcast (silloin nimeltään Waking Up), jossa käsitellään muun muassa tekoälyä ja singulariteettia. Tuomaksen mukaan aina sataprosenttista laatua, ja tekoälyjaksot ovat olleet erityisen mielenkiintoisia.",
         "google_linkki": "https://www.google.com/search?q=Making+Sense+with+Sam+Harris+podcast",
         "lisatieto_linkki": "https://www.samharris.org/podcasts/making-sense-episodes",
         "alkupera": "ulkomainen",
@@ -25783,7 +26967,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "I Went on a Date with Aziz Ansari. It Turned into the Worst Night of My Life.",
         "paakategoria": "artikkeli",
         "kategoriat": [
@@ -25791,9 +26975,29 @@ window.VALIDATION_DATA = [
           "yhteiskunta",
           "feministinen media"
         ],
-        "kuvaus": "Babe.net-julkaisussa ilmestynyt artikkeli, jossa 23-vuotias newyorkilaisnainen kertoo kokemuksistaan treffillä koomikko Aziz Ansarin kanssa. Artikkeli jakoi voimakkaasti mielipiteitä MeToo-keskustelussa.",
+        "kuvaus": "Babe.net-julkaisussa ilmestynyt artikkeli, jossa 23-vuotias newyorkilaisnainen kertoo treffeistään koomikko Aziz Ansarin kanssa. Tuomaksen mukaan juttu jakoi amerikkalaiset kahtia MeToo-keskustelussa.",
         "google_linkki": "https://www.google.com/search?q=I+Went+on+a+Date+with+Aziz+Ansari+babe.net+Grace",
         "lisatieto_linkki": "https://www.google.com/search?q=babe.net+Aziz+Ansari+Grace+article",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Marko Junkkari",
+        "teos": "Manhunt: Unabomber",
+        "paakategoria": "tv-sarja",
+        "kategoriat": [
+          "draama",
+          "true crime",
+          "Netflix"
+        ],
+        "kuvaus": "Netflixin draamasarja FBI:n profiloijasta, joka jäljitti Unabomberin tämän manifestin kielen ja tekstianalyysin avulla. Markon mielestä kiehtova ja taitavasti tehty sarja.",
+        "google_linkki": "https://www.google.com/search?q=Manhunt+Unabomber+Netflix",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=Manhunt+Unabomber",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -26364,7 +27568,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Anna-Sofia Berner",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "The Red Queen: Sex and the Evolution of Human Nature",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -26372,7 +27576,7 @@ window.VALIDATION_DATA = [
           "tietokirja",
           "ihmisluonto"
         ],
-        "kuvaus": "Matt Ridleyn tietokirja vuodelta 1993, joka käsittelee evoluution vaikutusta ihmisen käyttäytymiseen ja sukupuolirooleihin. Suosittelijan mukaan silmiä avaava ja lähtemättömän vaikutuksen tehnyt teos.",
+        "kuvaus": "Matt Ridleyn tietokirja ihmisen seksuaalisuuden evoluutiosta ja sen vaikutuksesta käyttäytymiseen ja sukupuolirooleihin. Tuomaksen mielestä silmiä avaava kirja, joka teki häneen lähtemättömän vaikutuksen.",
         "google_linkki": "https://www.google.com/search?q=The+Red+Queen+Matt+Ridley",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=The+Red+Queen+Matt+Ridley",
         "alkupera": "",
@@ -26384,7 +27588,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Anna-Sofia Berner",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Geeni: Intiimi historia",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -26392,7 +27596,7 @@ window.VALIDATION_DATA = [
           "tietokirja",
           "luonnontiede"
         ],
-        "kuvaus": "Siddhartha Mukherjeen tietokirja, joka käy läpi miten geenit toimivat ja mitä ne tekevät. Suosittelija luki tämän ennen The Red Queenia ja se johdatti hänet evoluutiobiologian pariin.",
+        "kuvaus": "Siddhartha Mukherjeen tietokirja siitä, miten geenit toimivat ja mitä ne tekevät. Tuomaksen mielestä mahtava kirja, joka johdatti hänet evoluutiobiologian ja The Red Queenin pariin.",
         "google_linkki": "https://www.google.com/search?q=The+Gene+An+Intimate+History+Siddhartha+Mukherjee",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=The+Gene+An+Intimate+History+Mukherjee",
         "alkupera": "",
@@ -27046,6 +28250,59 @@ window.VALIDATION_DATA = [
     ]
   },
   {
+    "j_idx": 17,
+    "jakso_id": "f59ff743-f7a3-4fee-9f65-56faa530a5dc",
+    "jakso_otsikko": "17: Jussi Halla-aho, Hollannin vaalit, Donald Trumpin tylsyys",
+    "paivamaara": "16.3.2017",
+    "audio_url": "",
+    "kesto_sek": 0,
+    "kesto_str": "",
+    "rss_osallistujat": [],
+    "rss_kuvaus": "",
+    "suositukset": [
+      {
+        "r_idx": 0,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Marko Junkkari",
+        "teos": "The Undoing Project",
+        "paakategoria": "kirja",
+        "kategoriat": [
+          "tietokirja",
+          "psykologia",
+          "taloustiede"
+        ],
+        "kuvaus": "Michael Lewisin kirja israelilaispsykologeista Daniel Kahnemanista ja Amos Tverskystä, jotka osoittivat ihmisten tekevän epärationaalisia päätöksiä ja mullistivat psykologian ja taloustieteen. Marko kehuu sitä sekä kansantajuiseksi tiedekirjaksi että kauniiksi tarinaksi ystävyydestä.",
+        "google_linkki": "https://www.google.com/search?q=Michael+Lewis+The+Undoing+Project",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=The+Undoing+Project",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 1,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Anna-Sofia Berner",
+        "teos": "Väinö Aaltosen ja Tom of Finlandin näyttelyt (Wäinö Aaltosen museo)",
+        "paakategoria": "kulttuuri",
+        "kategoriat": [
+          "näyttely",
+          "kuvataide",
+          "museo"
+        ],
+        "kuvaus": "Wäinö Aaltosen museon Suomi 100 -näyttely esittelee muun muassa eduskunnan istuntosaliin tehtyjä kultaisia patsaita, ja rinnalla on pienempi näyttely Tom of Finlandin iloisista piirroksista. Sohvia viehätti näyttelyiden kontrasti ja se, miten taiteilijoiden asema on muuttunut.",
+        "google_linkki": "https://www.google.com/search?q=W%C3%A4in%C3%B6+Aaltosen+museo+Tom+of+Finland+n%C3%A4yttely",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      }
+    ]
+  },
+  {
     "j_idx": 285,
     "jakso_id": "tag:soundcloud,2010:tracks/1448332225",
     "jakso_otsikko": "16.2.2023: Lintilän meemi, ilmastopaneeli, venäläiset kalapuikot",
@@ -27084,7 +28341,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Anni Keski-Heikkilä",
         "teos": "Seaspiracy",
         "paakategoria": "elokuva",
         "kategoriat": [
@@ -27092,7 +28349,7 @@ window.VALIDATION_DATA = [
           "ympäristö",
           "kalateollisuus"
         ],
-        "kuvaus": "Vuonna 2021 Netflixissä julkaistu dokumentti kalateollisuuden kestävyydestä ja sertifiointien kyseenalaisuudesta. Mainitaan yhteydessä venäläisen kalan alkuperän hämärtämiseen liittyvään keskusteluun.",
+        "kuvaus": "Vuonna 2021 Netflixissä julkaistu dokumentti kalateollisuuden kestävyydestä ja sertifiointien kyseenalaisuudesta. Anni suositteli sitä venäläisten kalapuikkojen alkuperää käsitelleen keskustelun yhteydessä.",
         "google_linkki": "https://www.google.com/search?q=Seaspiracy+Netflix+dokumentti",
         "lisatieto_linkki": "https://www.imdb.com/title/tt14152756/",
         "alkupera": "",
@@ -27190,6 +28447,26 @@ window.VALIDATION_DATA = [
         "kuvaus": "New York Timesin toimittajan Matt Richtelin tietokirja ihmisen immuunijärjestelmästä. Tuomas Peltomäen mukaan kirja auttaa ymmärtämään esimerkiksi COVID-tieteellisiä artikkeleita.",
         "google_linkki": "https://www.google.com/search?q=An+Elegant+Defense+Matt+Richtel",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=An+Elegant+Defense+Matt+Richtel",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 4,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Kuunnellun tietokirjan selittäminen ääneen",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "elämäntapa",
+          "oppiminen",
+          "äänikirjat"
+        ],
+        "kuvaus": "Tuomas neuvoo selittämään kuunnellun äänikirjan tai jutun sisällön ääneen itselleen, vaikka se tuntuu hölmöltä. Näin yksityiskohdat jäävät paljon paremmin mieleen.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -27688,7 +28965,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Tuija Siltamäki",
-        "teos": "World Press Photo -näyttely (Salotatalo, Helsinki 2019)",
+        "teos": "World Press Photo -näyttely (Sanomatalo, Helsinki 2019)",
         "paakategoria": "kulttuuri",
         "kategoriat": [
           "valokuvaus",
@@ -27696,8 +28973,8 @@ window.VALIDATION_DATA = [
           "Helsinki"
         ],
         "kuvaus": "Tuija suosittelee World Press Photo -valokuvanäyttelyä Helsingissä. Näyttelyssä on mukana mm. Meeri Koutaniemi ja turpeen kuvaamisesta tunnettu Miikka Pirinen.",
-        "google_linkki": "https://www.google.com/search?q=World+Press+Photo+näyttely+Helsinki+2019",
-        "lisatieto_linkki": "https://www.google.com/search?q=World+Press+Photo+näyttely+Helsinki+2019",
+        "google_linkki": "https://www.google.com/search?q=World+Press+Photo+Sanomatalo+2019",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -27801,7 +29078,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Salla Vuorikoski",
         "teos": "Geiger",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -27809,7 +29086,7 @@ window.VALIDATION_DATA = [
           "ruotsalainen kirjallisuus",
           "trilleri"
         ],
-        "kuvaus": "Gustav Skördemanin jännitysromaani, jossa Agneta Broman saa vuosikymmeniä odottamansa puhelun ja ampuu aviomiehensä. Tuomas aikoo aloittaa kirjan junalomallaan Euroopassa.",
+        "kuvaus": "Gustaf Skördemanin jännitysromaani, jossa Agneta Broman saa vuosikymmeniä pelkäämänsä puhelun ja ampuu aviomiehensä. Salla aikoo aloittaa kirjan junamatkallaan Euroopassa ja lukea kesällä muutakin kuin tietokirjoja.",
         "google_linkki": "https://www.google.com/search?q=Geiger+Gustav+Sk%C3%B6rdeman",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Geiger+Gustav+Skordeman",
         "alkupera": "",
@@ -27821,18 +29098,37 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
-        "teos": "The Stranger in the Woods",
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "True Story: Murder, Memoir, Mea Culpa",
         "paakategoria": "kirja",
         "kategoriat": [
           "tositapahtumat",
           "journalismi",
           "rikosjournalismi"
         ],
-        "kuvaus": "Michael Finkelin kirja, jossa New York Timesin toimittaja keksii artikkelin ja häpäisee itsensä, minkä jälkeen hänen nimeään käyttää perheensä murhannut pakolainen Meksikossa. Marko suosittelee tätä kesäloman kirjaksi.",
-        "google_linkki": "https://www.google.com/search?q=The+Stranger+in+the+Woods+Michael+Finkel",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=The+Stranger+in+the+Woods+Michael+Finkel",
+        "kuvaus": "Michael Finkelin kirja, jossa New York Timesin toimittaja keksii artikkelin ja häpäisee itsensä, minkä jälkeen perheensä murhannut pakolainen alkaa käyttää hänen nimeään Meksikossa. Tuomas suosittelee sitä erittäin painokkaasti, ja Salla on suositellut kirjaa podcastissa jo aiemmin.",
+        "google_linkki": "https://www.google.com/search?q=Michael+Finkel+True+Story+Murder+Memoir+Mea+Culpa",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Michael+Finkel+True+Story",
         "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Political Gabfest",
+        "paakategoria": "podcast",
+        "kategoriat": [
+          "politiikka",
+          "Yhdysvallat"
+        ],
+        "kuvaus": "Tuomas suosittelee Uutisraportin esikuvaa, Slaten Political Gabfest -podcastia. Siinä on erinomaista sisältöä Trumpin asiakirjaoikeudenkäynnistä, kun mukana on oikeusasiantuntija Emily Bazelon.",
+        "google_linkki": "https://www.google.com/search?q=Political+Gabfest+podcast",
+        "lisatieto_linkki": "https://open.spotify.com/search/Political%20Gabfest",
+        "alkupera": "ulkomainen",
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
@@ -28089,7 +29385,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Why Is She Like This? – artikkeli Marjorie Taylor Greenistä",
         "paakategoria": "artikkeli",
         "kategoriat": [
@@ -28097,9 +29393,49 @@ window.VALIDATION_DATA = [
           "Yhdysvallat",
           "QAnon"
         ],
-        "kuvaus": "Elaina Plott Calabron artikkeli The Atlantic -lehdessä, joka kuvaa laskelmoidusti, kuinka Marjorie Taylor Greene rakensi poliittisen uransa hyödyntämällä QAnon-kannattajia. Antaa raadollisemman ja tarkemman kuvan Yhdysvaltain poliittisesta todellisuudesta kuin suomalaiset uutiset.",
+        "kuvaus": "Tuomas suosittelee Elaina Plott Calabron The Atlantic -artikkelia siitä, miten Marjorie Taylor Greene rakensi poliittisen uransa laskelmoidusti QAnon-kannattajien avulla. Juttu antaa raadollisemman ja tarkemman kuvan Yhdysvaltain politiikasta kuin suomalaiset uutiset.",
         "google_linkki": "https://www.google.com/search?q=Why+is+she+like+this+Elena+Plott+Calabro+The+Atlantic+Marjorie+Taylor+Greene",
         "lisatieto_linkki": "https://www.theatlantic.com/magazine/archive/2023/01/marjorie-taylor-greene-congress-georgia-election-background/672229/",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Salla Vuorikoski",
+        "teos": "Tove",
+        "paakategoria": "elokuva",
+        "kategoriat": [
+          "draama",
+          "elämäkerta",
+          "Yle Areena"
+        ],
+        "kuvaus": "Salla suosittelee pilke silmäkulmassa Zaida Bergrothin elokuvaa Tove Janssonista. Hän ilmoittaa ensin, ettei saa suositella sitä, ja vinkkaa sitten, että elokuva löytyy Yle Areenasta.",
+        "google_linkki": "https://www.google.com/search?q=Tove+elokuva+2020",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=Tove+2020",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Salla Vuorikoski",
+        "teos": "Hiihtäminen ajoradalla",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "ulkoilu",
+          "talvi",
+          "huumori"
+        ],
+        "kuvaus": "Salla suosittelee puolitosissaan lakien rikkomista: nyt kannattaa hiihtää ajoradalla, kun lumipinta on kaunis eikä hiekkaa ja kiviä vielä ole, vaikka poliisi voi antaa siitä sakot.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -28607,7 +29943,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Salla Vuorikoski",
         "teos": "Matkalla kadonneessa maailmassa",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -28615,7 +29951,7 @@ window.VALIDATION_DATA = [
           "historia",
           "geopolitiikka"
         ],
-        "kuvaus": "Outi Salovaaran matkakertomuksia entisen Neuvostoliiton alueelta – Venäjältä, Turkmenistanista, Kazakstanista, Georgian Abhasiasta ja Krimilta. Kirja yhdistää ruohonjuuritason kohtaamisia historiaan, politiikkaan ja Venäjän valtapyrkimyksiin, ja se on päivitetty Ukrainan sodan jälkeisellä tilanteella.",
+        "kuvaus": "Outi Salovaaran matkakertomuksia entisen Neuvostoliiton alueelta – Venäjältä, Turkmenistanista, Kazakstanista, Georgian Abhasiasta ja Krimiltä. Kirja yhdistää ruohonjuuritason kohtaamisia historiaan, politiikkaan ja Venäjän valtapyrkimyksiin, ja se on päivitetty Ukrainan sodan jälkeisellä tilanteella.",
         "google_linkki": "https://www.google.com/search?q=Matkalla+kadonneessa+maailmassa+Outi+Salovaara",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Matkalla+kadonneessa+maailmassa",
         "alkupera": "",
@@ -28642,6 +29978,26 @@ window.VALIDATION_DATA = [
         "lisalinkit": [
           "https://podcasts.apple.com/fi/podcast/the-history-of-bootcut-jeans/id1300577518?i=1000626885894"
         ],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Marko Junkkari",
+        "teos": "Winning Time: The Rise of the Lakers Dynasty",
+        "paakategoria": "tv-sarja",
+        "kategoriat": [
+          "draama",
+          "urheilu",
+          "HBO"
+        ],
+        "kuvaus": "HBO:n tositapahtumiin perustuva sarja Los Angeles Lakersin 1980-luvun dynastiasta Magic Johnsonin aikaan. Marko on lukenut myös kirjan, johon sarja perustuu, ja kehuu käsikirjoitusta, vaikka neljännen seinän rikkominen ja kikkailu välillä ärsyttävät.",
+        "google_linkki": "https://www.google.com/search?q=Winning+Time:+The+Rise+of+the+Lakers+Dynasty",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=Winning+Time+The+Rise+of+the+Lakers+Dynasty",
+        "alkupera": "",
+        "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
       }
@@ -29070,7 +30426,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Alma Onali",
         "teos": "Yhdessä paikassa -sarjakuva-albumit (Ville Pirinen)",
         "paakategoria": "kulttuuri",
         "kategoriat": [
@@ -29078,7 +30434,7 @@ window.VALIDATION_DATA = [
           "huumori",
           "suomalainen kulttuuri"
         ],
-        "kuvaus": "Sarjakuvataiteilija Ville Pirisen albumisarja, jossa urbaanilegendoja on piirretty eläviksi sarjakuvasketseiksi. Erittäin hauska ja eläväinen piirrostyyli – suositellaan erityisesti henkisen palautumisen tueksi.",
+        "kuvaus": "Sarjakuvataiteilija Ville Pirisen albumisarja, jossa urbaanilegendoja on piirretty eläviksi sarjakuvasketseiksi. Erittäin hauska ja eläväinen piirrostyyli – Alma suosittelee niitä erityisesti henkiseen palautumiseen.",
         "google_linkki": "https://www.google.com/search?q=Ville+Pirinen+Yhdessä+paikassa+sarjakuva",
         "lisatieto_linkki": "https://www.google.com/search?q=Ville+Pirinen+Yhdessä+paikassa+sarjakuva+albumi",
         "alkupera": "",
@@ -29090,7 +30446,7 @@ window.VALIDATION_DATA = [
         "r_idx": 3,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Alma Onali",
+        "suosittelija": "Marko Junkkari",
         "teos": "Fiona Hill -haastattelu (New York Times Magazine)",
         "paakategoria": "artikkeli",
         "kategoriat": [
@@ -29098,7 +30454,7 @@ window.VALIDATION_DATA = [
           "Ukraina",
           "Yhdysvallat"
         ],
-        "kuvaus": "New York Times Magazinen pitkä haastattelu Venäjä- ja Ukraina-asiantuntija Fiona Hillistä, joka käy läpi Trumpin Ukraina-veivausta ja sen taustoja. Informatiivinen ja hyvin kirjoitettu.",
+        "kuvaus": "New York Times Magazinen pitkä haastattelu Venäjä- ja Ukraina-asiantuntija Fiona Hillistä, joka käy läpi Trumpin Ukraina-veivausta ja sen taustoja. Marko ihaili erityisesti jutun perusteellista faktantarkistusta.",
         "google_linkki": "https://www.google.com/search?q=Fiona+Hill+interview+New+York+Times+Magazine+Trump+Ukraine",
         "lisatieto_linkki": "https://www.nytimes.com/section/magazine",
         "alkupera": "",
@@ -29276,7 +30632,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Tuomas Peltomäki",
-        "teos": "Cum Town",
+        "teos": "Cumtown-podcast",
         "paakategoria": "podcast",
         "kategoriat": [
           "komedia",
@@ -29284,9 +30640,31 @@ window.VALIDATION_DATA = [
           "viihde"
         ],
         "kuvaus": "Räävitön komediapodcast, jossa stand up -koomikot käyvät viikon uutisia läpi kaoottisesti ja heittävät taukoamatta rohkeaa läppää. Sopii niille, jotka kaipaavat vastapainoa nykyajan hysterialle ja teennäisyydelle.",
-        "google_linkki": "https://www.google.com/search?q=Cum+Town+podcast",
-        "lisatieto_linkki": "https://open.spotify.com/search/Cum%20Town",
+        "google_linkki": "https://www.google.com/search?q=Cumtown+podcast",
+        "lisatieto_linkki": "https://open.spotify.com/search/Cumtown",
         "alkupera": "ulkomainen",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 1,
+        "is_suspicious": true,
+        "epailyn_syyt": [
+          "ei_tunnettu"
+        ],
+        "suosittelija": "Laura Saarikoski",
+        "teos": "Kaikki ahdistaa (Ylioppilaslehti)",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "essee",
+          "ahdistus",
+          "milleniaalit"
+        ],
+        "kuvaus": "Laura kehuu Ylioppilaslehden Iida Sofia Hirvosen omakohtaista esseetä milleniaalien ahdistuksesta. Juttu sai hänet pohtimaan, ahdistaako nuoria nyt enemmän kuin ennen vai onko some vain lisännyt vanhan ahdistuksen päälle uusia paineita.",
+        "google_linkki": "https://www.google.com/search?q=Kaikki+ahdistaa+Ylioppilaslehti+Iida+Sofia+Hirvonen",
+        "lisatieto_linkki": "",
+        "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
@@ -29364,6 +30742,25 @@ window.VALIDATION_DATA = [
         "google_linkki": "https://www.google.com/search?q=History+of+the+International+System+James+Sheehan+Stanford",
         "lisatieto_linkki": "https://podcasts.apple.com/search?term=History+of+the+International+System+Stanford",
         "alkupera": "ulkomainen",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Marko Junkkari",
+        "teos": "Tuomas Peltomäen X-tili (Twitter)",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "some",
+          "huumori"
+        ],
+        "kuvaus": "Marko suosittelee puolivitsillä Tuomaksen Twitter-tiliä, jossa Tuomas kävi viikonloppuna loputtoman pitkää väittelyä siitä, oliko Suomi olemassa 1800-luvulla.",
+        "google_linkki": "https://www.google.com/search?q=Tuomas+Peltom%C3%A4ki+Twitter",
+        "lisatieto_linkki": "",
+        "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
@@ -29526,7 +30923,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Outliers",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -29534,7 +30931,7 @@ window.VALIDATION_DATA = [
           "psykologia",
           "menestys"
         ],
-        "kuvaus": "Malcolm Gladwellin vuonna 2008 julkaistu tietokirja, joka tutkii menestystä, poikkeusyksilöitä ja taidokkuutta. Täynnä ajattelua avaavia tarinoita, kuten kuuluisa Korean Airlinesin lento-onnettomuuden kuvaus kulttuurieroista.",
+        "kuvaus": "Malcolm Gladwellin tietokirja menestyksestä, poikkeusyksilöistä ja taidokkuudesta. Tuomas kehuu kirjaa ajattelua avartavista tarinoista, kuten Korean Airlinesin lento-onnettomuuden kuvauksesta kulttuurieroista.",
         "google_linkki": "https://www.google.com/search?q=Outliers+Malcolm+Gladwell",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Outliers+Malcolm+Gladwell",
         "alkupera": "",
@@ -29547,7 +30944,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Maria Manner",
-        "teos": "Minä jaksan – tämän päivän tarinoita lastensuojelusta",
+        "teos": "Minä jaksan tämän päivän – tarinoita lastensuojelusta",
         "paakategoria": "kirja",
         "kategoriat": [
           "lastensuojelu",
@@ -29556,7 +30953,7 @@ window.VALIDATION_DATA = [
         ],
         "kuvaus": "Elina Hirvosen toimittama kirja, johon nuoret ovat kirjoittaneet omakohtaisia kokemuksiaan lastensuojelusta. Tärkeä teos ajankohtaisesta aiheesta.",
         "google_linkki": "https://www.google.com/search?q=Min%C3%A4+jaksan+t%C3%A4m%C3%A4n+p%C3%A4iv%C3%A4n+tarinoita+lastensuojelusta",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=Min%C3%A4+jaksan+tarinoita+lastensuojelusta",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Min%C3%A4+jaksan+t%C3%A4m%C3%A4n+p%C3%A4iv%C3%A4n",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -29737,7 +31134,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuija Siltamäki",
+        "suosittelija": "Marko Junkkari",
         "teos": "Matti Klingen päiväkirjat",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -29745,7 +31142,7 @@ window.VALIDATION_DATA = [
           "historia",
           "elämäkerta"
         ],
-        "kuvaus": "Helsingin yliopiston historian emeritusprofessori Matti Klingen päiväkirjat kuusiosaisena sarjana. Päiväkirjamerkinnät käsittelevät muun muassa 1700-luvun ranskalaista kirjallisuutta ja Venäjän historiaa.",
+        "kuvaus": "Helsingin yliopiston historian emeritusprofessori Matti Klingen kuusiosaiset päiväkirjat, joita Marko ryhtyi lukemaan alusta. Merkinnät käsittelevät ympäröivän todellisuuden sijaan muun muassa 1700-luvun ranskalaista kirjallisuutta ja Venäjän historiaa.",
         "google_linkki": "https://www.google.com/search?q=Matti+Klingen+p%C3%A4iv%C3%A4kirjat",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Matti+Klingen+p%C3%A4iv%C3%A4kirjat",
         "alkupera": "",
@@ -30083,7 +31480,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Alma Onali",
+        "suosittelija": "Onni Niemi",
         "teos": "After Life",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -30091,9 +31488,28 @@ window.VALIDATION_DATA = [
           "draama",
           "Netflix"
         ],
-        "kuvaus": "Ricky Gervaisin luoma ja tähdittämä Netflix-sarja, jonka toinen tuotantokausi on suosituksen kohteena. Sarja kertoo paikallislehden toimittajasta, joka kyynistyy vaimonsa kuoltua syöpään ja päättää alkaa sanoa ääneen kaiken rehellisesti välittämättä muiden tunteista.",
+        "kuvaus": "Ricky Gervaisin luoma ja tähdittämä Netflix-sarja, jonka toinen tuotantokausi ilmestyi keväällä. Onnin suosittelema sarja kertoo paikallislehden toimittajasta, joka kyynistyy vaimonsa kuoltua syöpään ja alkaa sanoa kaiken ääneen välittämättä muiden tunteista.",
         "google_linkki": "https://www.google.com/search?q=After+Life+Ricky+Gervais+Netflix",
         "lisatieto_linkki": "https://www.imdb.com/title/tt8398600/",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Alma Onali",
+        "teos": "Maskin käyttö julkisissa liikennevälineissä",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "elämäntapa",
+          "terveys"
+        ],
+        "kuvaus": "Alma kehottaa vastuullisena kansalaisena käyttämään kasvomaskia julkisissa liikennevälineissä koronan toisen aallon uhatessa.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -30191,6 +31607,43 @@ window.VALIDATION_DATA = [
         "kuvaus": "High School Musical 2:n soundtrack on Annin mukaan oivaa taustamusiikkia töihin, kun kesäloma alkaa jo houkutella. Lapsuuden suosikkimusiikki nostaa mielialaa raskaanakin työpäivänä.",
         "google_linkki": "https://www.google.com/search?q=High+School+Musical+2+soundtrack",
         "lisatieto_linkki": "https://open.spotify.com/search/High%20School%20Musical%202%20soundtrack",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      }
+    ]
+  },
+  {
+    "j_idx": 82,
+    "jakso_id": "tag:soundcloud,2010:tracks/636001962",
+    "jakso_otsikko": "13.6.2019: \"Jääprinsessakohu\", Valtion kehitysyhtiön ongelmat, Isis-vaimot",
+    "paivamaara": "13.6.2019",
+    "audio_url": "https://episodes.captivate.fm/episode/ba21d00b-0dbc-4ce8-bbdc-fc124544b12d.mp3",
+    "kesto_sek": 4242,
+    "kesto_str": "01:10:42",
+    "rss_osallistujat": [
+      "Aino Frilander",
+      "Marko Junkkari",
+      "Tuomas Peltomäki"
+    ],
+    "rss_kuvaus": "Tämän viikon jaksossa Aino Frilander, Tuomas Peltomäki ja Marko Junkkari keskustelevat sisäministeri Maria Ohisaloon liittyvästä \"jääprinsessakohusta\", eli uskomattoman kovasta some- ja mediamyräkästä joka syntyi kun IS:n toimittaja kuvaili häntä jääprinsessaksi, ja valtion kehitysyhtiö Vake oy:stä, jonka toimitusjohtaja erosi ja jätti koko yhtiön miljardiomaisuuksineen kysymysmerkin varaan, sekä ",
+    "suositukset": [
+      {
+        "r_idx": 0,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Aino Frilander",
+        "teos": "Quartzin artikkeli influensserien ajan päättymisestä",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "artikkeli",
+          "some",
+          "sukupolvet"
+        ],
+        "kuvaus": "Quartzin juttu siitä, miten influensserien aikakausi on ohi ja slackerit nousevat takaisin valtaan. Aino löysi sen selainvälilehtiensä joukosta ja nautti siitä X-sukupolven ja milleniaalien rajalla syntyneenä.",
+        "google_linkki": "https://www.google.com/search?q=Quartz+influencer+era+over+slackers",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -30629,6 +32082,45 @@ window.VALIDATION_DATA = [
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Marko Junkkari",
+        "teos": "The Fight to Save an Innocent Refugee from Almost Certain Death (The New Yorker)",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "journalismi",
+          "pakolaiset",
+          "oikeus"
+        ],
+        "kuvaus": "Ben Taubin New Yorker -juttu irakilaisesta pakolaisesta Omar Ameenista, jota syytetään Isisin jäsenyydestä ja murhasta Irakissa, vaikka hän oli tuolloin Turkissa. Markon mielestä kiehtova tarina luovutusoikeudenkäynnistä, jossa syyttömyyden todisteita ei voida ottaa huomioon.",
+        "google_linkki": "https://www.google.com/search?q=New+Yorker+Ben+Taub+Omar+Ameen+The+Fight+to+Save+an+Innocent+Refugee",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Politiikkaradio: CDU-jakso",
+        "paakategoria": "podcast",
+        "kategoriat": [
+          "politiikka",
+          "Saksa"
+        ],
+        "kuvaus": "Ylen Politiikkaradion jakso Saksan CDU:n kriisistä. Mukana olivat muun muassa Antti Ronkainen ja Kauppalehden Saksan-kirjeenvaihtaja. Tuomaksen mielestä erittäin herkullinen keskustelu, jossa pohdittiin myös, onko Saksan asema Euroopassa paisunut talousbuumin takia.",
+        "google_linkki": "https://www.google.com/search?q=Politiikkaradio+CDU",
+        "lisatieto_linkki": "",
+        "alkupera": "yle",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
       }
     ]
   },
@@ -30648,16 +32140,16 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Marko Junkkari",
-        "teos": "Elon Musk – visionääri Teslan, SpaceX:n ja Solar Cityn takana",
+        "teos": "Elon Musk (Ashlee Vance)",
         "paakategoria": "kirja",
         "kategoriat": [
           "elämäkerta",
           "bisnes",
           "teknologia"
         ],
-        "kuvaus": "Ashlee Vancen elämäkerta Elon Muskista, jonka Jussi Sippola suomensi juuri. Käy läpi Muskin uran PayPalista Teslaan ja SpaceXiin; Marko innostui siitä Slushin jälkeen, jossa Musk tuntui olevan kaikkien puheissa.",
-        "google_linkki": "https://www.google.com/search?q=Ashlee+Vance+Elon+Musk+visionääri+Teslan+SpaceX%3An+ja+Solar+Cityn+takana",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=Ashlee+Vance+Elon+Musk",
+        "kuvaus": "Ashlee Vancen elämäkerta Elon Muskista, joka oli juuri ilmestynyt suomeksi Jussi Sippalan kääntämänä. Marko kiinnostui kirjasta Slushissa ja pitää Muskia ylivoimaisen kiehtovana hahmona, jonka visiot ovat niin överiksi vedettyjä, että ne alkavat toteutua.",
+        "google_linkki": "https://www.google.com/search?q=Elon+Musk+Ashlee+Vance+kirja",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Elon+Musk+Ashlee+Vance",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -30741,7 +32233,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Marko Junkkari",
         "teos": "Confidence Man",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -30749,7 +32241,7 @@ window.VALIDATION_DATA = [
           "politiikka",
           "Yhdysvallat"
         ],
-        "kuvaus": "Maggie Habermanin kirjoittama kattava elämäkerta Donald Trumpista, joka kuvaa Trumpin ominaisuuksien syntyä New Yorkin kiinteistömaailmassa. Hyvin tutkittu ja hauskasti kirjoitettu teos.",
+        "kuvaus": "New York Timesin toimittajan Maggie Habermanin kirjoittama kattava elämäkerta Donald Trumpista. Se kuvaa, miten Trumpin ominaisuudet syntyivät New Yorkin kiinteistömaailmassa – Markon mukaan hyvin tutkittu ja hauskasti kirjoitettu.",
         "google_linkki": "https://www.google.com/search?q=Confidence+Man+Maggie+Haberman",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Confidence+Man+Maggie+Haberman",
         "alkupera": "",
@@ -30776,6 +32268,25 @@ window.VALIDATION_DATA = [
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Oma taikuus ja rituaalit",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "elämäntapa",
+          "rituaalit"
+        ],
+        "kuvaus": "Sarjakuvakäsikirjoittaja Alan Mooren ajatuksesta innostunut Tuomas suosittelee tekemään omaa arjen taikuutta: hän aikoo hakea lastensa kanssa uuden talonsa saunan kahvaksi oksan vanhan kodin lähimetsästä.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
       }
     ]
   },
@@ -30798,7 +32309,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "IPA-ykkösolut",
         "paakategoria": "muu",
         "kategoriat": [
@@ -30806,7 +32317,7 @@ window.VALIDATION_DATA = [
           "juomat",
           "tipaton tammikuu"
         ],
-        "kuvaus": "Marko Junkkari suosittelee ykkösolutta (hyvin miedot IPA-oluet) alkoholittoman tammikuun vaihtoehdoksi. Hänen mukaansa ne maistuvat yllättävän hyviltä ja antavat normaalin kaljottelufiiliksen ilman humalaa.",
+        "kuvaus": "Tuomas suosittelee ykkösoluita, erityisesti miedoja IPA-oluita, tipattoman tammikuun vaihtoehdoksi. Hänen mukaansa ne maistuvat yllättävän hyviltä ja antavat normaalin kaljottelufiiliksen ilman humalaa.",
         "google_linkki": "https://www.google.com/search?q=IPA+ykkösolut+alkoholittomat",
         "lisatieto_linkki": "",
         "alkupera": "",
@@ -30971,6 +32482,25 @@ window.VALIDATION_DATA = [
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Anna-Sofia Berner",
+        "teos": "Kävele kollegan luo Slack-viestin sijaan",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "elämäntapa",
+          "työelämä"
+        ],
+        "kuvaus": "Sohvi on tehnyt tavaksi kävellä työkaverin luo sen sijaan, että laittaisi Slack-viestin. Kasvokkain oppii lähes aina jotain, mitä viestissä ei olisi tullut esiin – ja askeliakin kertyy.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
       }
     ]
   },
@@ -31052,7 +32582,7 @@ window.VALIDATION_DATA = [
         "r_idx": 3,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Salla Vuorikoski",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Hunting Warhead",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -31060,7 +32590,7 @@ window.VALIDATION_DATA = [
           "tutkiva journalismi",
           "tositarina"
         ],
-        "kuvaus": "CBC:n tekemä kuusiosainen podcast-sarja, joka kertoo norjalaisesta hakkerista ja australialaisesta poliisiyksiköstä, jotka paljastavat Tor-verkossa toimivan lapsipornorinkiä. Rankasta aiheesta huolimatta ammattimaisesti ja inhimillisesti toteutettu.",
+        "kuvaus": "CBC:n tekemä kuusiosainen podcast-sarja norjalaisesta hakkerista ja australialaisesta poliisiyksiköstä, jotka paljastavat Tor-verkossa toimivia lapsipornorinkejä. Tuomaksen mukaan rankasta aiheesta huolimatta ammattimaisesti ja inhimillisesti toteutettu.",
         "google_linkki": "https://www.google.com/search?q=Hunting+Warhead+podcast+CBC",
         "lisatieto_linkki": "https://open.spotify.com/search/Hunting%20Warhead",
         "alkupera": "ulkomainen",
@@ -31183,7 +32713,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Anna-Sofia Berner",
-        "teos": "East West Street (Paluu Lembergiin)",
+        "teos": "Paluu Lembergiin (East West Street)",
         "paakategoria": "kirja",
         "kategoriat": [
           "historia",
@@ -31191,8 +32721,8 @@ window.VALIDATION_DATA = [
           "toinen maailmansota"
         ],
         "kuvaus": "Philippe Sandsin palkittu tietokirja, joka seuraa kahden juutalaisen juristin tarinaa Lembergistä ja heidän rooliaan Nürnbergin oikeudenkäynneissä. Kirja käsittelee 'rikos ihmisyyttä vastaan' ja 'kansanmurha'-käsitteiden syntyä.",
-        "google_linkki": "https://www.google.com/search?q=Paluu+Lempbergiin+Philippe+Sands",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=East+West+Street+Philippe+Sands",
+        "google_linkki": "https://www.google.com/search?q=Paluu+Lembergiin+Philippe+Sands",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Philippe+Sands+East+West+Street",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -31259,7 +32789,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Anna-Sofia Berner",
+        "suosittelija": "Hanna Mahlamäki",
         "teos": "Hymni elämälle, ei enää häpeää",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -31267,7 +32797,7 @@ window.VALIDATION_DATA = [
           "yhteiskunta",
           "Ranska"
         ],
-        "kuvaus": "Gisèle Pelicot'n oma kirja hänen kokemastaan raiskauksesta ja oikeudenkäynnistä, jossa hän teki prosessista julkisen. Kirja kuvaa ranskalaista yhteiskuntaa ja taistelee raiskauskulttuuria vastaan.",
+        "kuvaus": "Gisèle Pelicot'n oma kirja hänen kokemastaan raiskauksesta ja oikeudenkäynnistä, jonka hän halusi julkiseksi. Hanna kuunteli sen äänikirjana: kirjat olivat hänelle oikea tapa käsitellä tapausta, jonka uutisia hän ei pystynyt seuraamaan.",
         "google_linkki": "https://www.google.com/search?q=Gisèle+Pelicot+Hymni+elämälle+ei+enää+häpeää",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Gisèle+Pelicot+hymne+à+la+vie",
         "alkupera": "",
@@ -31279,7 +32809,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Anna-Sofia Berner",
+        "suosittelija": "Hanna Mahlamäki",
         "teos": "Et ole enää isäni",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -31287,7 +32817,7 @@ window.VALIDATION_DATA = [
           "perhe",
           "Ranska"
         ],
-        "kuvaus": "Caroline Darianin kirja tyttären näkökulmasta Pelicot-tapauksesta – siitä, miten isän hirviömäinen toiminta paljastui ja mitä sen jälkeen tapahtui.",
+        "kuvaus": "Caroline Darianin kirja Pelicot-tapauksesta tyttären näkökulmasta: miten isän hirviömäinen toiminta paljastui ja mitä sen jälkeen tapahtui. Hanna kuunteli sen äitinsä kirjan jatkoksi.",
         "google_linkki": "https://www.google.com/search?q=Caroline+Darian+Et+ole+enää+isäni",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Caroline+Darian+M+en+veux+plus+comme+père",
         "alkupera": "",
@@ -31319,7 +32849,7 @@ window.VALIDATION_DATA = [
         "r_idx": 3,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Hanna Mahlamäki",
+        "suosittelija": "Anna-Sofia Berner",
         "teos": "Loikalan lapset",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -31327,7 +32857,7 @@ window.VALIDATION_DATA = [
           "tutkiva journalismi",
           "Suomi"
         ],
-        "kuvaus": "Toimittaja Paavo Teittisen kolmiosainen podcast Loikalan lastensuojelulaitoksen epäkohdista. Useamman vuoden työn tulos, jossa kuullaan asianosaisten omat äänet.",
+        "kuvaus": "Toimittaja Paavo Teittisen kolmiosainen podcast Loikalan lastensuojelulaitoksen epäkohdista. Sohvi kehuu useamman vuoden työtä, jossa kuullaan asianosaisten omat äänet. Myös Hanna kuunteli sarjan ja piti sitä älyttömän hyvänä.",
         "google_linkki": "https://www.google.com/search?q=Loikalan+lapset+podcast+Helsingin+Sanomat",
         "lisatieto_linkki": "https://open.spotify.com/search/Loikalan%20lapset",
         "alkupera": "hs-vain",
@@ -31357,7 +32887,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Tuomas Peltomäki",
-        "teos": "Koresponentti",
+        "teos": "Korrespondentti",
         "paakategoria": "podcast",
         "kategoriat": [
           "ulkomaanuutiset",
@@ -31365,8 +32895,8 @@ window.VALIDATION_DATA = [
           "journalismi"
         ],
         "kuvaus": "Helsingin Sanomien ulkomaanuutispodcast, jossa kirjeenvaihtajat tarjoavat kovaa uutista ja hyvää analyysia maailman tapahtumista.",
-        "google_linkki": "https://www.google.com/search?q=Koresponentti+podcast",
-        "lisatieto_linkki": "https://open.spotify.com/search/Koresponentti",
+        "google_linkki": "https://www.google.com/search?q=Korrespondentti+podcast+Helsingin+Sanomat",
+        "lisatieto_linkki": "https://open.spotify.com/search/Korrespondentti",
         "alkupera": "hs",
         "lisalinkit": [],
         "antisuositus": false,
@@ -31671,15 +33201,15 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Anna-Sofia Berner",
-        "teos": "Avioliinariita (Marriage Story)",
+        "teos": "Marriage Story",
         "paakategoria": "elokuva",
         "kategoriat": [
           "draama",
           "avioero",
           "Netflix"
         ],
-        "kuvaus": "Noah Baumbackin ohjaama avioerodramma, jossa näyttelevät Adam Driver ja Scarlett Johansson. Anna-Sofia Berner suosittelee – loppua kohden elokuvassa on mielettömiä kohtauksia, jotka jäävät vahvasti mieleen.",
-        "google_linkki": "https://www.google.com/search?q=Marriage+Story+elokuva",
+        "kuvaus": "Noah Baumbachin ohjaama avioerodraama, jossa näyttelevät Adam Driver ja Scarlett Johansson. Sohvi suosittelee – loppua kohden elokuvassa on mielettömiä kohtauksia, jotka jäävät vahvasti mieleen.",
+        "google_linkki": "https://www.google.com/search?q=Marriage+Story+Noah+Baumbach",
         "lisatieto_linkki": "https://www.imdb.com/title/tt7653254/",
         "alkupera": "",
         "lisalinkit": [],
@@ -32110,7 +33640,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Anni Keski-Heikkilä",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Tutkija: diagnoosijärjestelmään liittyy merkittäviä eettisiä ongelmia",
         "paakategoria": "artikkeli",
         "kategoriat": [
@@ -32118,7 +33648,7 @@ window.VALIDATION_DATA = [
           "psykiatria",
           "etiikka"
         ],
-        "kuvaus": "Helsingin Sanomien artikkeli (Marianne Riiali & Tiina Rajamäki), jossa lääkäri Tomi Bergström herättelee keskustelua psykiatristen diagnoosien eettisistä ongelmista ja siitä, miten diagnoosi voi seurata ihmistä koko loppuelämän.",
+        "kuvaus": "Helsingin Sanomien juttu (Marianne Riiali ja Tiina Rajamäki), jossa lääkäri Tomi Bergström herättelee keskustelua diagnoosien eettisistä ongelmista. Tuomaksen mielestä aihe on kiehtova ja ajankohtainen: diagnoosi voi johtaa harhaan ja seurata ihmistä koko loppuelämän.",
         "google_linkki": "https://www.google.com/search?q=tutkija+diagnoosijärjestelmä+eettiset+ongelmat+Helsingin+Sanomat",
         "lisatieto_linkki": "https://www.hs.fi/search/?query=diagnoosijärjestelmä+eettiset+ongelmat",
         "alkupera": "",
@@ -32130,7 +33660,7 @@ window.VALIDATION_DATA = [
         "r_idx": 3,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Anni Keski-Heikkilä",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Gastronomiadiplomatia",
         "paakategoria": "muu",
         "kategoriat": [
@@ -32138,9 +33668,28 @@ window.VALIDATION_DATA = [
           "diplomatia",
           "politiikka"
         ],
-        "kuvaus": "Ilmiö, jossa valtiot kuten Thaimaa ja Pohjoismaat edistävät omaa ruokakulttuuriaan ulkomailla diplomatian keinoin – esimerkiksi tukemalla ravintoloita ja yhtenäistämällä ruokien nimiä maailmanlaajuisesti.",
+        "kuvaus": "Ilmiö, jossa valtiot kuten Thaimaa, Korea ja Pohjoismaat edistävät ruokakulttuuriaan ulkomailla diplomatian keinoin, esimerkiksi tukemalla ravintoloita ja yhtenäistämällä ruokien nimiä. Tuomas kuuli aiheesta Political Gabfest -podcastista ja huomasi olevansa itsekin thaimaalaisen ruokadiplomatian 'uhri'.",
         "google_linkki": "https://www.google.com/search?q=gastronomiadiplomatia+ruokadiplomatia+valtiot",
         "lisatieto_linkki": "https://www.google.com/search?q=gastro+diplomacy+Thailand+Nordic+Council",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 4,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Anni Keski-Heikkilä",
+        "teos": "Vaatelakko",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "elämäntapa",
+          "kestävä kulutus"
+        ],
+        "kuvaus": "Anni oli koko edellisen vuoden ostamatta vaatteita ja suosittelee kokeilua kaikille: suomalaisilla on jo valtavat vaatekaapit verrattuna siihen, mitä oikeasti tarvitaan, ja kokemus oli ihana.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -32164,7 +33713,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Anna-Sofia Berner",
-        "teos": "Vera or Fate",
+        "teos": "Vera, or Faith",
         "paakategoria": "kirja",
         "kategoriat": [
           "dystopia",
@@ -32172,8 +33721,8 @@ window.VALIDATION_DATA = [
           "yhteiskunta"
         ],
         "kuvaus": "Hauska ja dystooppinen romaani, joka sijoittuu lähitulevaisuuden Yhdysvaltoihin. Kertojana toimii 10-vuotias Vera-tyttö, jonka silmin seurataan yhteiskunnan kahtiajakoa ja perustuslain muutosta.",
-        "google_linkki": "https://www.google.com/search?q=Vera+or+Fate+Gary+Shteyngart",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=Vera+or+Fate",
+        "google_linkki": "https://www.google.com/search?q=Vera+or+Faith+Gary+Shteyngart",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Vera+or+Faith+Shteyngart",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -32762,6 +34311,25 @@ window.VALIDATION_DATA = [
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Marko Junkkari",
+        "teos": "Valioliiga ilman yleisöä",
+        "paakategoria": "urheilu",
+        "kategoriat": [
+          "jalkapallo",
+          "Valioliiga"
+        ],
+        "kuvaus": "Marko suosittelee katsomaan koronatauon jälkeen jatkuvia jalkapallosarjoja, kuten pian alkavaa Valioliigaa, tyhjillä katsomoilla. Ilman yleisön kohinaa ottelujen äänimaailma on hämmentävän erilainen ja pelaajien puhe kuuluu kentältä.",
+        "google_linkki": "https://www.google.com/search?q=Valioliiga",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
       }
     ]
   },
@@ -32816,6 +34384,46 @@ window.VALIDATION_DATA = [
         "google_linkki": "https://www.google.com/search?q=The+Evening+Rocket+podcast+Jill+Lepore",
         "lisatieto_linkki": "https://open.spotify.com/search/The%20Evening%20Rocket",
         "alkupera": "ulkomainen",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Anni Keski-Heikkilä",
+        "teos": "Matti Vanhanen TikTokissa",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "some",
+          "TikTok",
+          "politiikka"
+        ],
+        "kuvaus": "Entinen pääministeri Matti Vanhanen on alkanut tehdä videoita TikTokiin, ja nuoret kommentoijat rakastavat niitä. Anni suosittelee seuraamaan häntä.",
+        "google_linkki": "https://www.google.com/search?q=Matti+Vanhanen+TikTok",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Anni Keski-Heikkilä",
+        "teos": "HS:n analyysi Käärijän Cha Cha Cha -kappaleen sanoituksista",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "euroviisut",
+          "musiikki",
+          "analyysi"
+        ],
+        "kuvaus": "Helsingin Sanomien juttu, jossa runoilijana itsekin tunnettu kirjoittaja analysoi Käärijän euroviisukappaleen sanoituksia. Annin mielestä sanat ovat mestariteos, ja Marko kehui kirjoitusta hienoksi.",
+        "google_linkki": "https://www.google.com/search?q=HS+K%C3%A4%C3%A4rij%C3%A4+Cha+Cha+Cha+sanoitukset+analyysi",
+        "lisatieto_linkki": "",
+        "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
@@ -33083,6 +34691,25 @@ window.VALIDATION_DATA = [
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Maria Manner",
+        "teos": "Ystäväksi maahanmuuttajaäidille (MLL)",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "vapaaehtoistyö",
+          "kotoutuminen"
+        ],
+        "kuvaus": "Mannerheimin Lastensuojeluliiton vapaaehtoistoiminta, jossa sitoudutaan vuodeksi maahanmuuttajaäidin ystäväksi ja tavataan pari kertaa kuussa. Maria vinkkaa, että lyhyen verkkokoulutuksen jälkeen pääsee mukaan, ja halukkaita äitejä on enemmän kuin vapaaehtoisia.",
+        "google_linkki": "https://www.google.com/search?q=MLL+Ystäväksi+maahanmuuttajaäidille",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
       }
     ]
   },
@@ -33176,6 +34803,25 @@ window.VALIDATION_DATA = [
         "kuvaus": "Tuomas Peltomäki suosittelee RSS-lukijoita (esim. Feedly) ja Substackia sosiaalisen median korvaajaksi uutisten ja asiantuntijablogien seuraamiseen. Mahdollistaa laadukkaan sisällön seuraamisen ilman somen haittoja.",
         "google_linkki": "https://www.google.com/search?q=RSS+lukija+Substack",
         "lisatieto_linkki": "https://www.google.com/search?q=Feedly+RSS+lukija",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 4,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Marko Junkkari",
+        "teos": "Monopoli",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "lautapeli",
+          "peli"
+        ],
+        "kuvaus": "Marko on pelannut syksyn aikana pitkästä aikaa Monopolia ja suosittelee klassikkolautapeliä. Maria vinkkasi tutustumaan myös pelin historiaan: se kehitettiin alun perin osoittamaan, ettei kapitalismi toimi.",
+        "google_linkki": "https://www.google.com/search?q=Monopoli+lautapeli",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -33894,7 +35540,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Tuomas Peltomäki",
+        "suosittelija": "Anni Keski-Heikkilä",
         "teos": "Kadonnut keskittymiskyky – artikkeli (Merja Saarinen, HS Visio)",
         "paakategoria": "artikkeli",
         "kategoriat": [
@@ -33902,7 +35548,7 @@ window.VALIDATION_DATA = [
           "hyvinvointi",
           "psykologia"
         ],
-        "kuvaus": "HS Vision pitkä artikkeli, joka käsittelee keskittymiskyvyn katoamista modernissa maailmassa. Aiheesta on olemassa myös podcast-versio HS Vision podcastissa.",
+        "kuvaus": "Merja Saarisen pitkä HS Vision juttu keskittymiskyvyn katoamisesta ja jatkuvan monisuorittamisen yhteiskunnallisista seurauksista. Anni haastaa lukemaan jutun loppuun asti; Emilin mukaan myös aiheesta tehty HS Vision podcast-jakso on erinomainen.",
         "google_linkki": "https://www.google.com/search?q=Kadonnut+keskittymiskyky+Merja+Saarinen+HS+Visio",
         "lisatieto_linkki": "https://www.hs.fi/visio/",
         "alkupera": "",
@@ -33914,7 +35560,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Anni Keski-Heikkilä",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Babylon Berlin",
         "paakategoria": "tv-sarja",
         "kategoriat": [
@@ -33922,7 +35568,7 @@ window.VALIDATION_DATA = [
           "historiallinen draama",
           "saksalainen"
         ],
-        "kuvaus": "Saksalainen murhamysteeri-sarja, joka sijoittuu ensimmäisen maailmansodan jälkeiseen Berliiniin. Suosittelija kehuu sarjan eurooppalaista tunnelmaa ja saksalaista tuotantoa.",
+        "kuvaus": "Saksalainen murhamysteerisarja, joka sijoittuu ensimmäisen maailmansodan jälkeiseen Berliiniin. Tuomas kehuu sarjan eurooppalaista tunnelmaa ja muistuttaa, ettei se ole sotasarja.",
         "google_linkki": "https://www.google.com/search?q=Babylon+Berlin+tv-sarja",
         "lisatieto_linkki": "https://www.imdb.com/title/tt4378376/",
         "alkupera": "",
@@ -33991,7 +35637,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Marko Junkkari",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "UEFA:n Instagram-tili",
         "paakategoria": "urheilu",
         "kategoriat": [
@@ -33999,9 +35645,28 @@ window.VALIDATION_DATA = [
           "some",
           "UEFA"
         ],
-        "kuvaus": "UEFA:n Instagram-tili postaa parhaat palat jalkapallo-otteluista ja maailmantähtien kikkailut hidastettuna. Hyvä tapa nauttia jalkapallosta ilmaiseksi pieninä annoksina.",
+        "kuvaus": "UEFA:n Instagram-tili postaa parhaat palat jalkapallo-otteluista ja maailmantähtien kikkailut hidastettuna. Tuomaksen mielestä se on hyvä tapa nauttia jalkapallosta ilmaiseksi pieninä annoksina.",
         "google_linkki": "https://www.google.com/search?q=UEFA+Instagram",
         "lisatieto_linkki": "https://www.instagram.com/uefachampionsleague/",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Marko Junkkari",
+        "teos": "Real Madrid–PSG, Mestarien liigan ottelu",
+        "paakategoria": "urheilu",
+        "kategoriat": [
+          "jalkapallo",
+          "Mestarien liiga"
+        ],
+        "kuvaus": "Marko kehuu Mestarien liigan ottelua, jossa tähtiä täynnä ollut PSG meni lukkoon ja Karim Benzema teki hattutempun. Ottelu sai hänet laskemaan puhelimen ja unohtamaan sotauutiset hetkeksi.",
+        "google_linkki": "https://www.google.com/search?q=Real+Madrid+PSG+Mestarien+liiga+2022",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -34282,6 +35947,26 @@ window.VALIDATION_DATA = [
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Anni Keski-Heikkilä",
+        "teos": "HS Nytin testi: Mikä Helsingin yökerho sopii sinulle?",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "testi",
+          "yöelämä",
+          "Helsinki"
+        ],
+        "kuvaus": "Uudistuneen HS Nytin testi kertoo, mikä Helsingin yökerhoista sopii juuri sinulle. Annin tulos oli pöydällä tanssija.",
+        "google_linkki": "https://www.google.com/search?q=HS+Nyt+mik%C3%A4+Helsingin+y%C3%B6kerho+sopii+sinulle",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
       }
     ]
   },
@@ -34456,7 +36141,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Taru Tujunen",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Sairauksien keisari: Syövän elämäkerta",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -34464,7 +36149,7 @@ window.VALIDATION_DATA = [
           "tiede",
           "tietokirja"
         ],
-        "kuvaus": "Onkologi Siddhartha Mukherjeen kirja syövän historiasta ja biologiasta. Yksi suosittelijan lempikirjoja – selittää monimutkaiset tieteelliset asiat ymmärrettävästi tarinan muodossa.",
+        "kuvaus": "Onkologi Siddhartha Mukherjeen palkittu kirja syövän historiasta ja biologiasta. Tuomas nimeää sen yhdeksi lempikirjoistaan, koska Mukherjee selittää monimutkaisen tieteen ymmärrettävästi tarinan muodossa.",
         "google_linkki": "https://www.google.com/search?q=Sairauksien+keisari+Siddhartha+Mukherjee",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Sairauksien+keisari+Mukherjee",
         "alkupera": "",
@@ -34476,7 +36161,7 @@ window.VALIDATION_DATA = [
         "r_idx": 2,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Taru Tujunen",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Geeni: Intiimi historia (The Gene: An Intimate History)",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -34484,7 +36169,7 @@ window.VALIDATION_DATA = [
           "tiede",
           "tietokirja"
         ],
-        "kuvaus": "Siddhartha Mukherjeen kirja geeneistä, niiden löytämisen historiasta ja toimintatavoista. Suosittelija odottaa pääsevänsä lukemaan sen ja kehuu kirjailijan kykyä selittää tiede ymmärrettävästi.",
+        "kuvaus": "Siddhartha Mukherjeen kirja geeneistä, niiden löytämisen historiasta ja toiminnasta. Tuomas odottaa pääsevänsä lukemaan sen ja nostaa esiin kohdan, joka selittää sukupuolen kehityksen biologiaa poikkeuksellisen ymmärrettävästi.",
         "google_linkki": "https://www.google.com/search?q=The+Gene+An+Intimate+History+Siddhartha+Mukherjee",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=The+Gene+An+Intimate+History+Mukherjee",
         "alkupera": "",
@@ -34683,6 +36368,26 @@ window.VALIDATION_DATA = [
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuija Siltamäki",
+        "teos": "Älä väistä miehiä kadulla -seurapeli",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "elämäntapa",
+          "tasa-arvo",
+          "kokeilu"
+        ],
+        "kuvaus": "Tuija suosittelee kesän kunniaksi naisille sopivaa \"seurapeliä\": kokeile, mitä tapahtuu, kun et väistä vastaan tulevia miehiä kadulla. Hän kokeili itse ja huomasi hämmentyneenä, kuinka usein sitä tulee luikittua miesten tieltä.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
       }
     ]
   },
@@ -34725,7 +36430,7 @@ window.VALIDATION_DATA = [
         "r_idx": 1,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Joakim Westrén-Doll",
+        "suosittelija": "Alma Onali",
         "teos": "Kaikki paskaksi ja ystävät",
         "paakategoria": "podcast",
         "kategoriat": [
@@ -34733,10 +36438,29 @@ window.VALIDATION_DATA = [
           "some",
           "nuorisokulttuuri"
         ],
-        "kuvaus": "Podcast, jossa meemitilien adminit juttelevat meemeistä, politiikasta ja elämästä. Tarjoaa kiinnostavan näkökulman zoomerikulttuuriin ja siihen, miten nuoret saavat tietonsa somesta ja meemeistä.",
+        "kuvaus": "Podcast, jossa meemitilien adminit juttelevat meemeistä, politiikasta ja elämästä. Alma kuunteli vasta ensimmäisen jakson, mutta sai siitä kiinnostavan näkökulman zoomerikulttuuriin ja siihen, miten nuoret saavat tietonsa somesta ja meemeistä.",
         "google_linkki": "https://www.google.com/search?q=Kaikki+paskaksi+ja+ystävät+podcast",
         "lisatieto_linkki": "https://open.spotify.com/search/Kaikki%20paskaksi%20ja%20ystävät",
         "alkupera": "kotimainen",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Joakim Westrén-Doll",
+        "teos": "Tuhlaaminen",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "elämäntapa",
+          "huumori"
+        ],
+        "kuvaus": "Joakimin puolitosissaan annettu suositus: tuhlaaminen on kivaa, sen voi aloittaa vaikka kympillä kuussa, ja se myös kasvattaa. Hän itse tuhlaa välillä Postitalon pizzoihin.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
+        "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
         "piilotettu": false
@@ -34876,20 +36600,20 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Anna-Sofia Berner",
-        "teos": "Orjattaren taru",
+        "teos": "Orjattaresi",
         "paakategoria": "kirja",
         "kategoriat": [
           "dystopia",
           "klassikko",
           "feministinen kirjallisuus"
         ],
-        "kuvaus": "Margaret Atwoodin 1980-luvulla kirjoittama dystopinen romaani, johon The Handmaid's Tale -sarja perustuu. Anna-Sofia mainitsi, että kaikkien naisten olisi pitänyt lukea se.",
-        "google_linkki": "https://www.google.com/search?q=Orjattaren+taru+Margaret+Atwood",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=Orjattaren+taru",
+        "kuvaus": "Margaret Atwoodin 1980-luvulla kirjoittama dystopiaromaani (The Handmaid's Tale), johon samanniminen sarja perustuu. Sohvin mukaan kaikkien naisten olisi pitänyt lukea se.",
+        "google_linkki": "https://www.google.com/search?q=Margaret+Atwood+Orjattaresi",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Orjattaresi+Atwood",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
-        "piilotettu": false
+        "piilotettu": true
       }
     ]
   },
@@ -34990,7 +36714,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Anni Keski-Heikkilä",
-        "teos": "Travis Kelce podcast",
+        "teos": "New Heights",
         "paakategoria": "podcast",
         "kategoriat": [
           "urheilu",
@@ -34998,8 +36722,8 @@ window.VALIDATION_DATA = [
           "amerikkalaiset"
         ],
         "kuvaus": "Travis Kelcen ja hänen veljensä yhteinen podcast, jossa he puhuvat avoimesti kaikesta. Suositellaan Taylor Swift -fanien lisäksi kaikille.",
-        "google_linkki": "https://www.google.com/search?q=Travis+Kelce+podcast",
-        "lisatieto_linkki": "https://open.spotify.com/search/Travis%20Kelce%20podcast",
+        "google_linkki": "https://www.google.com/search?q=New+Heights+podcast+Kelce",
+        "lisatieto_linkki": "https://open.spotify.com/search/New%20Heights",
         "alkupera": "ulkomainen",
         "lisalinkit": [],
         "antisuositus": false,
@@ -35100,6 +36824,25 @@ window.VALIDATION_DATA = [
         "kuvaus": "Verkossa oleva tietokanta, josta voi hakea tietoja Karjalassa asuneista sukulaisista: rippikirjoja, muuttotietoja ja muuta historiallista nippelitietoa.",
         "google_linkki": "https://www.google.com/search?q=Karjala-tietokanta",
         "lisatieto_linkki": "https://www.google.com/search?q=Karjala-tietokanta",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 6,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Anni Keski-Heikkilä",
+        "teos": "Taylor Swiftin levyt (esim. Folklore)",
+        "paakategoria": "musiikki",
+        "kategoriat": [
+          "pop",
+          "albumi"
+        ],
+        "kuvaus": "Anni kehottaa kuuntelemaan Taylor Swiftin levyjä, joiden eri aikakaudet ovat hyvin erityylisiä. Esimerkiksi Folklore-levyllä kolme fiktiivistä hahmoa käy kolmiodraamaa eri kappaleiden kautta.",
+        "google_linkki": "https://www.google.com/search?q=Taylor+Swift+Folklore",
+        "lisatieto_linkki": "https://open.spotify.com/search/Taylor%20Swift%20Folklore",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
