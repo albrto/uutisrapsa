@@ -59,6 +59,9 @@ const Tarkistus = (() => {
         hae('tarkistus.json'), haeAdminJson('tarkistuspaatokset.json'), hae('/suositukset.json'),
       ]);
       DATA = data;
+      // Uusimmat jaksot ensin (käyttäjän toive 1.12.2026: tuore data on tärkeintä tarkistaa)
+      const pvm = s => { const [d, m, y] = (s || '').split('.').map(Number); return (y || 0) * 10000 + (m || 0) * 100 + (d || 0); };
+      DATA.jaksot.sort((a, b) => pvm(b.paivamaara) - pvm(a.paivamaara));
       TALLENNETUT = tallennetut || {};
       LIVE = new Map(suositukset.map(j => [j.id, j]));
       for (const avain of Object.keys(ODOTTAVAT)) if (TALLENNETUT[avain]?.viety) delete ODOTTAVAT[avain];
