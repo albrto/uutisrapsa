@@ -9968,6 +9968,43 @@
     ]
   },
   {
+    "j_idx": 496,
+    "jakso_id": "83f9249e-4297-4dfd-be39-8d755ca75014",
+    "jakso_otsikko": "Rydman vs. sanataide, vaalivuosi 2027, conundrumit",
+    "paivamaara": "3.12.2026",
+    "audio_url": "https://episodes.captivate.fm/episode/83f9249e-4297-4dfd-be39-8d755ca75014.mp3",
+    "kesto_sek": 3276,
+    "kesto_str": "54:36",
+    "rss_osallistujat": [
+      "Salla Vuorikoski",
+      "Tuija Siltamäki",
+      "Tuomas Peltomäki"
+    ],
+    "rss_kuvaus": "<p>Tämän viikon podcastissa Tuomas Peltomäki, Salla Vuorikoski ja Tuija Siltamäki keskustelevat sosiaali- ja terveysministeri Wille Rydmanin ajamista rajauksista järjestöjen rahoitukseen, lyhyesti vaalivuodesta 2027 ja vastailevat conundrumeihin eli visaisiin pähkinöihin elävän yleisön edessä Ravintola Töölön juhlasalissa Helsingissä.</p>",
+    "suositukset": [
+      {
+        "r_idx": 0,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Vaalilupaus.fi",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "politiikka",
+          "vaalit",
+          "verkkosivu"
+        ],
+        "kuvaus": "Tuomas suosittelee vaalilupaus.fi-sivustoa, jolle joku on koostanut kaikki puolueiden vaalilupaukset ennen eduskuntavaaleja 2027.",
+        "google_linkki": "https://www.google.com/search?q=vaalilupaus.fi",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      }
+    ]
+  },
+  {
     "j_idx": 166,
     "jakso_id": "tag:soundcloud,2010:tracks/940627936",
     "jakso_otsikko": "3.12.2020: Kokoomus rullalla gallupeissa, koronarokotukset, #metoo Suomessa",
