@@ -35813,6 +35813,102 @@ window.VALIDATION_DATA = [
     ]
   },
   {
+    "j_idx": 497,
+    "jakso_id": "35cd4b07-2b5c-465b-af1c-59d7bfdea256",
+    "jakso_otsikko": "Kryptografia, hot or not?, Wille Rydman vs. arkkipiispa Tapio, Helsinki-demarit",
+    "paivamaara": "10.12.2026",
+    "audio_url": "https://episodes.captivate.fm/episode/35cd4b07-2b5c-465b-af1c-59d7bfdea256.mp3",
+    "kesto_sek": 4561,
+    "kesto_str": "01:16:01",
+    "rss_osallistujat": [
+      "Milla Palkoaho",
+      "Niclas Storås",
+      "Tuomas Peltomäki"
+    ],
+    "rss_kuvaus": "<p>Tämän viikon podcastissa Tuomas Peltomäki, Niclas Storås ja Milla Palkoaho keskustelevat maailman perusturvallisuuden tunnetta järisyttävästä kryptografiakriisistä, ja sosiaali- ja terveysministeri Wille Rydmanin pitkäaikaisesta kamppailusta sekä kansalaisjärjestöjä, internet-vihollisia ja tällä viikolla myös arkkipiispaa vastaan, ja Helsingin demarien onnettomasta tilanteesta kokoomuksen kahmi",
+    "suositukset": [
+      {
+        "r_idx": 0,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Milla Palkoaho",
+        "teos": "Estrella kausisipsit (maku 'Hothani')",
+        "paakategoria": "ruoka",
+        "kategoriat": [
+          "naposteltavat",
+          "sipsit"
+        ],
+        "kuvaus": "Milla suosittelee Estrellan kausisipsejä, joissa yhdistyvät makea, tulinen, suolainen ja rasvainen maku – hänen mukaansa niitä kannattaa ostaa niin kauan kuin niitä on saatavilla.",
+        "google_linkki": "https://www.google.com/search?q=Estrella+kausisipsit+Hothani",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 1,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Niclas Storås",
+        "teos": "Analogiset muistiinpanot ja soittaminen (kirjoita käsin, soita puhelimella)",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "elämäntapa",
+          "teknologia",
+          "analogisuus"
+        ],
+        "kuvaus": "Niclas suosittelee paluuta analogiseen elämään loppuvuoden ajaksi – käsin kirjoitettuja muistiinpanoja ja ihmisten soittamista digitaalisen viestinnän sijaan, viitaten uutiseen Kodakin mikrofilmituotannon paluusta.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Reissupäiväkirjan pitäminen matkoilla",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "matkailu",
+          "muistot",
+          "harrastus"
+        ],
+        "kuvaus": "Tuomas suosittelee vihkon ostamista matkan alussa ja siihen kaikkien kuittien, lappujen ja flyereiden tallentamista matkamuistoksi – vuosien päästä vanhat tavaralaput ja graafinen suunnittelu tuntuvat yllättävän kiehtovilta.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "America Needs Safe Subways (Noah Smith, Noahpinion)",
+        "paakategoria": "artikkeli",
+        "kategoriat": [
+          "yhteiskunta",
+          "kaupunkiturvallisuus",
+          "talous"
+        ],
+        "kuvaus": "Tuomas suosittelee taloustieteilijä Noah Smithin Noahpinion-blogin kirjoitusta New Yorkin metrojen kasvaneesta väkivallasta koronan jälkeen ja lipuntarkastuksen yllättävästä yhteydestä turvallisuuteen.",
+        "google_linkki": "https://www.google.com/search?q=Noah+Smith+Noahpinion+America+Needs+Safe+Subways",
+        "lisatieto_linkki": "https://www.noahpinion.blog",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      }
+    ]
+  },
+  {
     "j_idx": 167,
     "jakso_id": "tag:soundcloud,2010:tracks/944900617",
     "jakso_otsikko": "10.12.2020: Pikkujoululähetys: P*sk*sirkus perustuslakivaliokunnassa",

@@ -1,5 +1,63 @@
 [
   {
+    "id": "35cd4b07-2b5c-465b-af1c-59d7bfdea256",
+    "jakso_otsikko": "Kryptografia, hot or not?, Wille Rydman vs. arkkipiispa Tapio, Helsinki-demarit",
+    "paivamaara": "10.12.2026",
+    "suositukset": [
+      {
+        "teos": "Estrella kausisipsit (maku 'Hothani')",
+        "paakategoria": "ruoka",
+        "google_linkki": "https://www.google.com/search?q=Estrella+kausisipsit+Hothani",
+        "lisatieto_linkki": "",
+        "kuvaus": "Milla suosittelee Estrellan kausisipsejä, joissa yhdistyvät makea, tulinen, suolainen ja rasvainen maku – hänen mukaansa niitä kannattaa ostaa niin kauan kuin niitä on saatavilla.",
+        "suosittelija": "Milla Palkoaho",
+        "kategoriat": [
+          "naposteltavat",
+          "sipsit"
+        ]
+      },
+      {
+        "teos": "Analogiset muistiinpanot ja soittaminen (kirjoita käsin, soita puhelimella)",
+        "paakategoria": "muu",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
+        "kuvaus": "Niclas suosittelee paluuta analogiseen elämään loppuvuoden ajaksi – käsin kirjoitettuja muistiinpanoja ja ihmisten soittamista digitaalisen viestinnän sijaan, viitaten uutiseen Kodakin mikrofilmituotannon paluusta.",
+        "suosittelija": "Niclas Storås",
+        "kategoriat": [
+          "elämäntapa",
+          "teknologia",
+          "analogisuus"
+        ]
+      },
+      {
+        "teos": "Reissupäiväkirjan pitäminen matkoilla",
+        "paakategoria": "muu",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
+        "kuvaus": "Tuomas suosittelee vihkon ostamista matkan alussa ja siihen kaikkien kuittien, lappujen ja flyereiden tallentamista matkamuistoksi – vuosien päästä vanhat tavaralaput ja graafinen suunnittelu tuntuvat yllättävän kiehtovilta.",
+        "suosittelija": "Tuomas Peltomäki",
+        "kategoriat": [
+          "matkailu",
+          "muistot",
+          "harrastus"
+        ]
+      },
+      {
+        "teos": "America Needs Safe Subways (Noah Smith, Noahpinion)",
+        "paakategoria": "artikkeli",
+        "google_linkki": "https://www.google.com/search?q=Noah+Smith+Noahpinion+America+Needs+Safe+Subways",
+        "lisatieto_linkki": "https://www.noahpinion.blog",
+        "kuvaus": "Tuomas suosittelee taloustieteilijä Noah Smithin Noahpinion-blogin kirjoitusta New Yorkin metrojen kasvaneesta väkivallasta koronan jälkeen ja lipuntarkastuksen yllättävästä yhteydestä turvallisuuteen.",
+        "suosittelija": "Tuomas Peltomäki",
+        "kategoriat": [
+          "yhteiskunta",
+          "kaupunkiturvallisuus",
+          "talous"
+        ]
+      }
+    ]
+  },
+  {
     "id": "83f9249e-4297-4dfd-be39-8d755ca75014",
     "jakso_otsikko": "Rydman vs. sanataide, vaalivuosi 2027, conundrumit",
     "paivamaara": "3.12.2026",
