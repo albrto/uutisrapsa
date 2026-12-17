@@ -1,5 +1,64 @@
 [
   {
+    "id": "a775bddd-d978-452d-af4d-0f388b3ba176",
+    "jakso_otsikko": "Puolueiden talousohjelmien musta syvä kaivo, galluptilanne, hopeatsunami",
+    "paivamaara": "17.12.2026",
+    "suositukset": [
+      {
+        "teos": "Vapaa: Kuinka kasvaa aikuiseksi maailman luhistuessa",
+        "paakategoria": "kirja",
+        "google_linkki": "https://www.google.com/search?q=Lea+Ypi+Vapaa+Kuinka+kasvaa+aikuiseksi",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Lea+Ypi+Free+Coming+of+Age",
+        "kuvaus": "Milla suosittelee Lea Ypin omaelämäkerrallista kirjaa siitä, miten kommunistihallinnon romahdus ja sitä seurannut kapitalismi vaikuttivat kirjailijan lapsuuteen Albaniassa.",
+        "suosittelija": "Milla Palkoaho",
+        "kategoriat": [
+          "elämäkerta",
+          "historia",
+          "Albania"
+        ]
+      },
+      {
+        "teos": "Megamix",
+        "paakategoria": "kirja",
+        "google_linkki": "https://www.google.com/search?q=Veikko+Eranti+Megamix+esseet",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Veikko+Eranti+Megamix",
+        "kuvaus": "Milla suosittelee Veikko Erannin tuoretta esseekokoelmaa, jossa käsitellään muun muassa taideteoksia ja Suomen asemaa, ja jonka 99 esseetä muuttivat hänen suhtautumistaan populaarikulttuuriin.",
+        "suosittelija": "Milla Palkoaho",
+        "kategoriat": [
+          "esseet",
+          "taide",
+          "yhteiskunta"
+        ]
+      },
+      {
+        "teos": "Aikojen alussa",
+        "paakategoria": "elokuva",
+        "google_linkki": "https://www.google.com/search?q=Aikojen+alussa+1988+animaatioelokuva",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=The+Land+Before+Time+1988",
+        "kuvaus": "Teemu suosittelee vuoden 1988 Spielbergin ja Lucasin tuottamaa animaatioklassikkoa, jonka hän katsoi uudelleen oman pienen poikansa kanssa ja totesi sen edelleen mielettömän hyväksi ja tiiviiksi.",
+        "suosittelija": "Teemu Muhonen",
+        "kategoriat": [
+          "animaatio",
+          "lastenelokuva",
+          "klassikko"
+        ]
+      },
+      {
+        "teos": "You Can See Everything (Theranos-dokumentti, ohj. Nathan Fielder)",
+        "paakategoria": "elokuva",
+        "google_linkki": "https://www.google.com/search?q=Nathan+Fielder+Elizabeth+Holmes+documentary",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=Nathan+Fielder+Elizabeth+Holmes",
+        "kuvaus": "Tuomas suosittelee lämpimästi Nathan Fielderin tekemää dokumenttia, joka kertoo Theranos-huijauksesta tuomitun Elizabeth Holmesin viimeisistä viikoista ennen vankilaan joutumista, ja kehottaa katsomaan sen ehdottomasti elokuvateatterissa.",
+        "suosittelija": "Tuomas Peltomäki",
+        "kategoriat": [
+          "dokumentti",
+          "talousrikos",
+          "elämäkerrallinen"
+        ]
+      }
+    ]
+  },
+  {
     "id": "35cd4b07-2b5c-465b-af1c-59d7bfdea256",
     "jakso_otsikko": "Kryptografia, hot or not?, Wille Rydman vs. arkkipiispa Tapio, Helsinki-demarit",
     "paivamaara": "10.12.2026",

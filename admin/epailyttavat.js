@@ -26683,6 +26683,103 @@ window.VALIDATION_DATA = [
     ]
   },
   {
+    "j_idx": 498,
+    "jakso_id": "a775bddd-d978-452d-af4d-0f388b3ba176",
+    "jakso_otsikko": "Puolueiden talousohjelmien musta syvä kaivo, galluptilanne, hopeatsunami",
+    "paivamaara": "17.12.2026",
+    "audio_url": "https://episodes.captivate.fm/episode/a775bddd-d978-452d-af4d-0f388b3ba176.mp3",
+    "kesto_sek": 4810,
+    "kesto_str": "01:20:10",
+    "rss_osallistujat": [
+      "Milla Palkoaho",
+      "Teemu Muhonen",
+      "Tuomas Peltomäki"
+    ],
+    "rss_kuvaus": "<p>Tämän viikon podcastissa Tuomas Peltomäki, Teemu Muhonen ja Milla Palkoaho keskustelevat puolueiden talouslinjauksista ja niistä luettavissa olevista ajatuksista ensi vaalikaudelle. Lisäksi keskustellaan galluptilanteesta ja vuoden sana -valinnoista.</p>",
+    "suositukset": [
+      {
+        "r_idx": 0,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Milla Palkoaho",
+        "teos": "Vapaa: Kuinka kasvaa aikuiseksi maailman luhistuessa",
+        "paakategoria": "kirja",
+        "kategoriat": [
+          "elämäkerta",
+          "historia",
+          "Albania"
+        ],
+        "kuvaus": "Milla suosittelee Lea Ypin omaelämäkerrallista kirjaa siitä, miten kommunistihallinnon romahdus ja sitä seurannut kapitalismi vaikuttivat kirjailijan lapsuuteen Albaniassa.",
+        "google_linkki": "https://www.google.com/search?q=Lea+Ypi+Vapaa+Kuinka+kasvaa+aikuiseksi",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Lea+Ypi+Free+Coming+of+Age",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 1,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Milla Palkoaho",
+        "teos": "Megamix",
+        "paakategoria": "kirja",
+        "kategoriat": [
+          "esseet",
+          "taide",
+          "yhteiskunta"
+        ],
+        "kuvaus": "Milla suosittelee Veikko Erannin tuoretta esseekokoelmaa, jossa käsitellään muun muassa taideteoksia ja Suomen asemaa, ja jonka 99 esseetä muuttivat hänen suhtautumistaan populaarikulttuuriin.",
+        "google_linkki": "https://www.google.com/search?q=Veikko+Eranti+Megamix+esseet",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Veikko+Eranti+Megamix",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 2,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Teemu Muhonen",
+        "teos": "Aikojen alussa",
+        "paakategoria": "elokuva",
+        "kategoriat": [
+          "animaatio",
+          "lastenelokuva",
+          "klassikko"
+        ],
+        "kuvaus": "Teemu suosittelee vuoden 1988 Spielbergin ja Lucasin tuottamaa animaatioklassikkoa, jonka hän katsoi uudelleen oman pienen poikansa kanssa ja totesi sen edelleen mielettömän hyväksi ja tiiviiksi.",
+        "google_linkki": "https://www.google.com/search?q=Aikojen+alussa+1988+animaatioelokuva",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=The+Land+Before+Time+1988",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "You Can See Everything (Theranos-dokumentti, ohj. Nathan Fielder)",
+        "paakategoria": "elokuva",
+        "kategoriat": [
+          "dokumentti",
+          "talousrikos",
+          "elämäkerrallinen"
+        ],
+        "kuvaus": "Tuomas suosittelee lämpimästi Nathan Fielderin tekemää dokumenttia, joka kertoo Theranos-huijauksesta tuomitun Elizabeth Holmesin viimeisistä viikoista ennen vankilaan joutumista, ja kehottaa katsomaan sen ehdottomasti elokuvateatterissa.",
+        "google_linkki": "https://www.google.com/search?q=Nathan+Fielder+Elizabeth+Holmes+documentary",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=Nathan+Fielder+Elizabeth+Holmes",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      }
+    ]
+  },
+  {
     "j_idx": 168,
     "jakso_id": "tag:soundcloud,2010:tracks/949407838",
     "jakso_otsikko": "17.12.2020: Haaviston jälkikuohut, Shakespeare väkivaltana",
