@@ -13354,5 +13354,110 @@
       ]
     },
     "lahde": "tarkistus"
+  },
+  {
+    "jakso_id": "be218fc2-33ad-4be8-85ed-e26d8df2edd9",
+    "jakso_otsikko": "\"BIG 2\" ja vasalli Kiinassa, vasemmiston rakettikannatus ja velkajarru, Turun ratikka",
+    "paivamaara": "21.5.2026",
+    "r_idx": 0,
+    "teos": "Matkalla islamilaisessa Suomessa",
+    "uusi_data": {
+      "teos": "Matkalla islamilaisessa Suomessa",
+      "paakategoria": "kirja",
+      "google_linkki": "https://www.google.com/search?q=Matkalla+islamilaisessa+Suomessa",
+      "lisatieto_linkki": "https://www.goodreads.com/search?q=Matkalla+islamilaisessa+Suomessa",
+      "kuvaus": "Tietokirja, jossa tutkija asuu Turun Varissuolla ja kuvailee alueen monia eri yhteisöjä. Tuomaksen mukaan yksi parhaista Suomessa lukemistaan kirjoista.",
+      "suosittelija": "Tuomas Peltomäki",
+      "kategoriat": [
+        "yhteiskunta",
+        "maahanmuutto",
+        "dokumentaarinen"
+      ]
+    },
+    "lahde": "tarkistus"
+  },
+  {
+    "jakso_id": "d98d2fd8-573c-4062-b2bd-26df6a1e57f6",
+    "jakso_otsikko": "Orbánin outo vetovoima, onko Nato vielä olemassa, Mika Niemelän tatuoinnit",
+    "paivamaara": "9.4.2026",
+    "r_idx": 3,
+    "teos": "East West Street",
+    "uusi_data": {
+      "teos": "Paluu Lembergiin (East West Street)",
+      "paakategoria": "kirja",
+      "google_linkki": "https://www.google.com/search?q=Philippe+Sands+Paluu+Lembergiin",
+      "lisatieto_linkki": "https://www.goodreads.com/search?q=Philippe+Sands+East+West+Street",
+      "kuvaus": "Philippe Sandsin kirja kertoo kahden oikeustieteen opiskelijan tarinan eri aikakausilta: toinen kehitti 'rikos ihmisyyttä vastaan' -termin ja toinen 'kansanmurha'-termin. Kirja käsittelee näiden termien syntyä ja ongelmallisuutta.",
+      "suosittelija": "Jussi Niemeläinen",
+      "kategoriat": [
+        "historia",
+        "oikeustiede",
+        "toinen maailmansota"
+      ]
+    },
+    "lahde": "tarkistus"
+  },
+  {
+    "tyyppi": "lisays",
+    "jakso_id": "ae30837f-3a2b-4a65-ac42-27ee3a9c8fb0",
+    "jakso_otsikko": "Ääriliikeväkivalta, etätyön lopettelupuheet, valtion velka",
+    "paivamaara": "7.5.2026",
+    "r_idx": 3,
+    "teos": "Kellotetut teemajuomasessiot",
+    "uusi_data": {
+      "teos": "Kellotetut teemajuomasessiot",
+      "paakategoria": "ruoka",
+      "google_linkki": "",
+      "lisatieto_linkki": "",
+      "kuvaus": "Tuomas kehitti tekoälyn kanssa kolme kellon mukaan etenevää teemallista juomailtaa – skotlantilaisen, angloindialaisen ja amerikkalaisen – joissa juodaan laatua bulkkilagerin sijaan ja ollaan nukkumaan mennessä selvinpäin.",
+      "suosittelija": "Tuomas Peltomäki",
+      "kategoriat": [
+        "juomat",
+        "elämäntapa"
+      ]
+    },
+    "lahde": "tarkistus"
+  },
+  {
+    "tyyppi": "lisays",
+    "jakso_id": "d98d2fd8-573c-4062-b2bd-26df6a1e57f6",
+    "jakso_otsikko": "Orbánin outo vetovoima, onko Nato vielä olemassa, Mika Niemelän tatuoinnit",
+    "paivamaara": "9.4.2026",
+    "r_idx": 5,
+    "teos": "Isoviha",
+    "uusi_data": {
+      "teos": "Isoviha",
+      "paakategoria": "kulttuuri",
+      "google_linkki": "https://www.google.com/search?q=isoviha",
+      "lisatieto_linkki": "",
+      "kuvaus": "Tuomas kehotti Jussin kansanmurha-aiheisen kirjavinkin jatkoksi tutustumaan isovihaan, 1700-luvun alun venäläismiehitykseen, josta harva suomalainen tietää paljoakaan.",
+      "suosittelija": "Tuomas Peltomäki",
+      "kategoriat": [
+        "historia",
+        "Suomi"
+      ]
+    },
+    "lahde": "tarkistus"
+  },
+  {
+    "tyyppi": "lisays",
+    "jakso_id": "d98d2fd8-573c-4062-b2bd-26df6a1e57f6",
+    "jakso_otsikko": "Orbánin outo vetovoima, onko Nato vielä olemassa, Mika Niemelän tatuoinnit",
+    "paivamaara": "9.4.2026",
+    "r_idx": 6,
+    "teos": "uutisrapsa.fi",
+    "uusi_data": {
+      "teos": "uutisrapsa.fi",
+      "paakategoria": "muu",
+      "google_linkki": "https://www.google.com/search?q=uutisrapsa.fi",
+      "lisatieto_linkki": "https://uutisrapsa.fi",
+      "kuvaus": "Kuuntelijan tekemä hakusivusto, johon on koottu Uutisraportin suositukset lähes koko podcastin ajalta kategorioineen ja perusteluineen. Tuomaksen mukaan sieltä löytyy katsottavaa ja luettavaa viikonlopuksikin.",
+      "suosittelija": "Tuomas Peltomäki",
+      "kategoriat": [
+        "verkkopalvelu",
+        "podcast"
+      ]
+    },
+    "lahde": "tarkistus"
   }
 ]

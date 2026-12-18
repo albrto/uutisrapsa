@@ -8342,5 +8342,92 @@
     },
     "aika": "2026-12-01T16:45:39",
     "viety": "2026-12-01T16:45:39"
+  },
+  "4f9f30f1-4873-45d8-b31f-aaf76bcceaa3::puuttuu::ratsastus asuntosäästämisen sijaan": {
+    "paatos": "hylatty",
+    "r_idx": null,
+    "data": null,
+    "aika": "2026-12-18T10:23:13"
+  },
+  "be218fc2-33ad-4be8-85ed-e26d8df2edd9::suosittelija::0": {
+    "paatos": "hyvaksytty",
+    "r_idx": 0,
+    "data": {
+      "suosittelija": "Tuomas Peltomäki",
+      "kuvaus": "Tietokirja, jossa tutkija asuu Turun Varissuolla ja kuvailee alueen monia eri yhteisöjä. Tuomaksen mukaan yksi parhaista Suomessa lukemistaan kirjoista."
+    },
+    "aika": "2026-12-18T10:23:13",
+    "viety": "2026-12-18T10:23:13"
+  },
+  "ae30837f-3a2b-4a65-ac42-27ee3a9c8fb0::puuttuu::kellotetut teemajuomasessiot": {
+    "paatos": "hyvaksytty",
+    "r_idx": null,
+    "data": {
+      "teos": "Kellotetut teemajuomasessiot",
+      "suosittelija": "Tuomas Peltomäki",
+      "kuvaus": "Tuomas kehitti tekoälyn kanssa kolme kellon mukaan etenevää teemallista juomailtaa – skotlantilaisen, angloindialaisen ja amerikkalaisen – joissa juodaan laatua bulkkilagerin sijaan ja ollaan nukkumaan mennessä selvinpäin.",
+      "paakategoria": "ruoka",
+      "kategoriat": [
+        "juomat",
+        "elämäntapa"
+      ],
+      "google_linkki": "",
+      "lisatieto_linkki": ""
+    },
+    "aika": "2026-12-18T10:23:13",
+    "viety": "2026-12-18T10:23:13"
+  },
+  "d98d2fd8-573c-4062-b2bd-26df6a1e57f6::teos::3": {
+    "paatos": "hyvaksytty",
+    "r_idx": 3,
+    "data": {
+      "teos": "Paluu Lembergiin (East West Street)",
+      "google_linkki": "https://www.google.com/search?q=Philippe+Sands+Paluu+Lembergiin",
+      "lisatieto_linkki": "https://www.goodreads.com/search?q=Philippe+Sands+East+West+Street"
+    },
+    "aika": "2026-12-18T10:23:13",
+    "viety": "2026-12-18T10:23:13"
+  },
+  "d98d2fd8-573c-4062-b2bd-26df6a1e57f6::puuttuu::isoviha": {
+    "paatos": "hyvaksytty",
+    "r_idx": null,
+    "data": {
+      "teos": "Isoviha",
+      "suosittelija": "Tuomas Peltomäki",
+      "kuvaus": "Tuomas kehotti Jussin kansanmurha-aiheisen kirjavinkin jatkoksi tutustumaan isovihaan, 1700-luvun alun venäläismiehitykseen, josta harva suomalainen tietää paljoakaan.",
+      "paakategoria": "kulttuuri",
+      "kategoriat": [
+        "historia",
+        "Suomi"
+      ],
+      "google_linkki": "https://www.google.com/search?q=isoviha",
+      "lisatieto_linkki": ""
+    },
+    "aika": "2026-12-18T10:23:13",
+    "viety": "2026-12-18T10:23:13"
+  },
+  "d98d2fd8-573c-4062-b2bd-26df6a1e57f6::puuttuu::uutisrapsa.fi": {
+    "paatos": "hyvaksytty",
+    "r_idx": null,
+    "data": {
+      "teos": "uutisrapsa.fi",
+      "suosittelija": "Tuomas Peltomäki",
+      "kuvaus": "Kuuntelijan tekemä hakusivusto, johon on koottu Uutisraportin suositukset lähes koko podcastin ajalta kategorioineen ja perusteluineen. Tuomaksen mukaan sieltä löytyy katsottavaa ja luettavaa viikonlopuksikin.",
+      "paakategoria": "muu",
+      "kategoriat": [
+        "verkkopalvelu",
+        "podcast"
+      ],
+      "google_linkki": "https://www.google.com/search?q=uutisrapsa.fi",
+      "lisatieto_linkki": "https://uutisrapsa.fi"
+    },
+    "aika": "2026-12-18T10:23:13",
+    "viety": "2026-12-18T10:23:13"
+  },
+  "d98d2fd8-573c-4062-b2bd-26df6a1e57f6::ylimaarainen::1": {
+    "paatos": "hylatty",
+    "r_idx": 1,
+    "data": null,
+    "aika": "2026-12-18T10:23:13"
   }
 }
