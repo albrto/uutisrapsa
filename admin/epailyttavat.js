@@ -35986,7 +35986,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Milla Palkoaho",
-        "teos": "Estrella kausisipsit (maku 'Hothani')",
+        "teos": "Estrella kausisipsit (erityisesti 'Hot Honey')",
         "paakategoria": "ruoka",
         "kategoriat": [
           "naposteltavat",
