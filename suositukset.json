@@ -1705,8 +1705,8 @@
         "paakategoria": "kirja",
         "google_linkki": "https://www.google.com/search?q=Matkalla+islamilaisessa+Suomessa",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Matkalla+islamilaisessa+Suomessa",
-        "kuvaus": "Tutkija elää Turun Varissuolla ja kuvailee kirjassa, minkälaisia eri yhteisöjä siellä on. Yksi parhaimmista kirjoista Suomessa suosittelijan mukaan.",
-        "suosittelija": "Salla Vuorikoski",
+        "kuvaus": "Tietokirja, jossa tutkija asuu Turun Varissuolla ja kuvailee alueen monia eri yhteisöjä. Tuomaksen mukaan yksi parhaista Suomessa lukemistaan kirjoista.",
+        "suosittelija": "Tuomas Peltomäki",
         "kategoriat": [
           "yhteiskunta",
           "maahanmuutto",
@@ -1843,6 +1843,18 @@
           "kauhu",
           "mysteeri",
           "draama"
+        ]
+      },
+      {
+        "teos": "Kellotetut teemajuomasessiot",
+        "paakategoria": "ruoka",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
+        "kuvaus": "Tuomas kehitti tekoälyn kanssa kolme kellon mukaan etenevää teemallista juomailtaa – skotlantilaisen, angloindialaisen ja amerikkalaisen – joissa juodaan laatua bulkkilagerin sijaan ja ollaan nukkumaan mennessä selvinpäin.",
+        "suosittelija": "Tuomas Peltomäki",
+        "kategoriat": [
+          "juomat",
+          "elämäntapa"
         ]
       }
     ]
@@ -2094,10 +2106,10 @@
         ]
       },
       {
-        "teos": "East West Street",
+        "teos": "Paluu Lembergiin (East West Street)",
         "paakategoria": "kirja",
-        "google_linkki": "https://www.google.com/search?q=East+West+Street+Philippe+Sands",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=East+West+Street+Philippe+Sands",
+        "google_linkki": "https://www.google.com/search?q=Philippe+Sands+Paluu+Lembergiin",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Philippe+Sands+East+West+Street",
         "kuvaus": "Philippe Sandsin kirja kertoo kahden oikeustieteen opiskelijan tarinan eri aikakausilta: toinen kehitti 'rikos ihmisyyttä vastaan' -termin ja toinen 'kansanmurha'-termin. Kirja käsittelee näiden termien syntyä ja ongelmallisuutta.",
         "suosittelija": "Jussi Niemeläinen",
         "kategoriat": [
@@ -2117,6 +2129,30 @@
           "videopeli",
           "retro",
           "indie"
+        ]
+      },
+      {
+        "teos": "Isoviha",
+        "paakategoria": "kulttuuri",
+        "google_linkki": "https://www.google.com/search?q=isoviha",
+        "lisatieto_linkki": "",
+        "kuvaus": "Tuomas kehotti Jussin kansanmurha-aiheisen kirjavinkin jatkoksi tutustumaan isovihaan, 1700-luvun alun venäläismiehitykseen, josta harva suomalainen tietää paljoakaan.",
+        "suosittelija": "Tuomas Peltomäki",
+        "kategoriat": [
+          "historia",
+          "Suomi"
+        ]
+      },
+      {
+        "teos": "uutisrapsa.fi",
+        "paakategoria": "muu",
+        "google_linkki": "https://www.google.com/search?q=uutisrapsa.fi",
+        "lisatieto_linkki": "https://uutisrapsa.fi",
+        "kuvaus": "Kuuntelijan tekemä hakusivusto, johon on koottu Uutisraportin suositukset lähes koko podcastin ajalta kategorioineen ja perusteluineen. Tuomaksen mukaan sieltä löytyy katsottavaa ja luettavaa viikonlopuksikin.",
+        "suosittelija": "Tuomas Peltomäki",
+        "kategoriat": [
+          "verkkopalvelu",
+          "podcast"
         ]
       }
     ]

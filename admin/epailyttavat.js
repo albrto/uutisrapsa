@@ -426,7 +426,7 @@ window.VALIDATION_DATA = [
         "is_suspicious": false,
         "epailyn_syyt": [],
         "suosittelija": "Jussi Niemeläinen",
-        "teos": "East West Street",
+        "teos": "Paluu Lembergiin (East West Street)",
         "paakategoria": "kirja",
         "kategoriat": [
           "historia",
@@ -434,8 +434,8 @@ window.VALIDATION_DATA = [
           "toinen maailmansota"
         ],
         "kuvaus": "Philippe Sandsin kirja kertoo kahden oikeustieteen opiskelijan tarinan eri aikakausilta: toinen kehitti 'rikos ihmisyyttä vastaan' -termin ja toinen 'kansanmurha'-termin. Kirja käsittelee näiden termien syntyä ja ongelmallisuutta.",
-        "google_linkki": "https://www.google.com/search?q=East+West+Street+Philippe+Sands",
-        "lisatieto_linkki": "https://www.goodreads.com/search?q=East+West+Street+Philippe+Sands",
+        "google_linkki": "https://www.google.com/search?q=Philippe+Sands+Paluu+Lembergiin",
+        "lisatieto_linkki": "https://www.goodreads.com/search?q=Philippe+Sands+East+West+Street",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -456,6 +456,44 @@ window.VALIDATION_DATA = [
         "kuvaus": "Uutisraportin kuuntelijan koodaama seikkailupeli, joka on tehty vanhalla QBasic-ohjelmointikielellä. Pelissä on pikseligrafiikkaa ja musiikkia, ja se on saatavilla Steam-alustalla.",
         "google_linkki": "https://www.google.com/search?q=Whispers+in+the+Moss+Steam+QBasic",
         "lisatieto_linkki": "https://store.steampowered.com/search/?term=Whispers+in+the+Moss",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 5,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Isoviha",
+        "paakategoria": "kulttuuri",
+        "kategoriat": [
+          "historia",
+          "Suomi"
+        ],
+        "kuvaus": "Tuomas kehotti Jussin kansanmurha-aiheisen kirjavinkin jatkoksi tutustumaan isovihaan, 1700-luvun alun venäläismiehitykseen, josta harva suomalainen tietää paljoakaan.",
+        "google_linkki": "https://www.google.com/search?q=isoviha",
+        "lisatieto_linkki": "",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 6,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "uutisrapsa.fi",
+        "paakategoria": "muu",
+        "kategoriat": [
+          "verkkopalvelu",
+          "podcast"
+        ],
+        "kuvaus": "Kuuntelijan tekemä hakusivusto, johon on koottu Uutisraportin suositukset lähes koko podcastin ajalta kategorioineen ja perusteluineen. Tuomaksen mukaan sieltä löytyy katsottavaa ja luettavaa viikonlopuksikin.",
+        "google_linkki": "https://www.google.com/search?q=uutisrapsa.fi",
+        "lisatieto_linkki": "https://uutisrapsa.fi",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -2895,6 +2933,25 @@ window.VALIDATION_DATA = [
         "kuvaus": "Yhdysvaltalainen mysteeri- ja kauhusarja kylästä, johon ajautuneet ihmiset eivät pääse koskaan pois. Inkerin mielestä kauhu on sopivina annoksina ja kiinnostavinta on, miten erilaiset ihmiset pärjäävät; kaikki kaudet näkyvät MTV Katsomossa.",
         "google_linkki": "https://www.google.com/search?q=From+tv-sarja",
         "lisatieto_linkki": "https://www.imdb.com/find/?q=From",
+        "alkupera": "",
+        "lisalinkit": [],
+        "antisuositus": false,
+        "piilotettu": false
+      },
+      {
+        "r_idx": 3,
+        "is_suspicious": false,
+        "epailyn_syyt": [],
+        "suosittelija": "Tuomas Peltomäki",
+        "teos": "Kellotetut teemajuomasessiot",
+        "paakategoria": "ruoka",
+        "kategoriat": [
+          "juomat",
+          "elämäntapa"
+        ],
+        "kuvaus": "Tuomas kehitti tekoälyn kanssa kolme kellon mukaan etenevää teemallista juomailtaa – skotlantilaisen, angloindialaisen ja amerikkalaisen – joissa juodaan laatua bulkkilagerin sijaan ja ollaan nukkumaan mennessä selvinpäin.",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
         "alkupera": "",
         "lisalinkit": [],
         "antisuositus": false,
@@ -20678,7 +20735,7 @@ window.VALIDATION_DATA = [
         "r_idx": 0,
         "is_suspicious": false,
         "epailyn_syyt": [],
-        "suosittelija": "Salla Vuorikoski",
+        "suosittelija": "Tuomas Peltomäki",
         "teos": "Matkalla islamilaisessa Suomessa",
         "paakategoria": "kirja",
         "kategoriat": [
@@ -20686,7 +20743,7 @@ window.VALIDATION_DATA = [
           "maahanmuutto",
           "dokumentaarinen"
         ],
-        "kuvaus": "Tutkija elää Turun Varissuolla ja kuvailee kirjassa, minkälaisia eri yhteisöjä siellä on. Yksi parhaimmista kirjoista Suomessa suosittelijan mukaan.",
+        "kuvaus": "Tietokirja, jossa tutkija asuu Turun Varissuolla ja kuvailee alueen monia eri yhteisöjä. Tuomaksen mukaan yksi parhaista Suomessa lukemistaan kirjoista.",
         "google_linkki": "https://www.google.com/search?q=Matkalla+islamilaisessa+Suomessa",
         "lisatieto_linkki": "https://www.goodreads.com/search?q=Matkalla+islamilaisessa+Suomessa",
         "alkupera": "",
