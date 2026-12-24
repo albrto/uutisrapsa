@@ -1,5 +1,102 @@
 [
   {
+    "id": "4ee347db-aff4-4960-b6e7-8e5e3be756b2",
+    "jakso_otsikko": "Macron-kraateri keskellä Ranskaa, Tanskan persudemarit, miljoonaliiga",
+    "paivamaara": "23.12.2026",
+    "suositukset": [
+      {
+        "teos": "Lupin",
+        "paakategoria": "tv-sarja",
+        "google_linkki": "https://www.google.com/search?q=Lupin+Netflix+sarja",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=Lupin",
+        "kuvaus": "Petja suosittelee Netflixin Lupin-sarjaa, joka pohjautuu löyhästi klassiseen ranskalaiseen veijarivaras-kirjasarjaan ja on tuotu nykypäivään; viimeisin tuotantokausi on mahtipontinen ja täynnä käsittämättömiä juonenkäänteitä, mutta viihdyttävä kuin Robin Hood -tarina.",
+        "suosittelija": "Petja Pelli",
+        "kategoriat": [
+          "ranskalainen draama",
+          "veijaritarina",
+          "Netflix"
+        ]
+      },
+      {
+        "teos": "Represent",
+        "paakategoria": "tv-sarja",
+        "google_linkki": "https://www.google.com/search?q=Represent+ranskalainen+sarja+presidentti",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=Represent+French+series",
+        "kuvaus": "Petja suosittelee ranskalaista sarjaa, jossa maahanmuuttajataustainen lähiön nuorisotyöntekijä päätyy sattumusten kautta presidentinehdokkaaksi tilanteessa, jossa ranskalaiset ovat kyllästyneet vanhaan politiikkaan.",
+        "suosittelija": "Petja Pelli",
+        "kategoriat": [
+          "politiikka",
+          "ranskalainen draama"
+        ]
+      },
+      {
+        "teos": "Vaterland",
+        "paakategoria": "elokuva",
+        "google_linkki": "https://www.google.com/search?q=Vaterland+elokuva+Thomas+Mann",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=Vaterland+Thomas+Mann",
+        "kuvaus": "Jarno aikoo mennä katsomaan elokuvan, jossa saksalainen kirjailija Thomas Mann matkustaa toisen maailmansodan jälkeen raunioituneen Saksan läpi länsiliittoutuneiden ja Neuvostoliiton miehitysvyöhykkeiden yli.",
+        "suosittelija": "Jarno Hartikainen",
+        "kategoriat": [
+          "historia",
+          "toinen maailmansota",
+          "elämäkerta"
+        ]
+      },
+      {
+        "teos": "Avengers: Doomsday",
+        "paakategoria": "elokuva",
+        "antisuositus": true,
+        "google_linkki": "https://www.google.com/search?q=Avengers+Doomsday+elokuva",
+        "lisatieto_linkki": "https://www.imdb.com/find/?q=Avengers+Doomsday",
+        "kuvaus": "Tuomas varoittaa, että Marvelin uusi Avengers-elokuva on juoneton, taisteluineen tylsä ja tunteettomasti rakennettu kassamagneetti, jonka katsominen tuntuu kidutukselta.",
+        "suosittelija": "Tuomas Peltomäki",
+        "kategoriat": [
+          "supersankarielokuva",
+          "Marvel",
+          "varoitus"
+        ]
+      },
+      {
+        "teos": "Avengers: Doomsday -arvostelut TikTokissa",
+        "paakategoria": "muu",
+        "google_linkki": "https://www.google.com/search?q=Avengers+Doomsday+TikTok+arvostelut",
+        "lisatieto_linkki": "",
+        "kuvaus": "Tuomas suosittelee katsomaan TikTokista tehdyt läpikäynnit siitä, miksi Avengers: Doomsday on niin huono elokuva – niiden katsominen on hänen mukaansa nautinnollisempaa kuin itse elokuva.",
+        "suosittelija": "Tuomas Peltomäki",
+        "kategoriat": [
+          "sosiaalinen media",
+          "elokuva-arvostelu",
+          "huumori"
+        ]
+      },
+      {
+        "teos": "Toive: artikkeli siitä, miten Avengers: Doomsday päästettiin julki",
+        "paakategoria": "muu",
+        "google_linkki": "",
+        "lisatieto_linkki": "",
+        "kuvaus": "Tuomas toivoo, että joku toimittaja tai kirjailija kirjoittaisi perusteellisen artikkelin siitä, miten näin iso Hollywood-tuotanto voi päätyä niin huonoksi lopputulokseksi.",
+        "suosittelija": "Tuomas Peltomäki",
+        "kategoriat": [
+          "toive",
+          "elokuvateollisuus"
+        ]
+      },
+      {
+        "teos": "Matti Sotaniemen kinkun kastike",
+        "paakategoria": "ruoka",
+        "google_linkki": "https://www.google.com/search?q=Matti+Sotaniemi+kinkun+kastike",
+        "lisatieto_linkki": "",
+        "kuvaus": "Tuomas suosittelee Rauhala-kartanon keittiömestari Matti Sotaniemen joulukinkun kastikeohjetta, jossa paistoliemeen lisätään raastettua piparkakkua, kermaa ja sinappia – resepti löytyy Tuomaan Instagramista.",
+        "suosittelija": "Tuomas Peltomäki",
+        "kategoriat": [
+          "joulu",
+          "resepti",
+          "kastike"
+        ]
+      }
+    ]
+  },
+  {
     "id": "a775bddd-d978-452d-af4d-0f388b3ba176",
     "jakso_otsikko": "Puolueiden talousohjelmien musta syvä kaivo, galluptilanne, hopeatsunami",
     "paivamaara": "17.12.2026",
